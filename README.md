@@ -1,6 +1,6 @@
 # Living Amyloid Evidence
 
-## October continuous-clearance release
+## December trial-report corrections
 
 The authoritative analysis source now lives in `analysis/reproducibility/`.
 Read its [scientific audit](analysis/reproducibility/AUDIT.md) for corrections,
@@ -13,7 +13,7 @@ Build the public site and single ZIP from those outputs with
 The current generated [Methods and Results](public/downloads/methods-results.md)
 supersedes the earlier manually populated manuscript. The PDF reports and
 workbooks remain historical v0.1.1 artifacts. The prior release is preserved at
-commit b95530a. The website exposes input effects, weights, exclusions and PET
+commit 62565cd. The website exposes input effects, weights, exclusions and PET
 pairing uncertainty, independent inclusion controls and versioned explorer URLs.
 CI restores the pinned R environment and rebuilds all current tables and registry.
 
@@ -101,11 +101,11 @@ server.
 
 ## Scientific status
 
-Evidence release: **0.5.0**
+Evidence release: **0.5.1**
 
 The biomarker-confirmed ≥10 CL condition includes antibodies regardless of approval. Approval selection in the separate comparison condition is an investigator choice, not a Snyder et al. criterion.
 
-Release date: **2026-10-02**
+Release date: **2026-12-01**
 Literature search through: **2025-08-07**
 
 This is a research-synthesis resource, not individualized medical advice.

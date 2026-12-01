@@ -38,9 +38,13 @@ function renderTraceability() {
       if(selectedScenario.includes('Currently active')) reasons.push('Outside lecanemab/donanemab set');
     }
     const weight = included ? (100/(variance(r)+(selected?.tau2||0))/weightSum).toFixed(1)+'%' : '—';
-    return `<tr><td>${esc(r.study)}</td><td>${included?'Included':esc(reasons.join('; '))}</td><td>${r.experimental_n ?? 'NA'} / ${r.control_n ?? 'NA'}</td><td>${esc(isRaw?input?.raw_md:r.effect)}</td><td>${weight}</td><td>${esc(input?.pairing_status)}</td><td>${esc(r.mapping_note)}</td></tr>`;
+    const method = isRaw ? input?.raw_method : input?.exported_arm_estimand;
+    const visit = input?.clinical_week == null ? 'Unverified' : `Week ${input.clinical_week}`;
+    const clinicalSource = input?.clinical_week == null ? '' :
+      ` · <a href="${esc(input.clinical_source_url)}">${esc(input.clinical_source)}</a>`;
+    return `<tr><td>${esc(r.study)}</td><td>${included?'Included':esc(reasons.join('; '))}</td><td>${r.experimental_n ?? 'NA'} / ${r.control_n ?? 'NA'}</td><td>${esc(isRaw?input?.raw_md:r.effect)}${method && method !== 'NA' ? `<br>${esc(method)}` : ''}</td><td>${weight}</td><td>${visit}${clinicalSource}</td><td>${esc(input?.pairing_status)}</td><td>${esc(r.mapping_note)}</td></tr>`;
   }).join('');
-  panel.innerHTML = `<details><summary>How was this calculated? Inputs, weights and exclusions</summary><p>Effect measure: ${esc(selected?.measure)}. Random-effects REML; ${selected?.k>=3?'Hartung–Knapp':'normal'} inference. Weights use this specification’s sampling variances and estimated heterogeneity. Counts are source analysis denominators, not necessarily all randomized participants. Overlapping conditions are descriptive comparisons.</p><div style="overflow-x:auto"><table><thead><tr><th>Study</th><th>Decision</th><th>Active / control N</th><th>Input effect</th><th>Weight</th><th>PET pairing</th><th>Mapping note</th></tr></thead><tbody>${body}</tbody></table></div><p>Exact scale versions and adjusted-estimate compatibility require further source verification; raw MD companions are provisional. <a href="downloads/calculation-inputs.csv">Download all means, SDs, variances and source locators</a> · <a href="downloads/pet-clinical-pairings.csv">PET pairing ledger</a></p></details>`;
+  panel.innerHTML = `<details><summary>How was this calculated? Inputs, weights and exclusions</summary><p>Effect measure: ${esc(selected?.measure)}. Random-effects REML; ${selected?.k>=3?'Hartung–Knapp':'normal'} inference. Weights use this specification’s sampling variances and estimated heterogeneity. Counts are source analysis denominators, not necessarily all randomized participants. Overlapping conditions are descriptive comparisons.</p><div style="overflow-x:auto"><table><thead><tr><th>Study</th><th>Decision</th><th>Active / control N</th><th>Input effect</th><th>Weight</th><th>Clinical visit</th><th>PET pairing</th><th>Mapping note</th></tr></thead><tbody>${body}</tbody></table></div><p>Raw MD uses the trial’s adjusted contrast where verified. Other rows use arm summaries and remain provisional. <a href="downloads/calculation-inputs.csv">Download all effects, variances and source locators</a> · <a href="downloads/pet-clinical-pairings.csv">PET pairing ledger</a></p></details>`;
   const url = new URL(location.href);
   url.searchParams.set('outcome',selectedOutcome); url.searchParams.set('scenario',selectedScenario); url.searchParams.set('version',evidence.evidenceVersion);
   try { history.replaceState(null,'',url); } catch { /* file previews may disallow history writes */ }
@@ -54,7 +58,7 @@ function renderIndependentFilters() {
   const time = host.querySelector('[name=time]').checked;
   const cutoff = host.querySelector('[name=cutoff]').value;
   const row = evidence.filterSensitivities.find(r=>r.outcome===outcome&&r.biomarker===(biomarker?'TRUE':'FALSE')&&r.approved===(approved?'TRUE':'FALSE')&&r.time_match===(time?'TRUE':'FALSE')&&(cutoff==='none'?r.cutoff_cl===null:r.cutoff_cl===Number(cutoff)));
-  host.querySelector('[role=status]').innerHTML = row?.k ? `<strong>${fmt(row.estimate)} ${esc(row.measure)}</strong> (95% CI ${fmt(row.ci_low)} to ${fmt(row.ci_high)}); ${row.k} contributing units.<p>${esc(row.studies)}</p>` : 'No contributing studies for this combination.';
+  host.querySelector('[role=status]').innerHTML = row?.k ? `<strong>${fmt(row.estimate)} ${esc(row.measure)}</strong> (95% CI ${fmt(row.ci_low)} to ${fmt(row.ci_high)}). ${row.k} contributing ${row.k === 1 ? 'unit' : 'units'}.<p>${esc(row.studies)}</p>` : 'No contributing studies for this combination.';
   const url = new URL(location.href);
   for (const [key,value] of Object.entries({filterOutcome:outcome,biomarker:String(biomarker),approved:String(approved),petTime:String(time),cutoff})) url.searchParams.set(key,value);
   try { history.replaceState(null,'',url); } catch { /* Local file preview. */ }

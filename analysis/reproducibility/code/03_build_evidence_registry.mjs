@@ -48,6 +48,7 @@ const bool = value => value === "TRUE";
 const annotationByStudy = new Map(extended.trial_annotations.map(row => [row.Study, row]));
 const conditionRegistry = cleanedRows.map(row => ({
   analysis_id: row.analysis_id,
+  source_analysis_id: row.source_analysis_id,
   outcome: row["Analysis.name"],
   study: row.Study,
   agent: row.Subgroup && row.Subgroup !== "NA" ? row.Subgroup : annotationByStudy.get(row.Study)?.agent || "Not annotated",
@@ -73,7 +74,8 @@ const conditionRegistry = cleanedRows.map(row => ({
   variance: numberOrNull(row.vi),
   experimental_n: numberOrNull(row["Experimental.N"]),
   control_n: numberOrNull(row["Control.N"]),
-  source: "CD016297-data-rows.csv; Study + Analysis.group + Analysis.number",
+  source: row.is_md === "TRUE" && row.clinical_source_url !== "NA" && row.clinical_source_url
+    ? row.clinical_source : "CD016297-data-rows.csv; Study + Analysis.group + Analysis.number",
   pet_status: numberOrNull(row.amyloid_change_cl) === null ? "Unknown / quarantined" : "Available; see pairing audit",
 }));
 
@@ -96,10 +98,13 @@ const evidence = {
   midCompatibility: extended.mid_compatibility,
   trialAnnotations: extended.trial_annotations,
   conditionRegistry,
-  pairingAudit: parseCsv(await readFile(resolve(projectRoot, "generated/audit/pet_clinical_pairings.csv"), "utf8")).map(numericColumns(["pet_week", "amyloid_change_cl"])),
+  pairingAudit: parseCsv(await readFile(resolve(projectRoot, "generated/audit/pet_clinical_pairings.csv"), "utf8")).map(numericColumns([
+    "pet_week", "clinical_week", "timing_reference_week", "amyloid_change_cl",
+  ])),
   calculationInputs: parseCsv(await readFile(resolve(projectRoot, "generated/audit/calculation_inputs.csv"), "utf8")).map(numericColumns([
     "experimental_n", "control_n", "experimental_mean", "control_mean", "experimental_sd", "control_sd",
     "effect", "ci_low", "ci_high", "variance", "raw_md", "raw_variance", "amyloid_change_cl",
+    "clinical_week", "adjusted_md", "adjusted_ci_low", "adjusted_ci_high", "adjusted_control_change",
   ])),
   filterSensitivities: parseCsv(await readFile(resolve(projectRoot, "generated/audit/independent_filter_sensitivities.csv"), "utf8")).map(row => Object.fromEntries(Object.entries(row).map(([key,value]) => [key, ["k","estimate","ci_low","ci_high","p_value","tau2","cutoff_cl"].includes(key) ? numberOrNull(value) : value]))),
 };

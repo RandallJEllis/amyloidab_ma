@@ -46,7 +46,7 @@ const comparison = compare(expected, actual);
 if (comparison !== true) {
   throw new Error(`Generated website evidence registry differs from site/evidence.json beyond the numeric tolerance at ${comparison.path}: ${JSON.stringify(comparison)}`);
 }
-if (actual.conditionRegistry.length !== 149) throw new Error("Unexpected condition registry size");
+if (actual.conditionRegistry.length !== 151) throw new Error("Unexpected condition registry size");
 if (actual.trialAnnotations.length !== 17) throw new Error("Unexpected trial annotation count");
 const requiredScenarios = [
   "Cochrane class pool",
@@ -57,6 +57,6 @@ const requiredScenarios = [
   "Currently active agents: lecanemab + donanemab",
 ];
 for (const scenario of requiredScenarios) if (!actual.outcomeSensitivities.some(row => row.scenario === scenario)) throw new Error(`Missing sensitivity scenario: ${scenario}`);
-if (actual.outcomeSensitivities.length !== 320) throw new Error(`Unexpected outcome sensitivity count: ${actual.outcomeSensitivities.length}`);
+if (actual.outcomeSensitivities.length !== 355) throw new Error(`Unexpected outcome sensitivity count: ${actual.outcomeSensitivities.length}`);
 
 console.log("PASS generated/site/evidence.json");

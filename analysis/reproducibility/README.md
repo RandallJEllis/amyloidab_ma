@@ -1,5 +1,11 @@
 # Living Amyloid Evidence: unified reproducibility package
 
+## Release 0.5.1
+
+The 1 December 2026 correction moves three SCarlet RoAD clinical contrasts to 24 months, verifies its PET visit at week 100, uses published adjusted effects for the seven reviewed SCarlet RoAD and EXPEDITION 3 endpoints, and corrects stopping reasons for two bapineuzumab trials. The [trial-report input table](data/curated/clinical_contrasts.csv) and [audit](AUDIT.md) document the evidence. Cochrane reproduction uses the original export. The corrected estimates are compared with v0.5.0 in `manifest/release-differences.csv`. The search cutoff is 7 August 2025.
+
+Percent slowing is calculated from verified adjusted treatment contrasts and placebo changes when the placebo group worsens by at least 0.25 points. Other trial ratios are left missing. The reviewed adjustments apply to the point-scale results. Exported SMD effects keep their original estimands.
+
 ## Release 0.5.0: continuous-clearance explorer
 
 Release date: 2 October 2026. The literature search cutoff remains 7 August 2025.
@@ -54,9 +60,9 @@ Additional pipeline outputs:
 
 `code/08_traceability.R` runs before registry assembly; audit snapshots are verified alongside primary and extended snapshots. The integrity audit reads the newly generated files. The repository's `scripts/release.mjs` assembles the website and single ZIP from this source tree; `--accept-snapshots` is reserved for intentional reviewed release updates. Source history at baseline commit b95530a preserves the previous release.
 
-Evidence version: **0.5.0**
+Evidence version: **0.5.1**
 
-Evidence date: **2 October 2026**
+Evidence date: **1 December 2026**
 
 This single archive reproduces the statistical results displayed by Living Amyloid Evidence from the complete Cochrane CD016297 data package. It contains the raw Cochrane input, both analysis stages, published result snapshots, the exact website evidence registry, documentation, checksums, and automated verification.
 

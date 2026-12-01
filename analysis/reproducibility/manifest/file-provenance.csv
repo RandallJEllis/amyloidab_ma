@@ -14,6 +14,7 @@ path,category,generated_by,description
 "code/11_continuous_clearance.R","analysis code","authored source","Executable pipeline or verification source"
 "config/release.json","documentation","package authors","Package documentation or citation metadata"
 "CORRECTIONS.md","documentation","package authors","Package documentation or citation metadata"
+"data/curated/clinical_contrasts.csv","trial-report adjudications","Published primary trial reports","Verified outcome visits, estimands and adjusted clinical contrasts"
 "data/raw/cochrane/CD016297-analysis-data/CD016297-analysis-data.json","raw input","Cochrane CD016297 data package","Unmodified source file supplied with the review data package"
 "data/raw/cochrane/CD016297-analysis-data/CD016297-data-rows.csv","raw input","Cochrane CD016297 data package","Unmodified source file supplied with the review data package"
 "data/raw/cochrane/CD016297-analysis-data/CD016297-overall-estimates-and-settings.csv","raw input","Cochrane CD016297 data package","Unmodified source file supplied with the review data package"
