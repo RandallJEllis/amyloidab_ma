@@ -63,7 +63,7 @@ const requiredScenarios = [
   "Currently active agents: lecanemab + donanemab",
 ];
 for (const scenario of requiredScenarios) if (!data.outcomeSensitivities.some(row => row.scenario === scenario)) throw new Error(`Missing scenario: ${scenario}`);
-if (data.outcomeSensitivities.length !== 320) throw new Error(`Unexpected outcome sensitivity count: ${data.outcomeSensitivities.length}`);
+if (data.outcomeSensitivities.length !== 355) throw new Error(`Unexpected outcome sensitivity count: ${data.outcomeSensitivities.length}`);
 if (data.trialAnnotations.length < 17) throw new Error("Trial ledger is unexpectedly small");
 
 async function walk(directory) {

@@ -28,7 +28,11 @@ test('continuous models reproduce all existing SMD regressions without clearance
 
 test('timing sensitivity does not silently treat missing timing as compatible', () => {
   for (const model of models.filter(m => m.scope === 'time_screen')) {
-    for (const trial of model.trials) assert.equal(trial.included, trial.reduction_cl !== null && trial.pet_week !== null && Math.abs(trial.pet_week - 78) <= 13);
+    for (const trial of model.trials) {
+      assert.equal(trial.timing_reference_week, trial.clinical_week ?? 78);
+      assert.equal(trial.included, trial.reduction_cl !== null && trial.pet_week !== null &&
+        Math.abs(trial.pet_week - trial.timing_reference_week) <= 13);
+    }
   }
   const mmse = models.find(m => m.analysis_id === '1.4' && m.scope === 'time_screen');
   assert.equal(mmse.k, 3);
@@ -79,5 +83,6 @@ test('every trial and drug omission is reported, including insufficient data', (
     }
   }
   const adas = models.find(m=>m.analysis_id==='1.1' && m.scope==='all_pet');
-  assert.equal(adas.sensitivity.find(r=>r.unit==='drug' && r.omitted==='Aducanumab').k, 6);
+  assert.equal(adas.sensitivity.find(r=>r.unit==='drug' && r.omitted==='Aducanumab').k, 5);
+  assert.ok(models.every(m=>m.trials.every(t=>t.study!=='SCarlet RoAD 2017')));
 });

@@ -7,7 +7,7 @@ d <- read_csv("generated/primary/cleaned_analysis_rows.csv", show_col_types = FA
               col_types = cols(analysis_id = col_character()))
 pairings <- read_csv("generated/audit/pet_clinical_pairings.csv", show_col_types = FALSE,
                     col_types = cols(analysis_id = col_character()))
-d <- left_join(d, pairings %>% select(Study, analysis_id, pet_week, pairing_status),
+d <- left_join(d, pairings %>% select(Study, analysis_id, pet_week, timing_reference_week, pairing_status),
                by = c("Study", "analysis_id"))
 stopifnot(!anyDuplicated(paste(d$Study, d$analysis_id)), !anyNA(d$pairing_status))
 
@@ -37,7 +37,7 @@ for (id in c("1.1", "2.1", "1.4")) {
   all_rows <- d %>% filter(analysis_id == id) %>% transmute(
     study = Study, agent = Subgroup, effect = yi, variance = vi,
     ci_low = CI.start, ci_high = CI.end, reduction_cl = -amyloid_change_cl,
-    pet_week, pairing_status, amyloid_source, mapping_note)
+    pet_week, clinical_week, timing_reference_week, pairing_status, amyloid_source, mapping_note)
   outcome <- unique(d$Analysis.name[d$analysis_id == id])
   for (scope in c("all_pet", "time_screen")) {
     rows <- all_rows %>% mutate(

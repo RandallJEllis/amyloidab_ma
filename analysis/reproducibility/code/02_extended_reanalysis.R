@@ -15,7 +15,8 @@ fig_dir <- file.path(out_dir, "figures")
 dir.create(fig_dir, recursive = TRUE, showWarnings = FALSE)
 
 dat <- read_csv(file.path(in_dir, "cleaned_analysis_rows.csv"), show_col_types = FALSE,
-                na = c("", "NA", "#N/A"), col_types = cols(analysis_id = col_character()))
+                na = c("", "NA", "#N/A"),
+                col_types = cols(analysis_id = col_character(), source_analysis_id = col_character()))
 base_raw <- read_csv(file.path(in_dir, "raw_mean_difference_results.csv"), show_col_types = FALSE,
                      na = c("", "NA", "#N/A"), col_types = cols(analysis_id = col_character()))
 dat <- dat %>% mutate(analysis_id = as.character(analysis_id))
@@ -31,11 +32,11 @@ trial_map <- tibble::tribble(
   "EMERGE 2022", "Aducanumab", "Aggregated/fibrillar Aβ", "Aggregated soluble oligomers and insoluble fibrils", "Early terminated", "Futility", "Required", "Cochrane CD016297 refs 97/111 and study description",
   "ENGAGE 2022", "Aducanumab", "Aggregated/fibrillar Aβ", "Aggregated soluble oligomers and insoluble fibrils", "Early terminated", "Futility", "Required", "Cochrane CD016297 refs 97/111 and study description",
   "ENVISION", "Aducanumab", "Aggregated/fibrillar Aβ", "Aggregated soluble oligomers and insoluble fibrils", "Early terminated", "Reason not reported", "Required", "Cochrane CD016297 ref 99 and study description",
-  "3000 Non Carriers 2016", "Bapineuzumab", "Aggregated/fibrillar Aβ", "N-terminal epitope; monomer and aggregated Aβ", "Early terminated", "Symptomatic ARIA-E", "Not required", "Cochrane CD016297 ref 107 and study description",
-  "3001 Carriers 2016", "Bapineuzumab", "Aggregated/fibrillar Aβ", "N-terminal epitope; monomer and aggregated Aβ", "Early terminated", "Symptomatic ARIA-E", "Not required", "Cochrane CD016297 ref 108 and study description",
+  "3000 Non Carriers 2016", "Bapineuzumab", "Aggregated/fibrillar Aβ", "N-terminal epitope; monomer and aggregated Aβ", "Early terminated", "Lack of efficacy in companion studies 301 and 302", "Not required", "Vandenberghe 2016 doi:10.1186/s13195-016-0189-7; separate 2.0 mg/kg arm stopped for symptomatic ARIA-E",
+  "3001 Carriers 2016", "Bapineuzumab", "Aggregated/fibrillar Aβ", "N-terminal epitope; monomer and aggregated Aβ", "Early terminated", "Lack of efficacy in companion studies 301 and 302", "Not required", "Vandenberghe 2016 doi:10.1186/s13195-016-0189-7, Methods",
   "Bapineuzumab-301 2014", "Bapineuzumab", "Aggregated/fibrillar Aβ", "N-terminal epitope; monomer and aggregated Aβ", "Completed", "Completed", "Not required", "Cochrane CD016297 refs 103/134-136",
   "Bapineuzumab-302 2014", "Bapineuzumab", "Aggregated/fibrillar Aβ", "N-terminal epitope; monomer and aggregated Aβ", "Completed", "Completed", "Not required", "Cochrane CD016297 refs 109/137",
-  "CREAD 2 2022", "Crenezumab", "Soluble aggregate-preferring", "Monomeric and oligomeric Aβ; higher affinity for oligomers", "Early terminated", "Futility", "Required", "Cochrane CD016297 ref 112",
+  "CREAD 2 2022", "Crenezumab", "Soluble aggregate-preferring", "Monomeric and oligomeric Aβ; higher affinity for oligomers", "Early terminated", "Futility", "Required", "Ostrowitzki 2022 doi:10.1001/jamaneurol.2022.2909; stopped after the prespecified CREAD interim analysis",
   "CREAD 2022", "Crenezumab", "Soluble aggregate-preferring", "Monomeric and oligomeric Aβ; higher affinity for oligomers", "Early terminated", "Futility", "Required", "Cochrane CD016297 ref 101",
   "TRAILBLAZER-ALZ 2 2023", "Donanemab", "Pyroglutamate plaque Aβ", "N-terminal pyroglutamate-modified Aβ in deposited plaque", "Completed", "Completed", "Required", "Cochrane CD016297 ref 105",
   "SCarlet RoAD 2017", "Gantenerumab", "Aggregated/fibrillar Aβ", "Conformational epitope on aggregated fibrils and plaques", "Early terminated", "Futility", "Required", "Cochrane CD016297 ref 102",
@@ -123,8 +124,8 @@ agent_interactions <- dat %>%
            residual_i2 = fit$I2, residual_tau2 = fit$tau2)
   }) %>% ungroup() %>% rename(outcome = Analysis.name)
 
-# Response-requested exclusions based on the Cochrane review's own termination
-# classifications.
+# Separate prespecified futility decisions from program discontinuation after
+# completed companion trials and withdrawal of a single dose arm.
 termination_scenarios <- list(
   "Cochrane class pool" = function(x) rep(TRUE, nrow(x)),
   "Exclude futility-terminated trials" = function(x) !x$futility_terminated,
@@ -147,16 +148,12 @@ for (id in unique(dat$analysis_id)) {
 termination_results <- bind_rows(termination_results)
 
 raw_termination_results <- list(); j <- 1
-for (id in unique(raw_trial_id <- dat$analysis_id)) {
-  base <- dat %>% filter(analysis_id == id, !is_rr, !is.na(Experimental.mean),
-                         !is.na(Control.mean), !is.na(Experimental.SD),
-                         !is.na(Control.SD), !is.na(Experimental.N), !is.na(Control.N)) %>%
-    mutate(yi_raw = Experimental.mean - Control.mean,
-           vi_raw = Experimental.SD^2 / Experimental.N + Control.SD^2 / Control.N)
+for (id in unique(dat$analysis_id)) {
+  base <- dat %>% filter(analysis_id == id, is.finite(raw_variance))
   if (!nrow(base)) next
   for (nm in names(termination_scenarios)) {
     keep <- termination_scenarios[[nm]](base)
-    z <- fit_meta(base[keep %in% TRUE, , drop = FALSE], yi_col = "yi_raw", vi_col = "vi_raw")
+    z <- fit_meta(base[keep %in% TRUE, , drop = FALSE], yi_col = "raw_md", vi_col = "raw_variance")
     if (!is.null(z)) {
       raw_termination_results[[j]] <- bind_cols(
         tibble(analysis_id = id, outcome = first(base$Analysis.name),
@@ -195,29 +192,25 @@ for (id in influence_ids) {
 }
 influence_results <- bind_rows(influence_results)
 
-# Raw same-scale trial effects and percentage slowing relative to placebo-group
-# decline. Percentage slowing is descriptive because control trajectories and
-# estimands differ across trials.
+# Percentage slowing requires a verified change-from-baseline contrast and
+# placebo deterioration from the same analysis. Keep unverified ratios missing.
 raw_trial <- dat %>%
-  filter(!is_rr, !is.na(Experimental.mean), !is.na(Control.mean),
-         !is.na(Experimental.SD), !is.na(Control.SD),
-         !is.na(Experimental.N), !is.na(Control.N)) %>%
+  filter(is.finite(raw_variance)) %>%
   mutate(
-    yi_raw = Experimental.mean - Control.mean,
-    vi_raw = Experimental.SD^2 / Experimental.N + Control.SD^2 / Control.N,
     benefit_sign = case_when(
       grepl("ADAS|CDR-SB|NPI", Analysis.name) ~ -1,
       TRUE ~ 1
     ),
-    benefit_points = benefit_sign * yi_raw,
-    percent_slowing = ifelse(abs(Control.mean) >= 0.25,
-                             100 * benefit_points / abs(Control.mean), NA_real_)
+    benefit_points = benefit_sign * raw_md,
+    placebo_decline = -benefit_sign * adjusted_control_change,
+    percent_slowing = if_else(is.finite(adjusted_md) & placebo_decline >= 0.25,
+                              100 * benefit_points / placebo_decline, NA_real_)
   )
 
 raw_agent_results <- raw_trial %>%
   group_by(analysis_id, Analysis.name, agent) %>%
   group_modify(~ {
-    z <- fit_meta(.x, yi_col = "yi_raw", vi_col = "vi_raw")
+    z <- fit_meta(.x, yi_col = "raw_md", vi_col = "raw_variance")
     if (is.null(z)) return(tibble())
     mutate(z, measure = "MD")
   }) %>% ungroup() %>% rename(outcome = Analysis.name) %>%
@@ -426,8 +419,9 @@ outputs <- list(
   moderator_results = moderator_results,
   benefit_harm = benefit_harm,
   percent_slowing = raw_trial %>% select(analysis_id, Analysis.name, Study, agent,
-                                         Experimental.mean, Control.mean, yi_raw,
-                                         benefit_points, percent_slowing),
+                                         Experimental.mean, Control.mean, exported_arm_estimand,
+                                         yi_raw = raw_md, raw_method, adjusted_control_change,
+                                         placebo_decline, benefit_points, percent_slowing, clinical_source),
   quality_control = qc,
   annotated_rows = dat
 )

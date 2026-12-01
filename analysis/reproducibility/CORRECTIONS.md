@@ -1,3 +1,13 @@
+# Corrections in evidence release 0.5.1
+
+Release date: 1 December 2026
+
+- SCarlet RoAD's week-104 ADAS-Cog13, CDR-SB, and MMSE contrasts now contribute at 24 months. The randomized-phase PET measurement was at week 100. Original export membership is preserved in the Cochrane reproduction checks. [Ostrowitzki et al., Table 2 and Figure 3](https://doi.org/10.1186/s13195-017-0318-y)
+- The point-scale models now use the trial-reported adjusted change-from-baseline contrasts for these three SCarlet RoAD endpoints and for EXPEDITION 3's ADAS-Cog14, CDR-SB, MMSE, and ADCS-ADL. EXPEDITION 3's original arm summaries are final scores. Percent slowing uses the verified adjusted contrast and placebo change and is missing where those inputs have not been verified. EXPEDITION 3's exported final-score SMDs are identified in the calculation inputs. [Honig et al., Table 2](https://doi.org/10.1056/NEJMoa1705971)
+- Bapineuzumab studies 3000 and 3001 stopped after companion studies 301 and 302 lacked efficacy. The 2.0 mg/kg arm in study 3000 stopped separately for symptomatic ARIA-E. Both studies still qualify as early terminations, and the futility sensitivity still applies the recorded prespecified futility decisions. [Vandenberghe et al., Methods](https://doi.org/10.1186/s13195-016-0189-7)
+
+The difference ledger at `manifest/release-differences.csv` in the reproducibility package compares the corrected analysis with v0.5.0. The literature search cutoff is 7 August 2025.
+
 # Additions in evidence release 0.5.0
 
 Added the continuous-clearance explorer, precomputed confidence bands, an approximate timing-screen sensitivity and complete trial/drug omission results. The three existing all-PET SMD models are reproduced numerically. Source PET values and clinical estimates are unchanged. Missing PET remains excluded rather than imputed as zero. Insufficient-data models are explicitly shown as not estimable. The matching uncertainties documented below remain unresolved; this update does not claim primary-source adjudication.

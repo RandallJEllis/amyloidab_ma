@@ -1,10 +1,10 @@
 {
-  "version": "0.5.0",
-  "date": "2026-10-02",
+  "version": "0.5.1",
+  "date": "2026-12-01",
   "searchThrough": "2025-08-07",
-  "baselineCommit": "b95530a",
+  "baselineCommit": "62565cd",
   "status": "Exploratory reanalysis; PET mappings retain explicitly documented uncertainties",
   "responseLabel": "Biomarker-confirmed, approved agents, ≥10 CL reduction",
   "clearanceThresholds": [2, 4, 6, 8, 10, 12],
-  "changeNote": "Added an interactive continuous-clearance analysis with precomputed confidence bands, approximate PET timing sensitivity, and leave-one-trial/drug-out models. Existing all-PET slopes and source measurements are unchanged; PET matching uncertainties remain unresolved."
+  "changeNote": "Corrected SCarlet RoAD clinical follow-up and PET timing, used verified adjusted clinical contrasts for SCarlet RoAD and EXPEDITION 3, restricted percent slowing to matched change-from-baseline inputs, and corrected bapineuzumab stopping reasons."
 }

@@ -56,7 +56,7 @@ amyloid_map <- tibble::tribble(
   "CREAD 2 2022", -3.79, "Imbimbo 2024 Table 1", "Crenezumab 60 mg/kg, 53 weeks",
   "CREAD 2022", -1.99, "Imbimbo 2024 Table 1", "Crenezumab 60 mg/kg, 105 weeks",
   "TRAILBLAZER-ALZ 2 2023", -86.33, "Imbimbo 2024 Table 1", "Donanemab, 76 weeks",
-  "SCarlet RoAD 2017", -12.64, "Imbimbo 2024 Table 1", "Gantenerumab 225 mg every 4 weeks",
+  "SCarlet RoAD 2017", -12.64, "Imbimbo 2024 Table 1; timing: Ostrowitzki 2017 Figure 3", "Gantenerumab 225 mg every 4 weeks; randomized-phase PET at week 100",
   "Marguerite RoAD 2024", NA_real_, "Neve 2024 doi:10.3233/JAD-240221", "Prior -59.65 CL mapping quarantined: high-dose extension PET cannot establish placebo-adjusted removal during the low-dose randomized phase; compatible PET estimate unknown",
   "CLARITY AD 2023", -59.12, "Imbimbo 2024 Table 1", "Lecanemab 10 mg/kg every 2 weeks",
   "EXPEDITION - EXPEDITION 2 2016", NA_real_, "Not available", "No plaque PET reduction estimate; soluble-Aβ target",
@@ -118,6 +118,56 @@ excluded_rows <- dat %>% filter(!is.finite(yi) | !is.finite(vi) | vi <= 0) %>%
 write_csv(excluded_rows, file.path(out_dir, "excluded_analysis_rows.csv"))
 dat <- dat %>% filter(is.finite(yi), is.finite(vi), vi > 0)
 if (anyDuplicated(paste(dat$Study, dat$analysis_id))) stop("Duplicate study-outcome contrast")
+cochrane_dat <- dat
+
+# Apply adjudications to the exploratory analyses. Keep the original analysis
+# IDs and effects available for exact reproduction and contrast-level provenance.
+clinical <- read_csv(file.path(root, "data/curated/clinical_contrasts.csv"), show_col_types = FALSE,
+  col_types = cols(source_analysis_id = col_character(), analysis_id = col_character(),
+    direct_md_id = col_character(), adjusted_control_change = col_double()))
+source_keys <- c("Study", "source_analysis_id")
+dat <- dat %>% mutate(source_analysis_id = analysis_id)
+outcomes <- dat %>% distinct(analysis_id, Analysis.name, is_rr, is_md)
+if (nrow(problems(clinical)) || anyDuplicated(clinical[source_keys]) ||
+    nrow(anti_join(clinical, filter(dat, !is_rr, !is_md), by = source_keys)) ||
+    any(!clinical$analysis_id %in% outcomes$analysis_id[!outcomes$is_rr & !outcomes$is_md]) ||
+    any(!na.omit(clinical$direct_md_id) %in% outcomes$analysis_id[outcomes$is_md]) ||
+    !all(with(clinical, is.finite(clinical_week) & clinical_week > 0 &
+      is.finite(adjusted_ci_low) & adjusted_ci_low < adjusted_md & adjusted_md < adjusted_ci_high &
+      is.finite(adjusted_ci_high) & (is.na(adjusted_control_change) | is.finite(adjusted_control_change)) &
+      !is.na(clinical_source) & !is.na(clinical_source_url)))) {
+  stop("A clinical contrast adjudication has missing, invalid, or unmatched inputs.")
+}
+dat <- dat %>%
+  select(-analysis_id, -Analysis.name) %>%
+  left_join(clinical, by = source_keys, relationship = "one-to-one") %>%
+  mutate(analysis_id = coalesce(analysis_id, source_analysis_id)) %>%
+  left_join(select(outcomes, analysis_id, Analysis.name), by = "analysis_id", relationship = "many-to-one") %>%
+  mutate(
+    raw_md = coalesce(adjusted_md, Experimental.mean - Control.mean),
+    raw_variance = coalesce(((adjusted_ci_high - adjusted_ci_low) / (2 * qnorm(.975)))^2,
+      Experimental.SD^2 / Experimental.N + Control.SD^2 / Control.N),
+    raw_available = !is_rr & !is_md & is.finite(raw_md) & is.finite(raw_variance) & raw_variance > 0,
+    raw_md = if_else(raw_available, raw_md, NA_real_),
+    raw_variance = if_else(raw_available, raw_variance, NA_real_),
+    raw_method = case_when(
+      is.finite(adjusted_md) ~ "Published adjusted change from baseline",
+      raw_available ~ "Exported arm summaries; estimand unverified"
+    )
+  ) %>% select(-raw_available)
+
+# The export also has standalone adjusted MD analyses at 24 months for ADAS-Cog
+# and CDR-SB. Add the verified SCarlet contrasts there without changing the
+# corresponding SMDs or counting any trial twice within an analysis.
+direct_md <- dat %>% filter(!is.na(direct_md_id)) %>%
+  select(-analysis_id, -Analysis.name) %>%
+  mutate(analysis_id = direct_md_id, is_md = TRUE,
+    Mean = adjusted_md, CI.start = adjusted_ci_low, CI.end = adjusted_ci_high,
+    yi = Mean, vi = raw_variance, sei = sqrt(vi),
+    raw_md = NA_real_, raw_variance = NA_real_) %>%
+  left_join(select(outcomes, analysis_id, Analysis.name), by = "analysis_id", relationship = "many-to-one")
+dat <- bind_rows(dat, direct_md) %>% select(-direct_md_id)
+if (anyDuplicated(dat[c("Study", "analysis_id")])) stop("Duplicate adjudicated study-outcome contrast")
 
 fit_meta <- function(d, ci_method = NULL, p_method = c("current", "cochrane")) {
   p_method <- match.arg(p_method)
@@ -193,42 +243,28 @@ for (i in seq_len(nrow(analysis_keys))) {
 }
 summary_tbl <- bind_rows(summary_rows) %>% arrange(analysis_id, scenario)
 
-# Cochrane-compatible class-pool reproduction. The main sensitivity tables
-# retain the internally consistent REML/HKSJ convention above; this separate
-# output applies the CI method recorded for each Cochrane analysis and uses the
-# Cochrane-compatible normal/Wald convention for Effect P.
-cochrane_summary_rows <- list()
-idx <- 1
-for (i in seq_len(nrow(analysis_keys))) {
-  key <- analysis_keys[i, ]
-  base <- dat %>% filter(analysis_id == key$analysis_id)
-  fit <- fit_meta(base, ci_method = key$cochrane_ci_method, p_method = "cochrane")
-  if (!is.null(fit)) {
-    if (key$is_rr) {
-      fit <- fit %>% mutate(estimate = exp(estimate), ci_low = exp(ci_low), ci_high = exp(ci_high))
+# Reproduce the original export before applying source adjudications. The
+# compatible check uses the source CI methods and Wald inference for Effect P.
+fit_source_pool <- function(compatible = FALSE) {
+  bind_rows(lapply(seq_len(nrow(analysis_keys)), function(i) {
+    key <- analysis_keys[i, ]
+    base <- filter(cochrane_dat, analysis_id == key$analysis_id)
+    fit <- if (compatible) {
+      fit_meta(base, ci_method = key$cochrane_ci_method, p_method = "cochrane")
+    } else {
+      fit_meta(base)
     }
-    cochrane_summary_rows[[idx]] <- bind_cols(
-      tibble(analysis_id = key$analysis_id, outcome = key$Analysis.name,
-             measure = ifelse(key$is_rr, "RR", ifelse(key$is_md, "MD", "SMD")),
-             scenario = "Cochrane class pool",
-             ci_method = key$cochrane_ci_method,
-             p_method = "Wald/z"),
-      fit
-    )
-    idx <- idx + 1
-  }
+    if (key$is_rr) fit <- fit %>% mutate(across(c(estimate, ci_low, ci_high), exp))
+    id <- tibble(analysis_id = key$analysis_id, outcome = key$Analysis.name,
+                 measure = ifelse(key$is_rr, "RR", ifelse(key$is_md, "MD", "SMD")),
+                 scenario = "Cochrane class pool")
+    if (compatible) id <- mutate(id, ci_method = key$cochrane_ci_method, p_method = "Wald/z")
+    bind_cols(id, fit)
+  })) %>% arrange(analysis_id)
 }
-cochrane_summary_tbl <- bind_rows(cochrane_summary_rows) %>% arrange(analysis_id)
+cochrane_summary_tbl <- fit_source_pool(compatible = TRUE)
 
-# Recalculate unstandardized mean differences for same-scale continuous outcomes.
-raw_dat <- dat %>%
-  filter(!is_rr, !is.na(Experimental.mean), !is.na(Control.mean),
-         !is.na(Experimental.SD), !is.na(Control.SD),
-         !is.na(Experimental.N), !is.na(Control.N)) %>%
-  mutate(
-    yi_raw = Experimental.mean - Control.mean,
-    vi_raw = Experimental.SD^2 / Experimental.N + Control.SD^2 / Control.N
-  )
+raw_dat <- dat %>% filter(is.finite(raw_variance)) %>% mutate(yi_raw = raw_md, vi_raw = raw_variance)
 
 raw_summary_rows <- list(); idx <- 1
 raw_keys <- raw_dat %>% distinct(analysis_id, Analysis.name)
@@ -289,8 +325,7 @@ cochrane_reported_full <- overall %>%
             cochrane_estimate = Mean, cochrane_ci_low = CI.start,
             cochrane_ci_high = CI.end, cochrane_p_value = Effect.P,
             cochrane_ci_method = CI.method)
-repro <- summary_tbl %>%
-  filter(scenario == "Cochrane class pool") %>%
+repro <- fit_source_pool() %>%
   left_join(cochrane_reported, by = "analysis_id") %>%
   mutate(abs_difference = abs(estimate - cochrane_estimate))
 

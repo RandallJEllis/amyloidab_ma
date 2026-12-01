@@ -55,6 +55,7 @@
       <dt>Placebo-adjusted amyloid removal</dt><dd>${number(t.reduction_cl, 2)} CL${t.reduction_cl < 0 ? " (more amyloid than placebo)" : ""}</dd>
       <dt>Clinical effect · treatment minus placebo</dt><dd>${number(t.effect)} SMD<br>95% CI ${number(t.ci_low)} to ${number(t.ci_high)}</dd>
       <dt>Regression weight</dt><dd>${t.weight_percent == null ? "Not available: model not estimable" : `${t.weight_percent.toFixed(1)}%`}</dd>
+      <dt>Clinical timing</dt><dd>${t.clinical_week == null ? `Nominal week ${t.timing_reference_week}` : `Verified week ${t.clinical_week}`}</dd>
       <dt>PET timing</dt><dd>${t.pet_week == null ? "Unverified" : `Week ${t.pet_week}`}</dd></dl>
       <p><strong>${esc(t.pairing_status)}</strong></p><p>${esc(t.mapping_note)}</p><p>PET source: ${esc(t.amyloid_source)}</p>
       <p><a href="${esc(paper.url)}" target="_blank" rel="noopener">${esc(paper.label)} ↗</a></p>`;
@@ -79,7 +80,7 @@
     if (!trials.some(t => t.study === selectedTrial)) selectedTrial = trials[0]?.study;
     $("#clearance-scope-note").textContent = current.scope === "all_pet"
       ? "Includes every recorded numeric PET value for this outcome, including small reductions and increases. No minimum clearance or approval requirement. Some PET measurements have uncertain or mismatched timing; inspect the trial details below."
-      : "Sensitivity analysis: retains PET measurements within ±13 weeks of the nominal 78-week clinical endpoint. Unknown PET timing is excluded. This approximate screen does not verify dose, population or the underlying source measurement.";
+      : "Retains PET measurements within 13 weeks of the verified clinical visit, using week 78 when the exact visit is unverified. Dose, population and source values may require further review.";
     const direction = /MMSE/.test(current.outcome) ? "Positive" : "Negative";
     const spansZero = current.ci_low <= 0 && current.ci_high >= 0;
     $("#clearance-status").innerHTML = `<div class="clearance-metrics"><div><span>Clinical effect per additional 10 CL removed</span><strong class="clearance-slope">${number(current.slope_per_10cl)}</strong><span>${current.status === "estimated" ? "SMD / 10 CL" : "Slope not estimable"}</span></div><div><span>95% confidence interval</span><strong>${current.status === "estimated" ? `${number(current.ci_low)} to ${number(current.ci_high)}` : "—"}</strong></div><div><span>Contributing trials / drugs</span><strong>${current.k} / ${current.agents}</strong></div><div><span>P value</span><strong>${current.p_value == null ? "—" : fmtP(current.p_value)}</strong></div></div><p class="clearance-direction">${current.status === "estimated" ? `${direction} slopes favor greater benefit with greater removal. ${spansZero ? "The confidence interval includes zero." : "The confidence interval excludes zero in this exploratory specification."}` : esc(current.reason)} Few trials: interpret the slope and its uncertainty together.</p>`;

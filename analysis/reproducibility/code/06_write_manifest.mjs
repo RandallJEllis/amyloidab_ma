@@ -23,6 +23,7 @@ const describe = path => {
   if (path.startsWith("manuscript/")) return ["generated manuscript", "code/09_manuscript.mjs", "Methods, Results and numerical supplement generated from release outputs"];
   if (path === "renv.lock") return ["environment lock", "renv snapshot", "Pinned R and dependency versions"];
   if (path.startsWith("data/raw/cochrane/")) return ["raw input", "Cochrane CD016297 data package", "Unmodified source file supplied with the review data package"];
+  if (path.startsWith("data/curated/")) return ["trial-report adjudications", "Published primary trial reports", "Verified outcome visits, estimands and adjusted clinical contrasts"];
   if (path.startsWith("results/primary/")) return ["published primary result", "code/01_primary_reanalysis.R", "Versioned primary analysis snapshot"];
   if (path.startsWith("results/extended/")) return ["published extended result", "code/02_extended_reanalysis.R", "Versioned extended analysis snapshot"];
   if (path.startsWith("results/reports/")) return ["presentation artifact", "original project report/workbook builders", "Human-readable report or workbook; not an analysis input"];

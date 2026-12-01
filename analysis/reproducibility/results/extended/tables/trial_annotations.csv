@@ -2,11 +2,11 @@ Study,agent,target_class,target_detail,termination_status,termination_reason,bio
 EMERGE 2022,Aducanumab,Aggregated/fibrillar Aβ,Aggregated soluble oligomers and insoluble fibrils,Early terminated,Futility,Required,Cochrane CD016297 refs 97/111 and study description
 ENGAGE 2022,Aducanumab,Aggregated/fibrillar Aβ,Aggregated soluble oligomers and insoluble fibrils,Early terminated,Futility,Required,Cochrane CD016297 refs 97/111 and study description
 ENVISION,Aducanumab,Aggregated/fibrillar Aβ,Aggregated soluble oligomers and insoluble fibrils,Early terminated,Reason not reported,Required,Cochrane CD016297 ref 99 and study description
-3000 Non Carriers 2016,Bapineuzumab,Aggregated/fibrillar Aβ,N-terminal epitope; monomer and aggregated Aβ,Early terminated,Symptomatic ARIA-E,Not required,Cochrane CD016297 ref 107 and study description
-3001 Carriers 2016,Bapineuzumab,Aggregated/fibrillar Aβ,N-terminal epitope; monomer and aggregated Aβ,Early terminated,Symptomatic ARIA-E,Not required,Cochrane CD016297 ref 108 and study description
+3000 Non Carriers 2016,Bapineuzumab,Aggregated/fibrillar Aβ,N-terminal epitope; monomer and aggregated Aβ,Early terminated,Lack of efficacy in companion studies 301 and 302,Not required,Vandenberghe 2016 doi:10.1186/s13195-016-0189-7; separate 2.0 mg/kg arm stopped for symptomatic ARIA-E
+3001 Carriers 2016,Bapineuzumab,Aggregated/fibrillar Aβ,N-terminal epitope; monomer and aggregated Aβ,Early terminated,Lack of efficacy in companion studies 301 and 302,Not required,"Vandenberghe 2016 doi:10.1186/s13195-016-0189-7, Methods"
 Bapineuzumab-301 2014,Bapineuzumab,Aggregated/fibrillar Aβ,N-terminal epitope; monomer and aggregated Aβ,Completed,Completed,Not required,Cochrane CD016297 refs 103/134-136
 Bapineuzumab-302 2014,Bapineuzumab,Aggregated/fibrillar Aβ,N-terminal epitope; monomer and aggregated Aβ,Completed,Completed,Not required,Cochrane CD016297 refs 109/137
-CREAD 2 2022,Crenezumab,Soluble aggregate-preferring,Monomeric and oligomeric Aβ; higher affinity for oligomers,Early terminated,Futility,Required,Cochrane CD016297 ref 112
+CREAD 2 2022,Crenezumab,Soluble aggregate-preferring,Monomeric and oligomeric Aβ; higher affinity for oligomers,Early terminated,Futility,Required,Ostrowitzki 2022 doi:10.1001/jamaneurol.2022.2909; stopped after the prespecified CREAD interim analysis
 CREAD 2022,Crenezumab,Soluble aggregate-preferring,Monomeric and oligomeric Aβ; higher affinity for oligomers,Early terminated,Futility,Required,Cochrane CD016297 ref 101
 TRAILBLAZER-ALZ 2 2023,Donanemab,Pyroglutamate plaque Aβ,N-terminal pyroglutamate-modified Aβ in deposited plaque,Completed,Completed,Required,Cochrane CD016297 ref 105
 SCarlet RoAD 2017,Gantenerumab,Aggregated/fibrillar Aβ,Conformational epitope on aggregated fibrils and plaques,Early terminated,Futility,Required,Cochrane CD016297 ref 102

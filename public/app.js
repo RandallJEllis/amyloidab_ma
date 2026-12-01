@@ -41,7 +41,7 @@ const conditionProfiles = {
     papers: ["aducanumab", "gantenerumab", "donanemab", "lecanemab"],
   },
   "Cochrane class pool": {
-    description: "The Cochrane review’s prespecified class-wide comparison. It retains every eligible antibody trial for a given endpoint, regardless of amyloid biomarker entry, demonstrated plaque removal, regulatory generation, or current availability.",
+    description: "Includes all eligible antibodies for each endpoint after verified follow-up corrections. The reproducibility package also provides the original Cochrane comparison.",
     papers: ["aducanumab","bapineuzumab","crenezumab","gantenerumab","donanemab","lecanemab","solanezumab"],
   },
   "Biomarker-confirmed": {
@@ -220,7 +220,7 @@ function renderExplorer() {
   document.querySelectorAll('input[name="scenario"]').forEach(input => input.addEventListener("change", event => { selectedScenario=event.target.value; renderExplorer(); document.querySelector('input[name="scenario"]:checked').focus(); }));
   const measure = thresholdFor(selectedOutcome) ? "MD · points" : "SMD";
   const secondary = thresholdFor(selectedOutcome) && standardized ? `<p class="raw-note">Standardized estimate: <strong>${fmt(standardized.estimate)} SMD</strong> (95% CI ${fmt(standardized.ci_low)} to ${fmt(standardized.ci_high)}).</p>` : "";
-  document.querySelector("#selected-result").innerHTML = `<div class="result-topline"><div><p class="eyebrow">Selected specification</p><h3>${esc(scenarioShort[selected.scenario]||selected.scenario)}</h3></div><span class="analysis-id">Analysis ${esc(selected.analysis_id)}</span></div><div class="big-estimate"><span>${fmt(selected.estimate)}</span><div><strong>${measure}</strong><small>95% CI ${fmt(selected.ci_low)} to ${fmt(selected.ci_high)}</small></div></div><div class="estimate-ruler">${thresholdLines(selectedOutcome,range,"meaningful-line ruler-meaningful")}<span class="ruler-null"></span><span class="ruler-ci" style="left:${position(selected.ci_low,range)}%;width:${position(selected.ci_high,range)-position(selected.ci_low,range)}%"></span><span class="ruler-point" style="left:${position(selected.estimate,range)}%"></span></div><div class="metric-grid"><div><span>Trials</span><strong>${selected.k}</strong></div><div><span>Heterogeneity</span><strong>I² ${selected.i2==null?"—":Math.round(selected.i2)+"%"}</strong></div><div><span>P value</span><strong>${fmtP(selected.p_value)}</strong></div><div><span>Versus class pool</span><strong>${delta>.005?Math.round(delta/Math.abs(classRow.estimate)*100)+"% larger":delta<-.005?"smaller":"similar"}</strong></div></div><div class="interpretation"><strong>What changed?</strong><p>${selected.scenario==="Cochrane class pool"?"This is the locked class-wide reference and includes antibodies regardless of plaque clearance.":`${esc(scenarioShort[selected.scenario])} changes the evidence from ${classRow?.k||"the"} to ${selected.k} trials. ${delta>0?"The estimated benefit becomes larger.":"The estimated benefit does not become larger."}`}</p><p><strong>Clinical context:</strong> ${esc(thresholdAssessment(selected))}</p>${secondary}</div>`;
+  document.querySelector("#selected-result").innerHTML = `<div class="result-topline"><div><p class="eyebrow">Selected specification</p><h3>${esc(scenarioShort[selected.scenario]||selected.scenario)}</h3></div><span class="analysis-id">Analysis ${esc(selected.analysis_id)}</span></div><div class="big-estimate"><span>${fmt(selected.estimate)}</span><div><strong>${measure}</strong><small>95% CI ${fmt(selected.ci_low)} to ${fmt(selected.ci_high)}</small></div></div><div class="estimate-ruler">${thresholdLines(selectedOutcome,range,"meaningful-line ruler-meaningful")}<span class="ruler-null"></span><span class="ruler-ci" style="left:${position(selected.ci_low,range)}%;width:${position(selected.ci_high,range)-position(selected.ci_low,range)}%"></span><span class="ruler-point" style="left:${position(selected.estimate,range)}%"></span></div><div class="metric-grid"><div><span>Trials</span><strong>${selected.k}</strong></div><div><span>Heterogeneity</span><strong>I² ${selected.i2==null?"—":Math.round(selected.i2)+"%"}</strong></div><div><span>P value</span><strong>${fmtP(selected.p_value)}</strong></div><div><span>Versus class pool</span><strong>${delta>.005?Math.round(delta/Math.abs(classRow.estimate)*100)+"% larger":delta<-.005?"smaller":"similar"}</strong></div></div><div class="interpretation"><strong>What changed?</strong><p>${selected.scenario==="Cochrane class pool"?"The class-wide reference includes all eligible antibodies for this corrected follow-up window.":`${esc(scenarioShort[selected.scenario])} changes the evidence from ${classRow?.k||"the"} to ${selected.k} trials. ${delta>0?"The estimated benefit becomes larger.":"The estimated benefit does not become larger."}`}</p><p><strong>Clinical context:</strong> ${esc(thresholdAssessment(selected))}</p>${secondary}</div>`;
   document.querySelector("#specification-forest").innerHTML = `${forestAxis(selectedOutcome,range)}${rows.map(row=>forestRow(row,range)).join("")}${thresholdNote(selectedOutcome)}`;
   renderExplorerStudies();
   renderAgents();
@@ -247,6 +247,19 @@ function renderAgents() {
 }
 
 function renderFixedSections() {
+  for (const card of document.querySelectorAll("[data-headline-analysis]")) {
+    const row = evidence.outcomeSensitivities.find(r =>
+      r.analysis_id === card.dataset.headlineAnalysis && r.scenario === card.dataset.headlineScenario);
+    const format = value => row.measure === "RR" ? value.toFixed(2) : fmt(value);
+    card.querySelector(".stat-value").textContent = `${row.measure} ${format(row.estimate)}`;
+    card.querySelector(".interval").textContent = `95% CI ${format(row.ci_low)} to ${format(row.ci_high)}`;
+    card.querySelector(".stat-count").textContent = `${row.k} contributing trials`;
+  }
+  const termination = evidence.terminationSensitivities.filter(row => row.analysis_id === "1.1");
+  const allTrials = termination.find(row => row.scenario === "Cochrane class pool");
+  const withoutFutility = termination.find(row => row.scenario === "Exclude futility-terminated trials");
+  document.querySelector("#termination-note").textContent =
+    `ADAS-Cog at 18 months changes from SMD ${fmt(allTrials.estimate)} to ${fmt(withoutFutility.estimate)} after excluding trials stopped after interim futility decisions.`;
   const heroSmd = evidence.outcomeSensitivities.filter(row=>row.outcome==="ADAS-Cog scale at 18 months" && row.measure==="SMD" && ["Cochrane class pool","Response primary: clearing approved-generation trials","Currently active agents: lecanemab + donanemab"].includes(row.scenario));
   const hero = displayRows(heroSmd, evidence.rawMeanDifferences, "ADAS-Cog scale at 18 months", "scenario");
   const heroRange = plotRange(hero, "ADAS-Cog scale at 18 months");
@@ -319,12 +332,12 @@ function effectCell(row) {
 
 function rawCell(row) {
   if (!row) return `<span class="muted">Not available</span>`;
-  return `<strong>MD ${fmt(row.estimate)}</strong><small>95% CI ${fmt(row.ci_low)} to ${fmt(row.ci_high)}</small>`;
+  return `<strong>MD ${fmt(row.estimate)}</strong><small>95% CI ${fmt(row.ci_low)} to ${fmt(row.ci_high)} · ${row.k} ${row.k === 1 ? "trial" : "trials"}</small>`;
 }
 
 function deltaCell(row, reference) {
   if (!row || !reference) return `<span class="muted">Not estimable</span>`;
-  if (row.scenario === "Cochrane class pool") return `<strong>Reference</strong><small>Locked class pool</small>`;
+  if (row.scenario === "Cochrane class pool") return `<strong>Reference</strong><small>All antibodies</small>`;
   const delta = row.estimate - reference.estimate;
   const percent = reference.estimate === 0 ? null : (Math.abs(row.estimate) - Math.abs(reference.estimate)) / Math.abs(reference.estimate) * 100;
   return `<strong>${fmt(delta)} ${row.measure}</strong><small>${percent == null ? "—" : `${percent >= 0 ? "+" : ""}${percent.toFixed(0)}% effect magnitude`}</small>`;
@@ -343,13 +356,15 @@ function renderConditionStatistics() {
     if (!pooled) return `<tr><th scope="row">${esc(scenarioShort[scenario])}</th><td colspan="9"><span class="muted">No pooled estimate for this endpoint and condition.</span></td></tr>`;
     return `<tr><th scope="row">${esc(scenarioShort[scenario])}</th><td>${pooled.k}</td><td>${participantCount(selectedConditionOutcome, scenario).toLocaleString()}</td><td>${effectCell(pooled)}</td><td>${rawCell(raw)}</td><td>${pooled.i2==null?"—":`${pooled.i2.toFixed(1)}%`}</td><td>${pooled.tau2==null?"—":pooled.tau2.toFixed(4)}</td><td>${fmtP(pooled.p_value)}</td><td>${deltaCell(pooled, reference)}</td><td>${thresholdCell(raw, pooled)}</td></tr>`;
   }).join("");
-  document.querySelector("#condition-statistics").innerHTML = `<div class="table-wrap condition-table-wrap"><table><thead><tr><th>Condition</th><th>Trials</th><th>Participants</th><th>Pooled effect</th><th>Raw scale</th><th>I²</th><th>τ²</th><th>P</th><th>Change vs all antibodies</th><th>Clinical-threshold context</th></tr></thead><tbody>${rows}</tbody></table></div><p class="condition-table-note">Participant totals sum the analysis populations represented by contributing trial rows. Pooled effects use SMD for continuous outcomes and RR for binary outcomes; raw mean differences are shown when the Cochrane package provides compatible point-scale data. Specification deltas describe movement from the class pool and are not formal interaction tests.</p>`;
+  document.querySelector("#condition-statistics").innerHTML = `<div class="table-wrap condition-table-wrap"><table><thead><tr><th>Condition</th><th>Trials</th><th>Participants</th><th>Pooled effect</th><th>Raw scale</th><th>I²</th><th>τ²</th><th>P</th><th>Change vs all antibodies</th><th>Clinical-threshold context</th></tr></thead><tbody>${rows}</tbody></table></div><p class="condition-table-note">Participant totals sum the analysis populations represented by contributing trial rows. Pooled effects use SMD for continuous outcomes and RR for binary outcomes; point-scale estimates use published adjusted contrasts where verified and exported arm summaries elsewhere. Specification deltas describe movement from the class pool and are not formal interaction tests.</p>`;
 }
 
 function provenanceFor(row) {
   const annotation = evidence.trialAnnotations.find(item => item.Study === row.study);
   const paper = trialPaperForStudy(row.study);
-  return `<details class="provenance"><summary>Sources</summary><dl><div><dt>Clinical outcome</dt><dd>Cochrane analysis ${esc(row.analysis_id)} · <a href="${paper.url}" target="_blank" rel="noopener">${esc(paper.label)}</a></dd></div><div><dt>Biomarker entry</dt><dd>${row.biomarker_confirmed?"Required":"Not uniformly required"} · ${esc(annotation?.status_source||"Cochrane study description")}</dd></div><div><dt>Amyloid clearance</dt><dd>${row.amyloid_change_cl==null?"No matched estimate":`${fmt(row.amyloid_change_cl,1)} CL`} · ${esc(row.amyloid_source||"Not available")} ${row.mapping_note?`(${esc(row.mapping_note)})`:""}</dd></div><div><dt>Trial status</dt><dd>${esc(annotation?.termination_reason||"Not annotated")} · ${esc(annotation?.status_source||"Cochrane study description")}</dd></div><div><dt>Release verified</dt><dd>${esc(evidence.generated)}</dd></div></dl></details>`;
+  const input = evidence.calculationInputs.find(r => r.analysis_id === row.analysis_id && r.study === row.study);
+  const visit = input?.clinical_week == null ? "" : ` · Week ${input.clinical_week}`;
+  return `<details class="provenance"><summary>Sources</summary><dl><div><dt>Clinical outcome</dt><dd>Cochrane export ${esc(row.source_analysis_id)}${visit} · <a href="${paper.url}" target="_blank" rel="noopener">${esc(paper.label)}</a></dd></div><div><dt>Biomarker entry</dt><dd>${row.biomarker_confirmed?"Required":"Not uniformly required"} · Cochrane study description</dd></div><div><dt>Amyloid clearance</dt><dd>${row.amyloid_change_cl==null?"No matched estimate":`${fmt(row.amyloid_change_cl,1)} CL`} · ${esc(row.amyloid_source||"Not available")} ${row.mapping_note?`(${esc(row.mapping_note)})`:""}</dd></div><div><dt>Trial status</dt><dd>${esc(annotation?.termination_reason||"Not annotated")} · ${esc(annotation?.status_source||"Cochrane study description")}</dd></div><div><dt>Release verified</dt><dd>${esc(evidence.generated)}</dd></div></dl></details>`;
 }
 
 function renderConditionMatrix() {
