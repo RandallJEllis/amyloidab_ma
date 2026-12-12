@@ -1,6 +1,6 @@
 # Methods and Results: exploratory reanalysis
 
-Release 0.5.1; generated 2026-12-01. Source literature search through 2025-08-07. This document is a submission draft; independent extraction verification remains pending.
+Release 0.6.0; generated 2026-12-01. Source literature search through 2025-08-07. This document is a submission draft; independent extraction verification remains pending.
 
 ## Methods
 
@@ -20,7 +20,7 @@ Reproduction includes fresh-output integrity checks, complete CSV snapshot compa
 
 ## Results
 
-The registry contains 17 study labels and 355 primary condition–outcome estimates. Contributing counts vary by endpoint and condition; the registry does not count repeated endpoint observations as additional participants. The release difference ledger compares this release with v0.5.0. It records changes in trial counts, point estimates and intervals.
+The registry contains 17 study labels and 355 primary condition–outcome estimates. Contributing counts vary by endpoint and condition; the registry does not count repeated endpoint observations as additional participants. The release difference ledger compares this release with v0.5.1. It records changes in trial counts, point estimates and intervals.
 
 ### Principal 18-month outcomes
 
@@ -568,6 +568,69 @@ The continuous explorer uses SMD outcomes at 18 months. Its all-PET specificatio
 | MMSE scale at 18 months | time_screen | 3 | NA | NA to NA | NA | not_estimable |
 
 Every trial and drug omission, including insufficient-data fits, is reported in results/audit/tables/continuous_clearance_sensitivity.csv. These exploratory analyses have no multiplicity adjustment and cannot establish individual-level mediation or clinical meaningfulness. Full inputs, decisions and curves are preserved in the companion CSV and JSON files.
+
+### CDR-SB sensitivity analyses
+
+The timing analysis retains the release SMD inputs and checks the CDR-SB visits against source reports. The clinical windows are weeks 76–80, 100–108, and 109 onward. Within each window we compare the full release cohort with eligibility by clinical week, PET availability, and an absolute PET-to-clinical gap of at most 13 or 4 weeks. The PET-based specifications are shown with and without the existing ≥10 Centiloid restriction. Timing eligibility uses the documented PET visit for the inherited mapping. It does not verify matching PET populations, regimens, or Centiloid estimates. The three windows are analyzed independently. The 24-month and later windows contain different trial sets from the 18-month window.
+
+The two-trial analysis compares the reported adjusted change-from-baseline contrasts with the release's arm-based inputs for CLARITY AD and the combined population of TRAILBLAZER-ALZ 2. The adjusted standard errors come from the published 95% intervals. We use common-effect Wald, REML Wald, REML Hartung–Knapp, and modified Hartung–Knapp with the variance adjustment bounded below by one. We also report Wald intervals conditional on fixed heterogeneity standard deviations of 0.10, 0.25 and 0.50 CDR-SB points. Those values are sensitivity assumptions. Hartung–Knapp uses one residual degree of freedom for these two trials. The pooled estimate describes a summary of two placebo comparisons. [CLARITY AD](https://doi.org/10.1056/NEJMoa2212948) · [TRAILBLAZER-ALZ 2](https://doi.org/10.1001/jama.2023.13239) · [Cochrane guidance on pooling few studies](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10)
+
+#### Clinical follow-up and PET timing
+
+Negative SMDs favor antibody treatment. At 18 months, requiring recorded PET drops ENVISION and the two solanezumab analysis units. The timing restriction additionally drops CREAD 2 because its recorded PET visit is 24 weeks before its CDR-SB visit. The 13- and 4-week rules retain the same four trials, all above the clearance cutoff. These data therefore cannot distinguish the timing restriction from the clearance restriction at 18 months. At 24 months the joint restriction leaves only SCarlet RoAD. Beyond 24 months both GRADUATE comparisons remain eligible.
+
+| Clinical window | Condition | k | SMD | 95% CI | Status |
+|---|---|---:|---:|---:|---|
+| 18 months | All release comparisons | 8 | -0.141 | -0.266 to -0.017 | Pooled |
+| 18 months | Verified clinical window | 8 | -0.141 | -0.266 to -0.017 | Pooled |
+| 18 months | Recorded PET | 5 | -0.191 | -0.390 to 0.008 | Pooled |
+| 18 months | Recorded PET and ≥10 CL | 4 | -0.177 | -0.380 to 0.025 | Pooled |
+| 18 months | PET within 13 weeks | 4 | -0.177 | -0.380 to 0.025 | Pooled |
+| 18 months | PET within 13 weeks and ≥10 CL | 4 | -0.177 | -0.380 to 0.025 | Pooled |
+| 18 months | PET within 4 weeks | 4 | -0.177 | -0.380 to 0.025 | Pooled |
+| 18 months | PET within 4 weeks and ≥10 CL | 4 | -0.177 | -0.380 to 0.025 | Pooled |
+| 24 months | All release comparisons | 3 | 0.043 | -0.107 to 0.193 | Pooled |
+| 24 months | Verified clinical window | 3 | 0.043 | -0.107 to 0.193 | Pooled |
+| 24 months | Recorded PET | 2 | 0.057 | -0.115 to 0.230 | Pooled |
+| 24 months | Recorded PET and ≥10 CL | 1 | 0.051 | -0.161 to 0.263 | Single trial |
+| 24 months | PET within 13 weeks | 2 | 0.057 | -0.115 to 0.230 | Pooled |
+| 24 months | PET within 13 weeks and ≥10 CL | 1 | 0.051 | -0.161 to 0.263 | Single trial |
+| 24 months | PET within 4 weeks | 2 | 0.057 | -0.115 to 0.230 | Pooled |
+| 24 months | PET within 4 weeks and ≥10 CL | 1 | 0.051 | -0.161 to 0.263 | Single trial |
+| Above 24 months | All release comparisons | 2 | -0.070 | -0.159 to 0.019 | Pooled |
+| Above 24 months | Verified clinical window | 2 | -0.070 | -0.159 to 0.019 | Pooled |
+| Above 24 months | Recorded PET | 2 | -0.070 | -0.159 to 0.019 | Pooled |
+| Above 24 months | Recorded PET and ≥10 CL | 2 | -0.070 | -0.159 to 0.019 | Pooled |
+| Above 24 months | PET within 13 weeks | 2 | -0.070 | -0.159 to 0.019 | Pooled |
+| Above 24 months | PET within 13 weeks and ≥10 CL | 2 | -0.070 | -0.159 to 0.019 | Pooled |
+| Above 24 months | PET within 4 weeks | 2 | -0.070 | -0.159 to 0.019 | Pooled |
+| Above 24 months | PET within 4 weeks and ≥10 CL | 2 | -0.070 | -0.159 to 0.019 | Pooled |
+
+#### Two-trial pooled estimates
+
+| Placebo comparison | Visit week | Published adjusted CDR-SB MD | 95% CI |
+|---|---:|---:|---:|
+| [TRAILBLAZER-ALZ 2 2023](https://doi.org/10.1001/jama.2023.13239) | 76 | -0.700 | -0.950 to -0.450 |
+| [CLARITY AD 2023](https://doi.org/10.1056/NEJMoa2212948) | 79 | -0.450 | -0.670 to -0.230 |
+
+| Inputs | Method | CDR-SB MD | 95% CI |
+|---|---|---:|---:|
+| Published adjusted contrasts | Common-effect Wald | -0.559 | -0.724 to -0.394 |
+| Published adjusted contrasts | REML Wald | -0.568 | -0.812 to -0.323 |
+| Published adjusted contrasts | REML Hartung–Knapp | -0.568 | -2.153 to 1.018 |
+| Published adjusted contrasts | REML modified Hartung–Knapp | -0.568 | -2.153 to 1.018 |
+| Published adjusted contrasts | Wald at fixed τ = 0.10 | -0.566 | -0.782 to -0.350 |
+| Published adjusted contrasts | Wald at fixed τ = 0.25 | -0.572 | -0.956 to -0.188 |
+| Published adjusted contrasts | Wald at fixed τ = 0.50 | -0.574 | -1.287 to 0.139 |
+| Release arm summaries | Common-effect Wald | -0.553 | -0.722 to -0.384 |
+| Release arm summaries | REML Wald | -0.564 | -0.808 to -0.320 |
+| Release arm summaries | REML Hartung–Knapp | -0.564 | -2.146 to 1.018 |
+| Release arm summaries | REML modified Hartung–Knapp | -0.564 | -2.146 to 1.018 |
+| Release arm summaries | Wald at fixed τ = 0.10 | -0.562 | -0.781 to -0.342 |
+| Release arm summaries | Wald at fixed τ = 0.25 | -0.571 | -0.957 to -0.184 |
+| Release arm summaries | Wald at fixed τ = 0.50 | -0.574 | -1.288 to 0.140 |
+
+Using reported adjusted contrasts produces a similar pooled estimate to using the release inputs. The choice of interval method makes a much larger difference. The Hartung–Knapp and fixed τ = 0.50 intervals include zero for the pooled mean even though the published intervals for each pivotal trial favor treatment. With two distinct drugs represented by one trial each, heterogeneity is poorly estimated.
 
 ### Extended results
 

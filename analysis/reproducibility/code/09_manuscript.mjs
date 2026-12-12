@@ -14,7 +14,39 @@ const synchronizedMethods = methods
   .replace("an operational ≥10-CL reduction condition", "operational ≥10-CL and threshold-ladder reduction conditions")
   .replace("PET reduction cutoffs (none, __CLEARANCE_CUTOFFS__ CL)", `PET reduction cutoffs (${cutoffList} CL)`);
 const continuous = `### Continuous-clearance models\n\nThe continuous explorer uses SMD outcomes at 18 months. Its all-PET specification includes every recorded numeric mapping for that endpoint, with no minimum-clearance or approval restriction. The timing sensitivity requires PET within 13 weeks of the verified clinical visit, with week 78 as the nominal fallback. PET dose, population and source values may still require verification. Models use REML, an estimated intercept and Hartung–Knapp inference with k − 2 degrees of freedom. Pointwise 95% confidence bands describe the fitted mean association within the observed PET range, not predictions for new trials or patients. Bubble areas reflect inverse (clinical sampling variance + residual heterogeneity) weights. Fewer than four trials or fewer than two distinct PET values are reported as not estimable; this computational minimum does not establish reliable inference. PET predictor uncertainty remains unmodelled.\n\n| Outcome | PET scope | k | SMD slope per 10 CL | 95% CI | P | Status |\n|---|---|---:|---:|---|---:|---|\n${evidence.continuousClearance.map(m=>`| ${m.outcome} | ${m.scope} | ${m.k} | ${number(m.slope_per_10cl)} | ${number(m.ci_low)} to ${number(m.ci_high)} | ${number(m.p_value)} | ${m.status} |`).join('\n')}\n\nEvery trial and drug omission, including insufficient-data fits, is reported in results/audit/tables/continuous_clearance_sensitivity.csv. These exploratory analyses have no multiplicity adjustment and cannot establish individual-level mediation or clinical meaningfulness. Full inputs, decisions and curves are preserved in the companion CSV and JSON files.\n\n`;
-await writeFile('generated/manuscript/methods-results.md',synchronizedMethods.replace('### Extended results',continuous+'### Extended results'));
+const cdrSb = evidence.cdrSbSensitivity;
+const interval = row => `${number(row.ci_low)} to ${number(row.ci_high)}`;
+const inputLabels = {reported_adjusted: 'Published adjusted contrasts', release_arm_summary: 'Release arm summaries'};
+const cdrMethods = `### CDR-SB sensitivity analyses
+
+The timing analysis retains the release SMD inputs and checks the CDR-SB visits against source reports. The clinical windows are weeks 76–80, 100–108, and 109 onward. Within each window we compare the full release cohort with eligibility by clinical week, PET availability, and an absolute PET-to-clinical gap of at most 13 or 4 weeks. The PET-based specifications are shown with and without the existing ≥10 Centiloid restriction. Timing eligibility uses the documented PET visit for the inherited mapping. It does not verify matching PET populations, regimens, or Centiloid estimates. The three windows are analyzed independently. The 24-month and later windows contain different trial sets from the 18-month window.
+
+The two-trial analysis compares the reported adjusted change-from-baseline contrasts with the release's arm-based inputs for CLARITY AD and the combined population of TRAILBLAZER-ALZ 2. The adjusted standard errors come from the published 95% intervals. We use common-effect Wald, REML Wald, REML Hartung–Knapp, and modified Hartung–Knapp with the variance adjustment bounded below by one. We also report Wald intervals conditional on fixed heterogeneity standard deviations of 0.10, 0.25 and 0.50 CDR-SB points. Those values are sensitivity assumptions. Hartung–Knapp uses one residual degree of freedom for these two trials. The pooled estimate describes a summary of two placebo comparisons. [CLARITY AD](https://doi.org/10.1056/NEJMoa2212948) · [TRAILBLAZER-ALZ 2](https://doi.org/10.1001/jama.2023.13239) · [Cochrane guidance on pooling few studies](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10)
+
+#### Clinical follow-up and PET timing
+
+Negative SMDs favor antibody treatment. At 18 months, requiring recorded PET drops ENVISION and the two solanezumab analysis units. The timing restriction additionally drops CREAD 2 because its recorded PET visit is 24 weeks before its CDR-SB visit. The 13- and 4-week rules retain the same four trials, all above the clearance cutoff. These data therefore cannot distinguish the timing restriction from the clearance restriction at 18 months. At 24 months the joint restriction leaves only SCarlet RoAD. Beyond 24 months both GRADUATE comparisons remain eligible.
+
+| Clinical window | Condition | k | SMD | 95% CI | Status |
+|---|---|---:|---:|---:|---|
+${cdrSb.timing.map(row => `| ${row.window} | ${row.scenario} | ${row.k} | ${number(row.estimate)} | ${interval(row)} | ${row.status} |`).join('\n')}
+
+#### Two-trial pooled estimates
+
+| Placebo comparison | Visit week | Published adjusted CDR-SB MD | 95% CI |
+|---|---:|---:|---:|
+${cdrSb.intervalInputs.map(row => `| [${row.study}](${row.contrast_source_url}) | ${row.clinical_week} | ${number(row.adjusted_md)} | ${number(row.adjusted_ci_low)} to ${number(row.adjusted_ci_high)} |`).join('\n')}
+
+| Inputs | Method | CDR-SB MD | 95% CI |
+|---|---|---:|---:|
+${cdrSb.intervals.map(row => `| ${inputLabels[row.input_set]} | ${row.scenario} | ${number(row.estimate)} | ${interval(row)} |`).join('\n')}
+
+Using reported adjusted contrasts produces a similar pooled estimate to using the release inputs. The choice of interval method makes a much larger difference. The Hartung–Knapp and fixed τ = 0.50 intervals include zero for the pooled mean even though the published intervals for each pivotal trial favor treatment. With two distinct drugs represented by one trial each, heterogeneity is poorly estimated.
+
+`;
+await writeFile('generated/manuscript/methods-results.md', synchronizedMethods
+  .replace('compares this release with v0.5.0', 'compares this release with v0.5.1')
+  .replace('### Extended results', continuous + cdrMethods + '### Extended results'));
 const extended = JSON.parse(await readFile('generated/extended/extended_results.json','utf8'));
 const cell = v => String(v ?? 'NA').replaceAll('|','\\|').replaceAll('\n',' ');
 let supplement = `# Extended numerical results\n\nEvidence ${evidence.evidenceVersion}, ${evidence.generated}. Generated without manual numerical transcription. These exploratory analyses are subject to the limitations in methods-results.md and AUDIT.md. NA denotes unavailable or not estimable.\n`;

@@ -1,3 +1,9 @@
+# CDR-SB sensitivity analyses, 1 December 2026
+
+The timing check uses source-dated CDR-SB visits at weeks 76–80, 100–108, and 109 or later. It retains the release SMDs and Centiloid estimates. CLARITY AD's clinical and PET endpoints use the FDA review's week 79 in this check. CREAD and CREAD 2 PET timing follows the compilation underlying those inherited estimates, with PET dose, population, and magnitude outside this timing check. Source locators and eligibility decisions are in the timing input CSV. [CLARITY AD FDA review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761269Orig1s001.pdf) · [Imbimbo et al., Table 1](https://doi.org/10.1093/brain/awae216)
+
+The two-trial interval check includes each pivotal trial's published adjusted CDR-SB contrast. With one trial per drug, the pooled interval is sensitive to the method for handling heterogeneity. The fixed heterogeneity settings show conditional uncertainty across a range of τ values in CDR-SB points. The follow-up and interval analyses are exploratory.
+
 # Trial-report corrections, 1 December 2026
 
 [clinical_contrasts.csv](data/curated/clinical_contrasts.csv) records the seven reviewed source rows, original Cochrane IDs, corrected analysis IDs, exact visits and instruments, doses, populations, and trial-reported adjusted MDs and confidence limits. The SCarlet RoAD 225 mg comparisons excluded APOE ε4 homozygotes. EXPEDITION 3 reported secondary endpoint contrasts descriptively after the primary endpoint missed its statistical criterion. The other arm-based MDs retain unverified estimands. The EXPEDITION 3 SMDs still represent the exported final-score contrasts. Percent slowing requires the verified adjusted contrast and placebo decline from the same trial analysis.

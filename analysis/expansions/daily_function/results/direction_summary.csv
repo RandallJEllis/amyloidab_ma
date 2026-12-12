@@ -1,0 +1,5 @@
+"cohort","analysis_units","function_point_favors","function_interval_favors","function_test_passed","all_three_points_favor","all_three_intervals_favor"
+"all_matched",8,8,4,3,6,3
+"exclude_sparse_visit",6,6,4,3,5,3
+"exclude_sparse_and_pooled_subgroup",5,5,4,3,4,3
+"clarity_and_trailblazer",2,2,2,2,2,2

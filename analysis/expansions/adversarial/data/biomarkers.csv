@@ -1,0 +1,20 @@
+trial,population,endpoint,week,unit,placebo_change,active_change,placebo_se,active_se,contrast,ci_lower,ci_upper,placebo_n_at_visit,active_n_at_visit,source,source_location
+TRAILBLAZER-ALZ 2,Combined tau,Amyloid PET,24,Centiloids,,,,,-63.04,,,805,760,https://doi.org/10.1001/jama.2023.13239,Figure 3A digitized contrast from existing PET analysis
+TRAILBLAZER-ALZ 2,Combined tau,Amyloid PET,52,Centiloids,-1.1,-82.8,,,-81.7,,,729,670,https://doi.org/10.1001/jama.2023.13239,Figure 3A approximate circle centers
+TRAILBLAZER-ALZ 2,Combined tau,Amyloid PET,76,Centiloids,-0.67,-87.03,0.909,0.950,-86.37,-88.87,-83.87,690,614,https://clinicaltrials.gov/study/NCT04437511?tab=results,Outcome 11 and Figure 3A visit counts
+TRAILBLAZER-ALZ 2,Combined tau,Plasma p-tau217,24,log10 change,0.007,-0.150,,,-0.16,-0.180,-0.140,734,686,https://www.fda.gov/media/179167/download#page=59,Table 6.5 interval from reported SE and Figure 3D approximate arm values
+TRAILBLAZER-ALZ 2,Combined tau,Plasma p-tau217,52,log10 change,0.018,-0.195,,,-0.213,,,658,602,https://doi.org/10.1001/jama.2023.13239,Figure 3D approximate circle centers
+TRAILBLAZER-ALZ 2,Combined tau,Plasma p-tau217,76,log10 change,0.033,-0.188,,,-0.22,-0.24,-0.20,620,568,https://doi.org/10.1001/jama.2023.13239,Published contrast and Figure 3D approximate arm values
+TRAILBLAZER-ALZ 2,Combined tau,Frontal tau PET,76,SUVR,0.0442,0.0401,0.00374,0.00398,-0.0041,-0.0148,0.0066,654,578,https://clinicaltrials.gov/study/NCT04437511?tab=results,Outcome 12 and trial eFigure 5
+TRAILBLAZER-ALZ 2,Combined tau,CDR-SB,76,points,2.42,1.72,0.092,0.096,-0.70,-0.95,-0.45,672,598,https://doi.org/10.1001/jama.2023.13239,Table 2 MMRM and NCT04437511 outcome 7 for arm SEs
+TRAILBLAZER-ALZ 2,Combined tau,ADCS-iADL,76,points,-6.13,-4.42,0.30,0.32,1.70,0.84,2.57,661,591,https://doi.org/10.1001/jama.2023.13239,Table 2 NCS2 and NCT04437511 outcome 9 for arm SEs
+TRAILBLAZER-ALZ 2,Low-medium tau,Amyloid PET,76,Centiloids,0.2,-88.0,,,-88.2,-91.2,-85.2,470,433,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761248Orig1s000MedR.pdf#page=58,Table 12 and Figure 3A
+TRAILBLAZER-ALZ 2,High tau,Amyloid PET,76,Centiloids,-2.85,-85.31,,,-82.46,,,219,181,https://doi.org/10.1001/jama.2023.13239,Supplementary Figure 12A arm means and Figure 12B accompanying scan counts
+GRADUATE I,Full trial,Amyloid PET,116,Centiloids,,,,,-66.44,-74.71,-58.16,,,https://doi.org/10.1056/NEJMoa2304430,Biomarkers
+GRADUATE II,Full trial,Amyloid PET,116,Centiloids,,,,,-56.46,-64.36,-48.56,,,https://doi.org/10.1056/NEJMoa2304430,Biomarkers
+GRADUATE I,Full trial,Plasma p-tau217,116,percentage point difference,13.2,-32.9,,,-46.1,,,325,358,https://doi.org/10.1002/alz.14414,Figure 5 approximate arm positions
+GRADUATE II,Full trial,Plasma p-tau217,116,percentage point difference,11.8,-32.7,,,-44.5,,,310,323,https://doi.org/10.1002/alz.14414,Figure 5 approximate arm positions
+GRADUATE I and II,Pooled PET substudy,Frontal tau PET,52,SUVR,0.04,0.02,,,-0.02,,,53,70,https://medically.roche.com/content/dam/pdmahub/restricted/neurology/aaic-2023/AAIC-2023-presentation-bittner-GRADUATE-I-and-II-subgroup-analysis-and-correlations.pdf#page=19,Slide 19 frontal region
+GRADUATE I and II,Pooled PET substudy,Frontal tau PET,116,SUVR,0.08,0.08,0.012,0.009,0,,,29,48,https://medically.roche.com/content/dam/pdmahub/restricted/neurology/aaic-2023/AAIC-2023-presentation-bittner-GRADUATE-I-and-II-subgroup-analysis-and-correlations.pdf#page=19,Slide 19 values rounded and SE from plotted bars nominal contrast p=0.775
+GRADUATE I,Full trial,CDR-SB,116,points,3.65,3.35,,,-0.31,-0.66,0.05,,,https://doi.org/10.1056/NEJMoa2304430,Table 2
+GRADUATE II,Full trial,CDR-SB,116,points,3.01,2.82,,,-0.19,-0.55,0.17,,,https://doi.org/10.1056/NEJMoa2304430,Table 2

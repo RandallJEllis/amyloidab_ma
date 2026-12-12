@@ -1,10 +1,10 @@
 {
-  "version": "0.5.1",
+  "version": "0.6.0",
   "date": "2026-12-01",
   "searchThrough": "2025-08-07",
-  "baselineCommit": "62565cd",
+  "baselineCommit": "9ad1e69",
   "status": "Exploratory reanalysis; PET mappings retain explicitly documented uncertainties",
   "responseLabel": "Biomarker-confirmed, approved agents, ≥10 CL reduction",
   "clearanceThresholds": [2, 4, 6, 8, 10, 12],
-  "changeNote": "Corrected SCarlet RoAD clinical follow-up and PET timing, used verified adjusted clinical contrasts for SCarlet RoAD and EXPEDITION 3, restricted percent slowing to matched change-from-baseline inputs, and corrected bapineuzumab stopping reasons."
+  "changeNote": "Added exploratory CDR-SB sensitivities for source-dated clinical and PET visits and for two-trial interval methods using reported adjusted lecanemab and donanemab effects."
 }

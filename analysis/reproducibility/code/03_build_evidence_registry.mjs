@@ -45,6 +45,11 @@ const numericColumns = columns => row => Object.fromEntries(
   ]),
 );
 const bool = value => value === "TRUE";
+async function readAuditTable(name, columns) {
+  const csv = await readFile(resolve(projectRoot, "generated/audit", name + ".csv"), "utf8");
+  return parseCsv(csv).map(numericColumns(columns));
+}
+const estimateFields = ["k", "estimate", "ci_low", "ci_high", "tau2", "df"];
 const annotationByStudy = new Map(extended.trial_annotations.map(row => [row.Study, row]));
 const conditionRegistry = cleanedRows.map(row => ({
   analysis_id: row.analysis_id,
@@ -88,6 +93,16 @@ const evidence = {
   rawMeanDifferences: analysis.raw_mean_differences,
   metaRegressions: analysis.meta_regressions,
   continuousClearance: JSON.parse(await readFile(resolve(projectRoot, "generated/audit/continuous_clearance_explorer.json"), "utf8")),
+  cdrSbSensitivity: {
+    timing: await readAuditTable("cdr_sb_timing_sensitivity", estimateFields),
+    timingInputs: await readAuditTable("cdr_sb_timing_inputs", [
+      "clinical_week", "pet_week", "pet_gap_weeks", "clearance_cl", "smd", "smd_variance",
+    ]),
+    intervals: await readAuditTable("cdr_sb_interval_sensitivity", [...estimateFields, "assumed_tau_points"]),
+    intervalInputs: await readAuditTable("cdr_sb_interval_inputs", [
+      "clinical_week", "adjusted_md", "adjusted_ci_low", "adjusted_ci_high", "adjusted_se", "release_md", "release_se",
+    ]),
+  },
   amyloidMapping: analysis.amyloid_mapping,
   agentResults: extended.agent_results,
   rawAgentResults: extended.raw_agent_results,

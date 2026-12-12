@@ -1,0 +1,12 @@
+trial,endpoint,week,placebo_change,active_change,benefit,ci_lower,ci_upper,placebo_n,active_n,source,source_location
+CLARITY AD,CDR-SB,27,0.626,0.454,0.172,0.049,0.294,828,798,https://www.g-ba.de/downloads/92-975-9109/2025_08_26_Modul4A_Lecanemab.pdf#page=135,Table 4-26
+CLARITY AD,CDR-SB,79,1.663,1.213,0.451,0.233,0.669,757,714,https://www.g-ba.de/downloads/92-975-9109/2025_08_26_Modul4A_Lecanemab.pdf#page=135,Table 4-26
+CLARITY AD,ADCS-MCI-ADL,27,-2.226,-1.428,0.797,0.274,1.321,783,756,https://www.g-ba.de/downloads/92-975-9109/2025_08_26_Modul4A_Lecanemab.pdf#page=201,Table 4-70
+CLARITY AD,ADCS-MCI-ADL,79,-5.500,-3.484,2.016,1.208,2.823,707,676,https://www.g-ba.de/downloads/92-975-9109/2025_08_26_Modul4A_Lecanemab.pdf#page=201,Table 4-70
+TRAILBLAZER-ALZ 2,CDR-SB,24,0.84,0.53,0.31,0.17,0.44,784,731,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761248Orig1s000MedR.pdf#page=52,Table 9 overall population MMRM
+TRAILBLAZER-ALZ 2,CDR-SB,76,2.42,1.72,0.70,0.45,0.95,672,598,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761248Orig1s000MedR.pdf#page=53,Table 9 overall population MMRM
+TRAILBLAZER-ALZ 2,ADCS-iADL,76,-6.13,-4.42,1.70,0.840,2.566,661,591,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761248Orig1s000MedR.pdf#page=57,Table 11 overall population NCS2
+EMERGE,CDR-SB,78,1.74,1.35,0.39,0.086,0.694,288,299,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/761178Orig1s000MedR_Redacted.pdf#page=56,Table 9
+ENGAGE,CDR-SB,78,1.56,1.59,-0.03,-0.326,0.262,333,295,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/761178Orig1s000MedR_Redacted.pdf#page=73,Table 15
+EMERGE,ADCS-ADL-MCI,78,-4.3,-2.5,1.7,0.75,2.74,283,295,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/761178Orig1s000MedR_Redacted.pdf#page=60,Table 11
+ENGAGE,ADCS-ADL-MCI,78,-3.8,-3.1,0.7,-0.25,1.61,331,298,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/761178Orig1s000MedR_Redacted.pdf#page=75,Table 17

@@ -1,6 +1,8 @@
 # Living Amyloid Evidence
 
-## December trial-report corrections
+## CDR-SB sensitivity analyses
+
+Release 0.6.0 adds source-dated [clinical and PET timing comparisons](public/downloads/cdr-sb-timing-sensitivity.csv) and [interval comparisons for the two pivotal trials](public/downloads/cdr-sb-interval-sensitivity.csv). The clinical and safety estimates from v0.5.1 are preserved.
 
 The authoritative analysis source now lives in `analysis/reproducibility/`.
 Read its [scientific audit](analysis/reproducibility/AUDIT.md) for corrections,
@@ -13,7 +15,7 @@ Build the public site and single ZIP from those outputs with
 The current generated [Methods and Results](public/downloads/methods-results.md)
 supersedes the earlier manually populated manuscript. The PDF reports and
 workbooks remain historical v0.1.1 artifacts. The prior release is preserved at
-commit 62565cd. The website exposes input effects, weights, exclusions and PET
+commit 9ad1e69. The website exposes input effects, weights, exclusions and PET
 pairing uncertainty, independent inclusion controls and versioned explorer URLs.
 CI restores the pinned R environment and rebuilds all current tables and registry.
 
@@ -23,6 +25,10 @@ meta-analysis of anti-amyloid antibody trials in Alzheimer's disease.
 The site explores how endpoint definitions, biomarker confirmation, plaque
 clearance, drug inclusion, target class, and trial status change estimated
 benefits and harms. It does not require a database or application server.
+
+## Exploratory scientific analyses
+
+The [companion analysis](analysis/expansions/README.md) compares PET measures as predictors of CDR-SB outcomes for held-out antibodies and estimates clinical progression and symptomatic ARIA-E per 1,000 trial participants.
 
 ## Start here
 
@@ -101,7 +107,7 @@ server.
 
 ## Scientific status
 
-Evidence release: **0.5.1**
+Evidence release: **0.6.0**
 
 The biomarker-confirmed ≥10 CL condition includes antibodies regardless of approval. Approval selection in the separate comparison condition is an investigator choice, not a Snyder et al. criterion.
 

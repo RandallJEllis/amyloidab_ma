@@ -1,0 +1,5 @@
+trial,endpoint,week,axis_zero_y,axis_tick_y,axis_tick,placebo_y,active_y,placebo_bar_pixels,active_bar_pixels,reading_pixels,placebo_n,active_n,source,source_location
+EMERGE,CDR-SB,26,372.5,49,2,269.5,280,11,11,2,532,513,https://static-content.springer.com/esm/art:10.14283%2Fjpad.2022.30/MediaObjects/42414_2022_30_MOESM1_ESM.docx,Supplemental Data Figure 2a embedded image8.jpeg
+ENGAGE,CDR-SB,26,373.5,49,2,290,279.5,11,11,2,522,532,https://static-content.springer.com/esm/art:10.14283%2Fjpad.2022.30/MediaObjects/42414_2022_30_MOESM1_ESM.docx,Supplemental Data Figure 2a embedded image8.jpeg
+EMERGE,ADCS-ADL-MCI,26,1448.5,1744.5,-5,1519,1484,13.5,14.5,2,529,514,https://static-content.springer.com/esm/art:10.14283%2Fjpad.2022.30/MediaObjects/42414_2022_30_MOESM1_ESM.docx,Supplemental Data Figure 2d embedded image8.jpeg
+ENGAGE,ADCS-ADL-MCI,26,1449,1745,-5,1500.5,1503.5,14,14,3,517,532,https://static-content.springer.com/esm/art:10.14283%2Fjpad.2022.30/MediaObjects/42414_2022_30_MOESM1_ESM.docx,Supplemental Data Figure 2d embedded image8.jpeg

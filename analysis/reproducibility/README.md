@@ -1,8 +1,14 @@
 # Living Amyloid Evidence: unified reproducibility package
 
+## Release 0.6.0
+
+`code/12_cdr_sb_sensitivities.R` adds two exploratory checks using the v0.5.1 evidence set. First, it compares the CDR-SB pools after checking clinical visits against the trial reports, requiring recorded PET, and limiting the PET-to-clinical gap to 13 or 4 weeks. The models use the existing ≥10 CL restriction where indicated and retain the release SMDs. Second, it compares pooled CDR-SB intervals for CLARITY AD and TRAILBLAZER-ALZ 2 using the published adjusted contrasts and the release's arm-based inputs. The output includes common-effect, REML Wald, Hartung–Knapp and fixed-heterogeneity intervals.
+
+The methods and results document presents both checks. The four `cdr_sb_*.csv` files in `results/audit/tables/` provide the estimates and trial-level inputs. Source references and the two adjusted estimates are recorded in `data/curated/`. The primary, extended and continuous-clearance estimates reproduce v0.5.1. The evidence search cutoff is 7 August 2025.
+
 ## Release 0.5.1
 
-The 1 December 2026 correction moves three SCarlet RoAD clinical contrasts to 24 months, verifies its PET visit at week 100, uses published adjusted effects for the seven reviewed SCarlet RoAD and EXPEDITION 3 endpoints, and corrects stopping reasons for two bapineuzumab trials. The [trial-report input table](data/curated/clinical_contrasts.csv) and [audit](AUDIT.md) document the evidence. Cochrane reproduction uses the original export. The corrected estimates are compared with v0.5.0 in `manifest/release-differences.csv`. The search cutoff is 7 August 2025.
+The 1 December 2026 correction moves three SCarlet RoAD clinical contrasts to 24 months, verifies its PET visit at week 100, uses published adjusted effects for the seven reviewed SCarlet RoAD and EXPEDITION 3 endpoints, and corrects stopping reasons for two bapineuzumab trials. The [trial-report input table](data/curated/clinical_contrasts.csv) and [audit](AUDIT.md) document the evidence. Cochrane reproduction uses the original export. Commit 9ad1e69 preserves the comparison with v0.5.0. The search cutoff is 7 August 2025.
 
 Percent slowing is calculated from verified adjusted treatment contrasts and placebo changes when the placebo group worsens by at least 0.25 points. Other trial ratios are left missing. The reviewed adjustments apply to the point-scale results. Exported SMD effects keep their original estimands.
 
@@ -60,7 +66,7 @@ Additional pipeline outputs:
 
 `code/08_traceability.R` runs before registry assembly; audit snapshots are verified alongside primary and extended snapshots. The integrity audit reads the newly generated files. The repository's `scripts/release.mjs` assembles the website and single ZIP from this source tree; `--accept-snapshots` is reserved for intentional reviewed release updates. Source history at baseline commit b95530a preserves the previous release.
 
-Evidence version: **0.5.1**
+Evidence version: **0.6.0**
 
 Evidence date: **1 December 2026**
 
