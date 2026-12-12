@@ -1,6 +1,15 @@
 # Living Amyloid Evidence
 
-## December trial-report corrections
+## Release 0.7.0
+
+[Corrections and scientific impact](CORRECTIONS.md) · [Trial mapping audit](public/downloads/pet-reconciliation.csv) · [Calibration sensitivity](public/downloads/pet-calibration-sensitivity.csv) · [Exploratory analyses](analysis/reproducibility/expansions/README.md)
+
+To verify from a clean copy, install R 4.4.2, Node 22 and unzip. Restore the locked dependencies once, then run the check from the repository root. The check validates the site, tests, checksums and downloadable archive, then rebuilds from the extracted ZIP in a fresh temporary directory. It prints the directory for inspection. If the locked packages are already installed, only the second command is needed.
+
+```sh
+(cd analysis/reproducibility && Rscript environment/restore.R)
+sh scripts/reproduce.sh
+```
 
 The authoritative analysis source now lives in `analysis/reproducibility/`.
 Read its [scientific audit](analysis/reproducibility/AUDIT.md) for corrections,
@@ -13,7 +22,7 @@ Build the public site and single ZIP from those outputs with
 The current generated [Methods and Results](public/downloads/methods-results.md)
 supersedes the earlier manually populated manuscript. The PDF reports and
 workbooks remain historical v0.1.1 artifacts. The prior release is preserved at
-commit 62565cd. The website exposes input effects, weights, exclusions and PET
+commit cf474bf. The website exposes input effects, weights, exclusions and PET
 pairing uncertainty, independent inclusion controls and versioned explorer URLs.
 CI restores the pinned R environment and rebuilds all current tables and registry.
 
@@ -23,6 +32,10 @@ meta-analysis of anti-amyloid antibody trials in Alzheimer's disease.
 The site explores how endpoint definitions, biomarker confirmation, plaque
 clearance, drug inclusion, target class, and trial status change estimated
 benefits and harms. It does not require a database or application server.
+
+## Exploratory scientific analyses
+
+The [companion analysis](analysis/expansions/README.md) compares PET measures as predictors of CDR-SB outcomes for held-out antibodies and estimates clinical progression and symptomatic ARIA-E per 1,000 trial participants.
 
 ## Start here
 
@@ -55,6 +68,9 @@ Complete Cochrane CD016297 data package
   moderator, influence, benefit-harm, percent-slowing, and QC analyses
         │
         ▼
+08/11/12 audits and 13_companions.sh → PET, function, dose and adversarial results
+        │
+        ▼
 03_build_evidence_registry.mjs
   exact website evidence.json
         │
@@ -65,7 +81,7 @@ Complete Cochrane CD016297 data package
 
 Reports, workbooks, downloadable CSVs, and the website are presentation layers
 over the generated result tables; they do not silently recalculate estimates
-in the browser. Run `./run_all.sh` in the extracted package to recreate the
+in the browser. Run `sh run_all.sh` in the extracted package to recreate the
 results in `generated/` and verify them against the published snapshots.
 
 ## Repository structure
@@ -76,7 +92,7 @@ public/                  Static assets deployed by Cloudflare Workers
   evidence.json          Machine-readable evidence registry
   evidence-inline.js     Offline-compatible copy of the registry
 scripts/                 Registry build and no-dependency publication checks
-  build-evidence-data.mjs Regenerates evidence data and downloadable artifacts
+  release.mjs Regenerates evidence data and downloadable artifacts
   verify.mjs             Validates the deployable static release
 REPRODUCIBILITY_PACKAGE.md
                          Full documentation shipped inside the archive
@@ -101,11 +117,11 @@ server.
 
 ## Scientific status
 
-Evidence release: **0.5.1**
+Evidence release: **0.7.0**
 
 The biomarker-confirmed ≥10 CL condition includes antibodies regardless of approval. Approval selection in the separate comparison condition is an investigator choice, not a Snyder et al. criterion.
 
-Release date: **2026-12-01**
+Release date: **2026-12-12**
 Literature search through: **2025-08-07**
 
 This is a research-synthesis resource, not individualized medical advice.

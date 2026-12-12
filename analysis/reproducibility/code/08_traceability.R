@@ -4,9 +4,8 @@ suppressPackageStartupMessages({library(readr); library(dplyr); library(metafor)
 dir.create("generated/audit", recursive = TRUE, showWarnings = FALSE)
 d <- read_csv("generated/primary/cleaned_analysis_rows.csv", show_col_types = FALSE,
               col_types = cols(analysis_id = col_character(), source_analysis_id = col_character()))
-pet_weeks <- c("EMERGE 2022"=78, "ENGAGE 2022"=78, "CREAD 2 2022"=53,
- "CREAD 2022"=105, "TRAILBLAZER-ALZ 2 2023"=76, "CLARITY AD 2023"=78,
- "SCarlet RoAD 2017"=100, "GRADUATE I 2023"=116, "GRADUATE II 2023"=116)
+mapping <- read_csv("generated/audit/pet_reconciliation.csv", show_col_types = FALSE)
+pet_weeks <- setNames(mapping$pet_week, mapping$Study)
 d <- d %>% mutate(
  clinical_window = case_when(
   grepl("above 24", Analysis.name) ~ ">24 months",

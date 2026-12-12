@@ -1,3 +1,4 @@
+import { downloadsBySource } from './downloads.mjs';
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
@@ -42,6 +43,13 @@ const checksumMembers = new Set(checksumEntries.map(entry => entry.relative));
 const unchecksummedMembers = provenanceMembers.filter(member => member !== "manifest/integrity-audit.csv" && !checksumMembers.has(member));
 if (unchecksummedMembers.length) throw new Error(`Provenance entries missing from checksum ledger: ${unchecksummedMembers.join(", ")}`);
 
+for (const [source, name] of downloadsBySource) {
+  const snapshot = source.replace(/^generated\/(primary|extended|audit)\//, "results/$1/tables/")
+    .replace(/^generated\/manuscript\//, "manuscript/");
+  const bytes = await readFile(resolve(packageRoot, snapshot));
+  const download = await readFile(resolve(publicRoot, "downloads", name));
+  if (!bytes.equals(download)) throw new Error("Download differs from snapshot: " + name);
+}
 const archive = resolve(publicRoot, "downloads/reproducibility-package.zip");
 const unzipOptions = { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 };
 const unzipBytes = relative => execFileSync("unzip", ["-p", archive, relative], { encoding: null, maxBuffer: 64 * 1024 * 1024 });

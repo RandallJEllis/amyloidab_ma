@@ -1,0 +1,7 @@
+"study","drug","clinical_week","pet_week","early_week","early_cl","terminal_pet","residual_pet","early_pet_se","terminal_pet_se","cdr_md","cdr_low","cdr_high"
+"EMERGE","aducanumab",78,78,26,18.936690647482,64.2,24.5,,,-0.39,-0.69,-0.09
+"ENGAGE","aducanumab",78,78,26,15.2198275862069,53.5,36.8,,,0.03,-0.26,0.33
+"CLARITY AD","lecanemab",79,79,27,36.214,59.118,22.99,1.42732214574672,1.79697179528863,-0.45,-0.67,-0.23
+"TRAILBLAZER-ALZ 2","donanemab",76,76,24,63.0430622009569,86.4,17,,1.27553364231164,-0.7,-0.95,-0.45
+"GRADUATE I","gantenerumab",116,116,,,66.44,40.68,,4.22201635605151,-0.31,-0.66,0.05
+"GRADUATE II","gantenerumab",116,116,,,56.46,44.85,,4.03068630970477,-0.19,-0.55,0.17

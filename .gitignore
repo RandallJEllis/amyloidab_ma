@@ -225,3 +225,5 @@ analysis/reproducibility/renv/library/
 analysis/reproducibility/renv/staging/
 !public/downloads/
 !public/downloads/**
+
+.DS_Store

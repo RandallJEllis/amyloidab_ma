@@ -1,0 +1,14 @@
+study,analysis_id,clinical_week,clinical_source,clinical_source_url,pet_week,pet_time_source,pet_time_source_url
+EMERGE 2022,2.1,78,"Budd Haeberlein et al. 2022, Table 2",https://pubmed.ncbi.nlm.nih.gov/35542991/,78,"Budd Haeberlein et al. 2022, Figure 3A",https://discovery.ucl.ac.uk/id/eprint/10146033/1/BuddHaeberlein2022_Article_TwoRandomizedPhase3StudiesOfAd.pdf#page=9
+ENGAGE 2022,2.1,78,"Budd Haeberlein et al. 2022, Table 2",https://pubmed.ncbi.nlm.nih.gov/35542991/,78,"Budd Haeberlein et al. 2022, Figure 3B",https://discovery.ucl.ac.uk/id/eprint/10146033/1/BuddHaeberlein2022_Article_TwoRandomizedPhase3StudiesOfAd.pdf#page=9
+ENVISION,2.1,78,"Biogen study 221AD305 synopsis, efficacy results",https://www.biogentriallink.com/content/dam/global-development/general/biogen-trial-link/educational/en-us/pdf/csr/NCT05310071-Synopsis.pdf#page=10,,,
+CREAD 2 2022,2.1,77,"Ostrowitzki et al. 2022, Supplement 2 eTable 1",https://doi.org/10.1001/jamaneurol.2022.2909,53,"Imbimbo et al. 2024, Table 1 (timing of inherited PET mapping)",https://doi.org/10.1093/brain/awae216
+TRAILBLAZER-ALZ 2 2023,2.1,76,"Sims et al. 2023, Table 2, combined population",https://doi.org/10.1001/jama.2023.13239,76,"Sims et al. 2023, Table 2",https://doi.org/10.1001/jama.2023.13239
+EXPEDITION - EXPEDITION 2 2016,2.1,80,"Siemers et al. 2016, pooled mild AD week-80 outcomes",https://doi.org/10.1016/j.jalz.2015.06.1893,,,
+EXPEDITION 3 2018,2.1,80,"Honig et al. 2018, Table 2",https://doi.org/10.1056/NEJMoa1705971,,,
+CLARITY AD 2023,2.1,79,"FDA Leqembi review, Study 301 Figure 2",https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761269Orig1s001.pdf#page=388,79,"FDA Leqembi review, Study 301 pharmacodynamic endpoint",https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761269Orig1s001.pdf
+SCarlet RoAD 2017,2.2,104,"Ostrowitzki et al. 2017, Table 2",https://doi.org/10.1186/s13195-017-0318-y,100,"Ostrowitzki et al. 2017, Figure 3 and PET substudy results",https://doi.org/10.1186/s13195-017-0318-y
+Marguerite RoAD 2024,2.2,104,"Neve et al. 2024, double-blind efficacy and Supplementary Table 6",https://doi.org/10.3233/JAD-240221,,,
+CREAD 2022,2.2,105,"Ostrowitzki et al. 2022, Table 2",https://doi.org/10.1001/jamaneurol.2022.2909,105,"Imbimbo et al. 2024, Table 1 (timing of inherited PET mapping)",https://doi.org/10.1093/brain/awae216
+GRADUATE I 2023,2.3,116,"Bateman et al. 2023, Table 2",https://doi.org/10.1056/NEJMoa2304430,116,"Bateman et al. 2023, Biomarkers",https://doi.org/10.1056/NEJMoa2304430
+GRADUATE II 2023,2.3,116,"Bateman et al. 2023, Table 2",https://doi.org/10.1056/NEJMoa2304430,116,"Bateman et al. 2023, Biomarkers",https://doi.org/10.1056/NEJMoa2304430

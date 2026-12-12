@@ -1,0 +1,7 @@
+trial,arm,visit,axis_top_cl,axis_bottom_cl,axis_top_y,axis_bottom_y,bar_top_y,bar_bottom_y
+EMERGE,placebo,Week 78,10,-70,218.5,557.5,238.5,259.0
+EMERGE,low,Week 78,10,-70,218.5,557.5,414.5,434.5
+EMERGE,high,Week 78,10,-70,218.5,557.5,510.5,529.5
+ENGAGE,placebo,Week 78,10,-70,220.5,559.5,255.0,271.5
+ENGAGE,low,Week 78,10,-70,220.5,559.5,421.0,437.0
+ENGAGE,high,Week 78,10,-70,220.5,559.5,483.5,500.5

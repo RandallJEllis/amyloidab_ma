@@ -18,7 +18,14 @@ async function walk(directory) {
 }
 
 const describe = path => {
+  if (path.startsWith("expansions/")) {
+    if (path.includes("/results/")) return ["exploratory result", path.split("/results/")[0]+"/run.R", "Companion snapshot"];
+    if (path.includes("/data/")) return ["curated input", "Trial and regulatory reports", "See source locators in companion data and README"];
+    if (path.endsWith("run.R")) return ["analysis code", "authored source", "Companion analysis"];
+  }
+  if (/^results\/audit\/tables\/pet_(reconciliation|calibration_sensitivity)/.test(path)) return ["PET audit", "code/01_primary_reanalysis.R", "Trial mapping and calibration sensitivity"];
   if (path.startsWith("results/audit/tables/continuous_clearance_")) return ["published continuous-clearance result", "code/11_continuous_clearance.R", "Precomputed regressions, confidence bands, trial inputs and omission sensitivities"];
+  if (path.startsWith("results/audit/tables/cdr_sb_")) return ["published CDR-SB sensitivity result", "code/12_cdr_sb_sensitivities.R", "Trial visit and two-trial interval sensitivities and their inputs"];
   if (path.startsWith("results/audit/")) return ["published audit result", "code/08_traceability.R", "PET pairings, calculation inputs and exploratory sensitivities"];
   if (path.startsWith("manuscript/")) return ["generated manuscript", "code/09_manuscript.mjs", "Methods, Results and numerical supplement generated from release outputs"];
   if (path === "renv.lock") return ["environment lock", "renv snapshot", "Pinned R and dependency versions"];

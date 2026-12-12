@@ -1,0 +1,3 @@
+study,analysis_id,outcome,agent,clinical_week,population,contrast_source,contrast_source_url,adjusted_md,adjusted_ci_low,adjusted_ci_high,adjusted_se,release_md,release_se
+TRAILBLAZER-ALZ 2 2023,2.1,CDR-SB scale at 18 months,Donanemab,76,Combined low/medium and high tau population,"Sims et al. 2023, Table 2",https://doi.org/10.1001/jama.2023.13239,-0.7,-0.95,-0.45,0.1275533642311635,-0.7,0.13453625396064003
+CLARITY AD 2023,2.1,CDR-SB scale at 18 months,Lecanemab,79,"Core trial, modified intent-to-treat efficacy population","van Dyck et al. 2023, Table 2",https://doi.org/10.1056/NEJMoa2212948,-0.45,-0.67,-0.23,0.11224696052342391,-0.45,0.11239313767149119

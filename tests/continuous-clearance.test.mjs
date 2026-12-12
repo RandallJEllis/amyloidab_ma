@@ -21,7 +21,7 @@ test('continuous models reproduce all existing SMD regressions without clearance
     }
   }
   const adas = models.find(m => m.analysis_id === '1.1' && m.scope === 'all_pet');
-  assert.ok(adas.trials.some(t => t.included && t.reduction_cl < 0));
+  assert.equal(adas.k,5);
   assert.ok(adas.trials.some(t => t.included && t.reduction_cl > 0 && t.reduction_cl < 10));
   assert.ok(adas.trials.filter(t => t.reduction_cl === null).every(t => !t.included && t.weight_percent === null));
 });
@@ -83,6 +83,6 @@ test('every trial and drug omission is reported, including insufficient data', (
     }
   }
   const adas = models.find(m=>m.analysis_id==='1.1' && m.scope==='all_pet');
-  assert.equal(adas.sensitivity.find(r=>r.unit==='drug' && r.omitted==='Aducanumab').k, 5);
+  assert.equal(adas.sensitivity.find(r=>r.unit==='drug' && r.omitted==='Aducanumab').k, 3);
   assert.ok(models.every(m=>m.trials.every(t=>t.study!=='SCarlet RoAD 2017')));
 });

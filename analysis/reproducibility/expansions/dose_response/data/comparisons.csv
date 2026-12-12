@@ -1,0 +1,9 @@
+comparison,trial,lower_arm,higher_arm,regimen_comparison,kind,highest_regimen_restriction
+emerge_high_low,EMERGE,low,high,Low to high dose,dose,FALSE
+engage_high_low,ENGAGE,low,high,Low to high dose,dose,FALSE
+lecan_2.5_to_5_q2w,Study 201,2.5_q2w,5_q2w,2.5 to 5 mg/kg every 2 weeks,dose,FALSE
+lecan_5_to_10_q4w,Study 201,5_q4w,10_q4w,5 to 10 mg/kg every 4 weeks,dose,FALSE
+lecan_5_to_10_q2w,Study 201,5_q2w,10_q2w,5 to 10 mg/kg every 2 weeks,dose,TRUE
+lecan_5_frequency,Study 201,5_q4w,5_q2w,5 mg/kg every 4 to every 2 weeks,frequency,FALSE
+lecan_10_frequency,Study 201,10_q4w,10_q2w,10 mg/kg every 4 to every 2 weeks,frequency,TRUE
+prime_1_to_3_q4w,PRIME,1_q4w,3_q4w,1 to 3 mg/kg every 4 weeks,dose,FALSE

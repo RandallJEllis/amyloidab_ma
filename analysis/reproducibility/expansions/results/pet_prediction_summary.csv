@@ -1,0 +1,8 @@
+"cohort","model","drug_weighted_mae_points","drug_weighted_coverage","drug_weighted_pi_width","scored_drugs","total_drugs"
+"weeks_76_to_80","early_pet",0.138756585225026,1,12.0497896779037,2,3
+"add_week_116","intercept_only",0.237370605323926,1,1.65594529583817,4,4
+"weeks_76_to_80","intercept_only",0.256049815488137,1,3.05609352394905,2,3
+"add_week_116","residual_pet",0.248504421488624,1,1.60418899386347,4,4
+"weeks_76_to_80","residual_pet",0.0322546482105864,1,4.31931478433958,2,3
+"add_week_116","terminal_pet",0.193085752816927,1,2.02230109520558,4,4
+"weeks_76_to_80","terminal_pet",0.488128396648194,1,12.8972156898804,2,3

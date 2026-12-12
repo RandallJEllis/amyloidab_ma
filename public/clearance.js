@@ -1,4 +1,4 @@
-/* Displays R-generated models only. No regression is fitted in the browser. */
+/* Displays R-generated clearance and sensitivity estimates. */
 (() => {
   const $ = selector => document.querySelector(selector);
   const number = (value, digits = 3) => Number.isFinite(value) ? fmt(value, digits) : "—";
@@ -107,7 +107,26 @@
     });
   }
 
+  function renderCdrSbSensitivity(results) {
+    if (!results) return;
+    const { timing, intervals, intervalInputs } = results;
+    const timingRows = timing.filter(row => row.analysis_id === "2.1"
+      ? ["clinical_window", "pet_recorded", "gap_13", "gap_4_10"].includes(row.scope)
+      : row.scope === "gap_4_10");
+    const intervalRows = intervals.filter(row => row.input_set === "reported_adjusted" &&
+      ["reml_wald", "reml_hk", "tau_050"].includes(row.method_id));
+    const cell = (title, estimate, low, high) =>
+      `<tr><th scope="row">${esc(title)}</th><td>${number(estimate)}</td><td>${number(low)} to ${number(high)}</td></tr>`;
+    $("#cdr-sb-sensitivity-results").innerHTML =
+      table("Follow-up and PET eligibility", ["Follow-up", "Condition", "Comparisons", "SMD", "95% CI"],
+        timingRows.map(row => `<tr><th scope="row">${esc(row.window)}</th><td>${esc(row.scenario)}</td><td>${row.k}</td><td>${number(row.estimate)}</td><td>${number(row.ci_low)} to ${number(row.ci_high)}</td></tr>`).join("")) +
+      table("18-month results using the published adjusted contrasts", ["Trial or method", "CDR-SB points", "95% CI"],
+        intervalInputs.map(row => cell(row.study, row.adjusted_md, row.adjusted_ci_low, row.adjusted_ci_high)).join("") +
+        intervalRows.map(row => cell(row.scenario, row.estimate, row.ci_low, row.ci_high)).join(""));
+  }
+
   function initializeClearance(data) {
+    renderCdrSbSensitivity(data.cdrSbSensitivity);
     models = data.continuousClearance;
     if (!models?.length) { $("#clearance-status").textContent = "Continuous-clearance results are unavailable in this evidence release."; return; }
     const outcomes = [...new Set(models.map(m => m.outcome))];

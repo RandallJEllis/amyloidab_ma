@@ -1,0 +1,18 @@
+Study,amyloid_change_cl,amyloid_source,mapping_note,previous_cl,pet_week,companion,status,terminal_source
+EMERGE 2022,-64.2,Aduhelm label Table 6,"High-dose aducanumab, 78 weeks",-48.74,78,EMERGE,direct,https://www.ema.europa.eu/en/documents/other/final-briefing-book-submitted-qualification-opinion-centiloid-measure-amyloid-pet-quantify-brain-amyloid-deposition_en.pdf#page=21
+ENGAGE 2022,-53.5,Aduhelm label Table 8,"High-dose aducanumab, 78 weeks",-42.24,78,ENGAGE,direct,https://www.ema.europa.eu/en/documents/other/final-briefing-book-submitted-qualification-opinion-centiloid-measure-amyloid-pet-quantify-brain-amyloid-deposition_en.pdf#page=21
+ENVISION,NA,Not available,No matched trial-level Centiloid estimate,NA,NA,NA,unknown,NA
+3000 Non Carriers 2016,NA,Salloway 2014 and Vandenberghe 2016,3000/3001 are separate trials from 301/302. No verified dose and population match for the mild subgroup.,6.52,NA,NA,quarantined,NA
+3001 Carriers 2016,NA,Salloway 2014 and Vandenberghe 2016,3000/3001 are separate trials from 301/302. No verified dose and population match for the mild subgroup.,-9.6,NA,NA,quarantined,NA
+Bapineuzumab-301 2014,NA,Salloway 2014 and Vandenberghe 2016,3000/3001 are separate trials from 301/302. No verified dose and population match for the mild subgroup.,NA,NA,NA,quarantined,NA
+Bapineuzumab-302 2014,NA,Salloway 2014 and Vandenberghe 2016,3000/3001 are separate trials from 301/302. No verified dose and population match for the mild subgroup.,NA,NA,NA,quarantined,NA
+CREAD 2 2022,-3.79,Imbimbo 2024 Table 1,"Crenezumab 60 mg/kg, 53 weeks. Secondary conversion, PET population unverified.",-3.79,53,NA,secondary,NA
+CREAD 2022,-1.99,Imbimbo 2024 Table 1,"Crenezumab 60 mg/kg, 105 weeks. Secondary conversion, PET population unverified.",-1.99,105,NA,secondary,NA
+TRAILBLAZER-ALZ 2 2023,-86.4,FDA donanemab review Table 12,"Donanemab, 76 weeks. Combined tau population",-86.33,76,TRAILBLAZER-ALZ 2,direct,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761248Orig1s000MedR.pdf#page=58
+SCarlet RoAD 2017,-12.64,Imbimbo 2024 Table 1; timing: Ostrowitzki 2017 Figure 3,"Gantenerumab 225 mg every 4 weeks; randomized-phase PET at week 100. Secondary conversion, PET population unverified.",-12.64,100,NA,secondary,NA
+Marguerite RoAD 2024,NA,Neve 2024 doi:10.3233/JAD-240221,Prior -59.65 CL mapping quarantined: high-dose extension PET cannot establish placebo-adjusted removal during the low-dose randomized phase; compatible PET estimate unknown,NA,NA,NA,quarantined,NA
+CLARITY AD 2023,-59.118,Lecanemab dossier Table 4-49,Lecanemab 10 mg/kg every 2 weeks,-59.12,79,CLARITY AD,direct,https://www.g-ba.de/downloads/92-975-9109/2025_08_26_Modul4A_Lecanemab.pdf#page=172
+EXPEDITION - EXPEDITION 2 2016,NA,Not available,No plaque PET reduction estimate; soluble-Aβ target,NA,NA,NA,unknown,NA
+EXPEDITION 3 2018,NA,Not available,No plaque PET reduction estimate; soluble-Aβ target,NA,NA,NA,unknown,NA
+GRADUATE I 2023,-66.44,Bateman 2023 NEJM,"Adjusted active-placebo Centiloid difference, week 116",-66.44,116,GRADUATE I,direct,https://doi.org/10.1056/NEJMoa2304430
+GRADUATE II 2023,-56.46,Bateman 2023 NEJM,"Adjusted active-placebo Centiloid difference, week 116",-56.46,116,GRADUATE II,direct,https://doi.org/10.1056/NEJMoa2304430

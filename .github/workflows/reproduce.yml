@@ -15,8 +15,5 @@ jobs:
       - name: Restore pinned statistical environment
         working-directory: analysis/reproducibility
         run: Rscript environment/restore.R
-      - name: Recreate and verify all analysis outputs
-        working-directory: analysis/reproducibility
-        run: sh run_all.sh
-      - name: Validate public release and regression tests
-        run: node scripts/verify.mjs && node scripts/verify-release-artifacts.mjs && node --test tests/*.test.mjs
+      - name: Test release and reproduce from clean ZIP
+        run: sh scripts/reproduce.sh

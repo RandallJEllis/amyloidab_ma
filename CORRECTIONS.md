@@ -1,3 +1,21 @@
+# Evidence 0.7.0 · 12 December 2026
+
+This reanalysis retains the 17 review units and the 7 August 2025 literature cutoff. The unmodified Cochrane replay and the corrected exploratory models are separate. The original trial export, checksums and eligibility decisions are available in the package.
+
+## Corrections and effect on estimates
+
+- **ENGAGE daily function.** Analysis 3.8 exports SE 5.74 for a 0.70-point ADCS-ADL-MCI contrast. [Budd Haeberlein et al., Table 2](https://doi.org/10.14283/jpad.2022.30) reports −0.20 to 1.60. We derived an approximate SE of 0.459 from the rounded interval. In the corrected four-study model the estimate changes from 1.90 (1.40 to 2.39) to 1.51 (0.33 to 2.68). Among biomarker-confirmed trials clearing ≥10 CL, the three-study interval now crosses zero, 1.48 (−0.23 to 3.19). The trial's standardized analysis 3.5 stays unchanged. The matched function companion separately uses modified Hartung–Knapp inference and trial-report precision throughout.
+- **Aducanumab.** The [label, Tables 6 and 8](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761178s007lbl.pdf) and [sponsor presentation, page 21](https://www.ema.europa.eu/en/documents/other/final-briefing-book-submitted-qualification-opinion-centiloid-measure-amyloid-pet-quantify-brain-amyloid-deposition_en.pdf#page=21) support placebo-adjusted high-dose reductions of 64.2 and 53.5 CL in EMERGE and ENGAGE. These replace 48.74 and 42.24 from [Imbimbo et al., Table 1](https://academic.oup.com/view-large/485087886). The published trial estimates take precedence over secondary conversions.
+- **Lecanemab and donanemab.** CLARITY AD uses 59.118 CL at week 79 throughout, from [Table 4-49](https://www.g-ba.de/downloads/92-975-9109/2025_08_26_Modul4A_Lecanemab.pdf#page=172). TRAILBLAZER-ALZ 2 uses the combined population at week 76, 86.4 CL from [FDA Table 12](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761248Orig1s000MedR.pdf#page=58). The biomarker table retains the registry's 86.37 at its reported precision. Subtracting rounded published arm means previously gave 86.33.
+- **Bapineuzumab.** [Table 1](https://academic.oup.com/view-large/485087886) lists 493/307 and 432/658 placebo/active participants for +6.52 and −9.60 CL. These match the modified intention-to-treat groups in [Salloway et al.](https://doi.org/10.1056/NEJMoa1304839). [Vandenberghe et al.](https://doi.org/10.1186/s13195-016-0189-7) distinguish 301/302 from 3000/3001. We removed both assignments to 3000/3001. We also withheld them from 301/302 because the Cochrane efficacy rows use mild subgroups and the underlying PET comparison is broader. Study 301 also has multiple active regimens. All four clinical records remain eligible outside PET filters. Four low-threshold DAD pools now have no eligible trial, reducing the number of populated specifications from 355 to 351.
+- **Clinical interpretation.** The five-study 18-month CDR-SB slope per 10 CL moves from −0.031 (−0.149 to 0.086) to +0.0003 (−0.171 to 0.172) standardized units. Restricting to four direct PET contrasts gives −0.067 (−0.218 to 0.084). All intervals span zero. The unrestricted CDR-SB treatment estimates are unchanged. The slope describes an association between trials.
+
+## Scope of verification
+
+The calibration table separates previous assignments, updated calibration alone, current mappings and direct contrasts only. The first two scenarios deliberately replay the earlier bapineuzumab error for comparison. CREAD and CREAD 2 retain secondary conversions with incomplete population verification. SCarlet RoAD retains a secondary magnitude and verified week-100 visit. These three are excluded from the direct-only sensitivity. Its MMSE model falls below the four-trial minimum. Marguerite RoAD extension PET remains excluded.
+
+Independent duplicate extraction of figures and verification of remaining arm-based estimands are outstanding. The source papers do not supply every visit covariance, patient-level link or early functional estimate. Rerunning the analysis verifies calculations from curated values. It cannot verify a reader's interpretation of a plotted marker. Historical PDF and spreadsheet presentations are outside this statistical rebuild.
+
 # Corrections in evidence release 0.5.1
 
 Release date: 1 December 2026
