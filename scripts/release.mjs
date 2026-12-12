@@ -12,9 +12,19 @@ const prior=JSON.parse(execFileSync('git',['show',`${release.baselineCommit}:pub
   {cwd:root,encoding:'utf8',maxBuffer:32*1024*1024}));
 const quote=v=>`"${String(v??'').replaceAll('"','""')}"`;
 const changes=['dataset,outcome,scenario,old_k,new_k,old_estimate,new_estimate,old_ci_low,old_ci_high,new_ci_low,new_ci_high,reason'];
-for(const key of ['outcomeSensitivities','rawMeanDifferences','metaRegressions']) {
+const comparisonTables = evidence => ({
+ outcomeSensitivities: evidence.outcomeSensitivities,
+ rawMeanDifferences: evidence.rawMeanDifferences,
+ metaRegressions: evidence.metaRegressions,
+ cdrSbTimingSensitivity: evidence.cdrSbSensitivity?.timing ?? [],
+ cdrSbIntervalSensitivity: (evidence.cdrSbSensitivity?.intervals ?? []).map(row => ({
+  ...row, scenario: `${row.input_set} / ${row.scenario}`
+ }))
+});
+const priorTables = comparisonTables(prior);
+for(const [key, rows] of Object.entries(comparisonTables(current))) {
  const id=r=>[r.outcome,r.scenario,r.measure].join('|');
- const old=new Map(prior[key].map(r=>[id(r),r])); const fresh=new Map(current[key].map(r=>[id(r),r]));
+ const old=new Map(priorTables[key].map(r=>[id(r),r])); const fresh=new Map(rows.map(r=>[id(r),r]));
  for(const k of new Set([...old.keys(),...fresh.keys()])) {
   const a=old.get(k),b=fresh.get(k); if(JSON.stringify(a)===JSON.stringify(b))continue;
   changes.push([key,(b||a).outcome,(b||a).scenario||'',a?.k,b?.k,
@@ -47,6 +57,10 @@ for(const [src,dst] of [
  ['generated/audit/continuous_clearance_models.csv','continuous-clearance-models.csv'],
  ['generated/audit/continuous_clearance_sensitivity.csv','continuous-clearance-sensitivity.csv'],
  ['generated/audit/continuous_clearance_inputs.csv','continuous-clearance-inputs.csv'],
+ ['generated/audit/cdr_sb_timing_sensitivity.csv','cdr-sb-timing-sensitivity.csv'],
+ ['generated/audit/cdr_sb_timing_inputs.csv','cdr-sb-timing-inputs.csv'],
+ ['generated/audit/cdr_sb_interval_sensitivity.csv','cdr-sb-interval-sensitivity.csv'],
+ ['generated/audit/cdr_sb_interval_inputs.csv','cdr-sb-interval-inputs.csv'],
  ['generated/audit/pet_clinical_pairings.csv','pet-clinical-pairings.csv'],
  ['generated/primary/amyloid_clearance_mapping.csv','amyloid-clearance-mapping.csv'],
  ['generated/audit/independent_filter_sensitivities.csv','independent-filter-sensitivities.csv'],
