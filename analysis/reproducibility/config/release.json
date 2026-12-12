@@ -1,10 +1,17 @@
 {
-  "version": "0.6.0",
-  "date": "2026-12-01",
+  "version": "0.7.0",
+  "date": "2026-12-12",
   "searchThrough": "2025-08-07",
-  "baselineCommit": "9ad1e69",
+  "baselineCommit": "cf474bf",
   "status": "Exploratory reanalysis; PET mappings retain explicitly documented uncertainties",
-  "responseLabel": "Biomarker-confirmed, approved agents, ≥10 CL reduction",
-  "clearanceThresholds": [2, 4, 6, 8, 10, 12],
-  "changeNote": "Added exploratory CDR-SB sensitivities for source-dated clinical and PET visits and for two-trial interval methods using reported adjusted lecanemab and donanemab effects."
+  "responseLabel": "Biomarker-confirmed, approved agents, \u226510 CL reduction",
+  "clearanceThresholds": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "changeNote": "Correct ENGAGE analysis 3.8 precision. Use trial-specific PET contrasts, quarantine mismatched bapineuzumab mappings and align CLARITY AD PET at week 79."
 }

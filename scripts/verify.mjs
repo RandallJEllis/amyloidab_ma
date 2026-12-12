@@ -21,6 +21,8 @@ const required = [
   "downloads/calculation-inputs.csv",
   "downloads/pet-clinical-pairings.csv",
   "downloads/amyloid-clearance-mapping.csv",
+  "downloads/pet-reconciliation.csv",
+  "downloads/pet-calibration-sensitivity.csv",
   "downloads/independent-filter-sensitivities.csv",
   "downloads/release-differences.csv",
   "downloads/methods-results.md",
@@ -67,7 +69,7 @@ const requiredScenarios = [
   "Currently active agents: lecanemab + donanemab",
 ];
 for (const scenario of requiredScenarios) if (!data.outcomeSensitivities.some(row => row.scenario === scenario)) throw new Error(`Missing scenario: ${scenario}`);
-if (data.outcomeSensitivities.length !== 355) throw new Error(`Unexpected outcome sensitivity count: ${data.outcomeSensitivities.length}`);
+if (data.outcomeSensitivities.length !== 351) throw new Error(`Unexpected outcome sensitivity count: ${data.outcomeSensitivities.length}`);
 if (data.trialAnnotations.length < 17) throw new Error("Trial ledger is unexpectedly small");
 
 async function walk(directory) {

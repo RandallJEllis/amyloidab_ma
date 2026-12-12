@@ -1,3 +1,9 @@
+# Consolidation audit · 12 December 2026
+
+[Decisions and numerical impact](CORRECTIONS.md) · [All 17 PET mappings](results/audit/tables/pet_reconciliation.csv) · [Calibration sensitivity](results/audit/tables/pet_calibration_sensitivity.csv) · [ENGAGE replay](expansions/daily_function/results/engage_se_sensitivity.csv) · [Release differences](manifest/release-differences.csv)
+
+The ledger compares pooled specifications and regressions against the local 0.6.0 checkpoint. The following dated sections describe earlier versions.
+
 # CDR-SB sensitivity analyses, 1 December 2026
 
 The timing check uses source-dated CDR-SB visits at weeks 76–80, 100–108, and 109 or later. It retains the release SMDs and Centiloid estimates. CLARITY AD's clinical and PET endpoints use the FDA review's week 79 in this check. CREAD and CREAD 2 PET timing follows the compilation underlying those inherited estimates, with PET dose, population, and magnitude outside this timing check. Source locators and eligibility decisions are in the timing input CSV. [CLARITY AD FDA review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761269Orig1s001.pdf) · [Imbimbo et al., Table 1](https://doi.org/10.1093/brain/awae216)

@@ -7,11 +7,11 @@ suppressPackageStartupMessages({
 args <- commandArgs(trailingOnly = TRUE)
 stopifnot(length(args) <= 1)
 out <- if (length(args)) args[[1]] else "results"
-analysis_dir <- "../../reproducibility"
+analysis_dir <- "../.."
 
 trials <- read.csv("data/trials.csv", fileEncoding = "UTF-8")
 d <- read.csv("data/contrasts.csv", fileEncoding = "UTF-8")
-anchor <- read.csv(file.path(analysis_dir, "results/audit/tables/cdr_sb_timing_inputs.csv"))
+anchor <- read.csv(Sys.getenv("CDR_INPUT", "../../results/audit/tables/cdr_sb_timing_inputs.csv"))
 anchor <- subset(anchor, analysis_id == "2.1" & clinical_week >= 76 & clinical_week <= 80)
 stopifnot(!anyDuplicated(trials$unit), !anyDuplicated(trials$cochrane_unit),
   setequal(trials$cochrane_unit, anchor$study),

@@ -1,12 +1,16 @@
 # Methods and Results: exploratory reanalysis
 
-Release 0.6.0; generated 2026-12-01. Source literature search through 2025-08-07. This document is a submission draft; independent extraction verification remains pending.
+Release 0.7.0; generated 2026-12-12. Source literature search through 2025-08-07. This document is a submission draft; independent extraction verification remains pending.
 
 ## Methods
 
 We reanalyzed aggregate data from Cochrane CD016297 to examine sensitivity to population, antibody inclusion and target-engagement definitions motivated by Snyder et al. These investigator-defined analyses were not prospectively registered. The 10-Centiloid reduction threshold was not specified by Snyder et al.; the release also reports investigator-defined clearance sensitivities at ≥2 CL, ≥4 CL, ≥6 CL, ≥8 CL, ≥10 CL, ≥12 CL. Primary and extended refer to pipeline stages, rather than confirmatory status. The supplied Cochrane study labels, including a combined EXPEDITION/EXPEDITION 2 entry, were retained; counts refer to contributing analysis units.
 
 Clinical and safety outcomes in Cochrane groups 1–9 use the exported categories with the documented trial-report corrections. The week-104 SCarlet RoAD ADAS-Cog13, CDR-SB and MMSE contrasts enter the 24-month analyses. The class pool was compared with biomarker-required enrollment, operational ≥10-CL and threshold-ladder reduction conditions, biomarker-required trials of approved-generation antibodies with ≥10-CL reduction, and lecanemab plus donanemab. We additionally analyzed biomarker-confirmed trials with ≥10 CL reduction regardless of approval. The approval restriction in the earlier intersection is an investigator-defined sensitivity choice, not a criterion specified by Snyder et al. Missing or quarantined PET measurements were not imputed. Marguerite RoAD's previous −59.65 CL mapping was quarantined because the mapping did not establish a compatible randomized-phase placebo-adjusted PET contrast. The trial remains eligible for conditions not requiring a PET value.
+
+For the ENGAGE ADCS-ADL-MCI mean difference (analysis 3.8) we reconstructed the standard error from the high-dose trial interval of −0.20 to 1.60 (Budd Haeberlein et al., Table 2). The original Cochrane replay retains the exported SE of 5.74. The difference affects the weight assigned to ENGAGE. The analysis used the same +0.70 point estimate throughout.
+
+Six trials use directly reported PET contrasts. CREAD, CREAD 2 and SCarlet RoAD retain provisional secondary conversions. We excluded the bapineuzumab mappings because the arm counts refer to different trials and the mild-subgroup match remains unverified. The package reports calibration sensitivities and all four exploratory companions under results/audit/tables and expansions.
 
 SMD and RR inputs use the Cochrane export. The exported EXPEDITION 3 SMDs standardize final-score differences. Verified adjusted point-scale effects use a change-from-baseline estimand. Standard errors were reconstructed from 95% intervals using a normal quantile, with risk ratios transformed to the log scale. Random-effects models used REML with Hartung–Knapp inference for at least three contributing units and normal inference for smaller sets. The separately generated Cochrane-compatible checks retain the original export membership and follow the source inference settings. All model choices and convergence exceptions are recorded in executable code.
 
@@ -20,7 +24,7 @@ Reproduction includes fresh-output integrity checks, complete CSV snapshot compa
 
 ## Results
 
-The registry contains 17 study labels and 355 primary condition–outcome estimates. Contributing counts vary by endpoint and condition; the registry does not count repeated endpoint observations as additional participants. The release difference ledger compares this release with v0.5.1. It records changes in trial counts, point estimates and intervals.
+The registry contains 17 study labels and 351 primary condition–outcome estimates. Contributing counts vary by endpoint and condition; the registry does not count repeated endpoint observations as additional participants. The release difference ledger compares this release with v0.5.1. It records changes in trial counts, point estimates and intervals.
 
 ### Principal 18-month outcomes
 
@@ -32,10 +36,10 @@ The registry contains 17 study labels and 355 primary condition–outcome estima
 | ADAS-Cog scale at 18 months | Currently active agents: lecanemab + donanemab | SMD | 2 | -0.168 | -0.240 to -0.097 | 0.000 |
 | ADAS-Cog scale at 18 months | Demonstrated clearance: >=10 CL | SMD | 4 | -0.158 | -0.237 to -0.079 | 0.008 |
 | ADAS-Cog scale at 18 months | Demonstrated clearance: >=12 CL | SMD | 4 | -0.158 | -0.237 to -0.079 | 0.008 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=2 CL | SMD | 6 | -0.132 | -0.238 to -0.025 | 0.025 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=4 CL | SMD | 5 | -0.128 | -0.257 to 0.000 | 0.050 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=6 CL | SMD | 5 | -0.128 | -0.257 to 0.000 | 0.050 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=8 CL | SMD | 5 | -0.128 | -0.257 to 0.000 | 0.050 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=2 CL | SMD | 5 | -0.159 | -0.222 to -0.097 | 0.002 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=4 CL | SMD | 4 | -0.158 | -0.237 to -0.079 | 0.008 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=6 CL | SMD | 4 | -0.158 | -0.237 to -0.079 | 0.008 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=8 CL | SMD | 4 | -0.158 | -0.237 to -0.079 | 0.008 |
 | ADAS-Cog scale at 18 months | Biomarker-confirmed, approved agents, ≥10 CL reduction | SMD | 4 | -0.158 | -0.237 to -0.079 | 0.008 |
 | CDR-SB scale at 18 months | Biomarker-confirmed | SMD | 7 | -0.161 | -0.308 to -0.014 | 0.037 |
 | CDR-SB scale at 18 months | Biomarker-confirmed, >=10 CL reduction | SMD | 4 | -0.177 | -0.380 to 0.025 | 0.069 |
@@ -61,10 +65,10 @@ These estimates use verified adjusted contrasts where available and arm summarie
 | ADAS-Cog scale at 18 months | Currently active agents: lecanemab + donanemab | MD | 2 | -1.396 | -1.988 to -0.803 | 0.000 |
 | ADAS-Cog scale at 18 months | Demonstrated clearance: >=10 CL | MD | 4 | -1.312 | -1.773 to -0.850 | 0.003 |
 | ADAS-Cog scale at 18 months | Demonstrated clearance: >=12 CL | MD | 4 | -1.312 | -1.773 to -0.850 | 0.003 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=2 CL | MD | 6 | -1.063 | -1.884 to -0.243 | 0.021 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=4 CL | MD | 5 | -1.026 | -2.040 to -0.011 | 0.049 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=6 CL | MD | 5 | -1.026 | -2.040 to -0.011 | 0.049 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=8 CL | MD | 5 | -1.026 | -2.040 to -0.011 | 0.049 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=2 CL | MD | 5 | -1.319 | -1.673 to -0.965 | 0.000 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=4 CL | MD | 4 | -1.312 | -1.773 to -0.850 | 0.003 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=6 CL | MD | 4 | -1.312 | -1.773 to -0.850 | 0.003 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=8 CL | MD | 4 | -1.312 | -1.773 to -0.850 | 0.003 |
 | ADAS-Cog scale at 18 months | Biomarker-confirmed, approved agents, ≥10 CL reduction | MD | 4 | -1.312 | -1.773 to -0.850 | 0.003 |
 | CDR-SB scale at 18 months | Biomarker-confirmed | MD | 7 | -0.365 | -0.728 to -0.001 | 0.049 |
 | CDR-SB scale at 18 months | Biomarker-confirmed, >=10 CL reduction | MD | 4 | -0.385 | -0.861 to 0.091 | 0.082 |
@@ -88,10 +92,10 @@ These estimates use verified adjusted contrasts where available and arm summarie
 | ADAS-Cog scale at 18 months | Currently active agents: lecanemab + donanemab | SMD | 2 | -0.168 | -0.240 to -0.097 | 0.000 |
 | ADAS-Cog scale at 18 months | Demonstrated clearance: >=10 CL | SMD | 4 | -0.158 | -0.237 to -0.079 | 0.008 |
 | ADAS-Cog scale at 18 months | Demonstrated clearance: >=12 CL | SMD | 4 | -0.158 | -0.237 to -0.079 | 0.008 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=2 CL | SMD | 6 | -0.132 | -0.238 to -0.025 | 0.025 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=4 CL | SMD | 5 | -0.128 | -0.257 to 0.000 | 0.050 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=6 CL | SMD | 5 | -0.128 | -0.257 to 0.000 | 0.050 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=8 CL | SMD | 5 | -0.128 | -0.257 to 0.000 | 0.050 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=2 CL | SMD | 5 | -0.159 | -0.222 to -0.097 | 0.002 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=4 CL | SMD | 4 | -0.158 | -0.237 to -0.079 | 0.008 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=6 CL | SMD | 4 | -0.158 | -0.237 to -0.079 | 0.008 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=8 CL | SMD | 4 | -0.158 | -0.237 to -0.079 | 0.008 |
 | ADAS-Cog scale at 18 months | Biomarker-confirmed, approved agents, ≥10 CL reduction | SMD | 4 | -0.158 | -0.237 to -0.079 | 0.008 |
 | ADAS-Cog scale at 24 months | Biomarker-confirmed | SMD | 3 | -0.047 | -0.514 to 0.420 | 0.705 |
 | ADAS-Cog scale at 24 months | Biomarker-confirmed, >=10 CL reduction | SMD | 1 | -0.025 | -0.237 to 0.187 | 0.819 |
@@ -179,10 +183,6 @@ These estimates use verified adjusted contrasts where available and arm summarie
 | CDR-SB 24 months mean difference | Demonstrated clearance: >=6 CL | MD | 1 | 0.180 | -0.275 to 0.635 | 0.438 |
 | CDR-SB 24 months mean difference | Demonstrated clearance: >=8 CL | MD | 1 | 0.180 | -0.275 to 0.635 | 0.438 |
 | DAD total score at 18 months | All antibodies | SMD | 4 | 0.041 | -0.160 to 0.243 | 0.559 |
-| DAD total score at 18 months | Demonstrated clearance: >=2 CL | SMD | 1 | 0.039 | -0.175 to 0.253 | 0.719 |
-| DAD total score at 18 months | Demonstrated clearance: >=4 CL | SMD | 1 | 0.039 | -0.175 to 0.253 | 0.719 |
-| DAD total score at 18 months | Demonstrated clearance: >=6 CL | SMD | 1 | 0.039 | -0.175 to 0.253 | 0.719 |
-| DAD total score at 18 months | Demonstrated clearance: >=8 CL | SMD | 1 | 0.039 | -0.175 to 0.253 | 0.719 |
 | ADCS-ADL score at 18 months | Biomarker-confirmed | SMD | 2 | 0.088 | 0.004 to 0.173 | 0.041 |
 | ADCS-ADL score at 18 months | All antibodies | SMD | 3 | 0.092 | 0.026 to 0.157 | 0.026 |
 | ADCS-ADL score at 18 months | Demonstrated clearance: >=2 CL | SMD | 1 | 0.328 | -0.437 to 1.093 | 0.401 |
@@ -221,17 +221,17 @@ These estimates use verified adjusted contrasts where available and arm summarie
 | ADCS-iADL score at 18 months | Biomarker-confirmed, approved agents, ≥10 CL reduction | SMD | 1 | 0.209 | 0.097 to 0.320 | 0.000 |
 | ADCS-ADL 24 months mean difference | Biomarker-confirmed | MD | 2 | 0.648 | -4.920 to 6.215 | 0.820 |
 | ADCS-ADL 24 months mean difference | All antibodies | MD | 2 | 0.648 | -4.920 to 6.215 | 0.820 |
-| ADCS-ADL-MCI 18 months mean difference | Biomarker-confirmed | MD | 4 | 1.896 | 1.402 to 2.390 | 0.001 |
-| ADCS-ADL-MCI 18 months mean difference | Biomarker-confirmed, >=10 CL reduction | MD | 3 | 1.879 | 1.391 to 2.366 | 0.004 |
-| ADCS-ADL-MCI 18 months mean difference | All antibodies | MD | 4 | 1.896 | 1.402 to 2.390 | 0.001 |
+| ADCS-ADL-MCI 18 months mean difference | Biomarker-confirmed | MD | 4 | 1.507 | 0.334 to 2.681 | 0.026 |
+| ADCS-ADL-MCI 18 months mean difference | Biomarker-confirmed, >=10 CL reduction | MD | 3 | 1.477 | -0.233 to 3.186 | 0.065 |
+| ADCS-ADL-MCI 18 months mean difference | All antibodies | MD | 4 | 1.507 | 0.334 to 2.681 | 0.026 |
 | ADCS-ADL-MCI 18 months mean difference | Currently active agents: lecanemab + donanemab | MD | 1 | 2.000 | 1.196 to 2.804 | 0.000 |
-| ADCS-ADL-MCI 18 months mean difference | Demonstrated clearance: >=10 CL | MD | 3 | 1.879 | 1.391 to 2.366 | 0.004 |
-| ADCS-ADL-MCI 18 months mean difference | Demonstrated clearance: >=12 CL | MD | 3 | 1.879 | 1.391 to 2.366 | 0.004 |
-| ADCS-ADL-MCI 18 months mean difference | Demonstrated clearance: >=2 CL | MD | 3 | 1.879 | 1.391 to 2.366 | 0.004 |
-| ADCS-ADL-MCI 18 months mean difference | Demonstrated clearance: >=4 CL | MD | 3 | 1.879 | 1.391 to 2.366 | 0.004 |
-| ADCS-ADL-MCI 18 months mean difference | Demonstrated clearance: >=6 CL | MD | 3 | 1.879 | 1.391 to 2.366 | 0.004 |
-| ADCS-ADL-MCI 18 months mean difference | Demonstrated clearance: >=8 CL | MD | 3 | 1.879 | 1.391 to 2.366 | 0.004 |
-| ADCS-ADL-MCI 18 months mean difference | Biomarker-confirmed, approved agents, ≥10 CL reduction | MD | 3 | 1.879 | 1.391 to 2.366 | 0.004 |
+| ADCS-ADL-MCI 18 months mean difference | Demonstrated clearance: >=10 CL | MD | 3 | 1.477 | -0.233 to 3.186 | 0.065 |
+| ADCS-ADL-MCI 18 months mean difference | Demonstrated clearance: >=12 CL | MD | 3 | 1.477 | -0.233 to 3.186 | 0.065 |
+| ADCS-ADL-MCI 18 months mean difference | Demonstrated clearance: >=2 CL | MD | 3 | 1.477 | -0.233 to 3.186 | 0.065 |
+| ADCS-ADL-MCI 18 months mean difference | Demonstrated clearance: >=4 CL | MD | 3 | 1.477 | -0.233 to 3.186 | 0.065 |
+| ADCS-ADL-MCI 18 months mean difference | Demonstrated clearance: >=6 CL | MD | 3 | 1.477 | -0.233 to 3.186 | 0.065 |
+| ADCS-ADL-MCI 18 months mean difference | Demonstrated clearance: >=8 CL | MD | 3 | 1.477 | -0.233 to 3.186 | 0.065 |
+| ADCS-ADL-MCI 18 months mean difference | Biomarker-confirmed, approved agents, ≥10 CL reduction | MD | 3 | 1.477 | -0.233 to 3.186 | 0.065 |
 | Any ARIA at 18 months | Biomarker-confirmed | RR | 2 | 2.397 | 2.075 to 2.768 | 0.000 |
 | Any ARIA at 18 months | Biomarker-confirmed, >=10 CL reduction | RR | 2 | 2.397 | 2.075 to 2.768 | 0.000 |
 | Any ARIA at 18 months | All antibodies | RR | 2 | 2.397 | 2.075 to 2.768 | 0.000 |
@@ -260,10 +260,10 @@ These estimates use verified adjusted contrasts where available and arm summarie
 | Any ARIA E at 18 months | Currently active agents: lecanemab + donanemab | RR | 2 | 9.534 | 6.211 to 14.636 | 0.000 |
 | Any ARIA E at 18 months | Demonstrated clearance: >=10 CL | RR | 4 | 11.127 | 7.300 to 16.959 | 0.000 |
 | Any ARIA E at 18 months | Demonstrated clearance: >=12 CL | RR | 4 | 11.127 | 7.300 to 16.959 | 0.000 |
-| Any ARIA E at 18 months | Demonstrated clearance: >=2 CL | RR | 6 | 10.617 | 7.907 to 14.257 | 0.000 |
-| Any ARIA E at 18 months | Demonstrated clearance: >=4 CL | RR | 5 | 10.693 | 7.680 to 14.889 | 0.000 |
-| Any ARIA E at 18 months | Demonstrated clearance: >=6 CL | RR | 5 | 10.693 | 7.680 to 14.889 | 0.000 |
-| Any ARIA E at 18 months | Demonstrated clearance: >=8 CL | RR | 5 | 10.693 | 7.680 to 14.889 | 0.000 |
+| Any ARIA E at 18 months | Demonstrated clearance: >=2 CL | RR | 5 | 11.033 | 7.777 to 15.653 | 0.000 |
+| Any ARIA E at 18 months | Demonstrated clearance: >=4 CL | RR | 4 | 11.127 | 7.300 to 16.959 | 0.000 |
+| Any ARIA E at 18 months | Demonstrated clearance: >=6 CL | RR | 4 | 11.127 | 7.300 to 16.959 | 0.000 |
+| Any ARIA E at 18 months | Demonstrated clearance: >=8 CL | RR | 4 | 11.127 | 7.300 to 16.959 | 0.000 |
 | Any ARIA E at 18 months | Biomarker-confirmed, approved agents, ≥10 CL reduction | RR | 4 | 11.127 | 7.300 to 16.959 | 0.000 |
 | Any ARIA E at 24 months | Biomarker-confirmed | RR | 4 | 7.494 | 1.592 to 35.268 | 0.026 |
 | Any ARIA E at 24 months | Biomarker-confirmed, >=10 CL reduction | RR | 1 | 17.904 | 4.351 to 73.676 | 0.000 |
@@ -414,10 +414,10 @@ These estimates use verified adjusted contrasts where available and arm summarie
 | Study discontinuation at 18 months | Currently active agents: lecanemab + donanemab | RR | 2 | 1.293 | 1.133 to 1.476 | 0.000 |
 | Study discontinuation at 18 months | Demonstrated clearance: >=10 CL | RR | 4 | 1.284 | 1.147 to 1.436 | 0.006 |
 | Study discontinuation at 18 months | Demonstrated clearance: >=12 CL | RR | 4 | 1.284 | 1.147 to 1.436 | 0.006 |
-| Study discontinuation at 18 months | Demonstrated clearance: >=2 CL | RR | 6 | 1.228 | 1.115 to 1.353 | 0.003 |
-| Study discontinuation at 18 months | Demonstrated clearance: >=4 CL | RR | 5 | 1.225 | 1.089 to 1.378 | 0.009 |
-| Study discontinuation at 18 months | Demonstrated clearance: >=6 CL | RR | 5 | 1.225 | 1.089 to 1.378 | 0.009 |
-| Study discontinuation at 18 months | Demonstrated clearance: >=8 CL | RR | 5 | 1.225 | 1.089 to 1.378 | 0.009 |
+| Study discontinuation at 18 months | Demonstrated clearance: >=2 CL | RR | 5 | 1.285 | 1.184 to 1.396 | 0.001 |
+| Study discontinuation at 18 months | Demonstrated clearance: >=4 CL | RR | 4 | 1.284 | 1.147 to 1.436 | 0.006 |
+| Study discontinuation at 18 months | Demonstrated clearance: >=6 CL | RR | 4 | 1.284 | 1.147 to 1.436 | 0.006 |
+| Study discontinuation at 18 months | Demonstrated clearance: >=8 CL | RR | 4 | 1.284 | 1.147 to 1.436 | 0.006 |
 | Study discontinuation at 18 months | Biomarker-confirmed, approved agents, ≥10 CL reduction | RR | 4 | 1.284 | 1.147 to 1.436 | 0.006 |
 | Study discontinuation at 24 months | Biomarker-confirmed | RR | 2 | 1.009 | 0.941 to 1.081 | 0.806 |
 | Study discontinuation at 24 months | Biomarker-confirmed, >=10 CL reduction | RR | 1 | 1.054 | 0.789 to 1.407 | 0.724 |
@@ -448,10 +448,10 @@ These estimates use verified adjusted contrasts where available and arm summarie
 | ADAS-Cog scale at 18 months | Currently active agents: lecanemab + donanemab | MD | 2 | -1.396 | -1.988 to -0.803 | 0.000 |
 | ADAS-Cog scale at 18 months | Demonstrated clearance: >=10 CL | MD | 4 | -1.312 | -1.773 to -0.850 | 0.003 |
 | ADAS-Cog scale at 18 months | Demonstrated clearance: >=12 CL | MD | 4 | -1.312 | -1.773 to -0.850 | 0.003 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=2 CL | MD | 6 | -1.063 | -1.884 to -0.243 | 0.021 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=4 CL | MD | 5 | -1.026 | -2.040 to -0.011 | 0.049 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=6 CL | MD | 5 | -1.026 | -2.040 to -0.011 | 0.049 |
-| ADAS-Cog scale at 18 months | Demonstrated clearance: >=8 CL | MD | 5 | -1.026 | -2.040 to -0.011 | 0.049 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=2 CL | MD | 5 | -1.319 | -1.673 to -0.965 | 0.000 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=4 CL | MD | 4 | -1.312 | -1.773 to -0.850 | 0.003 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=6 CL | MD | 4 | -1.312 | -1.773 to -0.850 | 0.003 |
+| ADAS-Cog scale at 18 months | Demonstrated clearance: >=8 CL | MD | 4 | -1.312 | -1.773 to -0.850 | 0.003 |
 | ADAS-Cog scale at 18 months | Biomarker-confirmed, approved agents, ≥10 CL reduction | MD | 4 | -1.312 | -1.773 to -0.850 | 0.003 |
 | ADAS-Cog scale at 24 months | Biomarker-confirmed | MD | 1 | -0.270 | -2.235 to 1.695 | 0.788 |
 | ADAS-Cog scale at 24 months | Biomarker-confirmed, >=10 CL reduction | MD | 1 | -0.270 | -2.235 to 1.695 | 0.788 |
@@ -521,10 +521,6 @@ These estimates use verified adjusted contrasts where available and arm summarie
 | CDR-SB scale above 24 months | Demonstrated clearance: >=6 CL | MD | 2 | -0.228 | -0.517 to 0.062 | 0.123 |
 | CDR-SB scale above 24 months | Demonstrated clearance: >=8 CL | MD | 2 | -0.228 | -0.517 to 0.062 | 0.123 |
 | DAD total score at 18 months | All antibodies | MD | 4 | 0.742 | -3.011 to 4.496 | 0.574 |
-| DAD total score at 18 months | Demonstrated clearance: >=2 CL | MD | 1 | 0.600 | -2.670 to 3.870 | 0.719 |
-| DAD total score at 18 months | Demonstrated clearance: >=4 CL | MD | 1 | 0.600 | -2.670 to 3.870 | 0.719 |
-| DAD total score at 18 months | Demonstrated clearance: >=6 CL | MD | 1 | 0.600 | -2.670 to 3.870 | 0.719 |
-| DAD total score at 18 months | Demonstrated clearance: >=8 CL | MD | 1 | 0.600 | -2.670 to 3.870 | 0.719 |
 | ADCS-ADL score at 18 months | Biomarker-confirmed | MD | 2 | 1.387 | 0.384 to 2.391 | 0.007 |
 | ADCS-ADL score at 18 months | All antibodies | MD | 3 | 1.397 | 0.869 to 1.924 | 0.008 |
 | ADCS-ADL score at 18 months | Demonstrated clearance: >=2 CL | MD | 1 | 2.520 | -3.109 to 8.149 | 0.380 |
@@ -560,11 +556,11 @@ The continuous explorer uses SMD outcomes at 18 months. Its all-PET specificatio
 
 | Outcome | PET scope | k | SMD slope per 10 CL | 95% CI | P | Status |
 |---|---|---:|---:|---|---:|---|
-| ADAS-Cog scale at 18 months | all_pet | 7 | -0.020 | -0.046 to 0.007 | 0.113 | estimated |
-| ADAS-Cog scale at 18 months | time_screen | 4 | -0.011 | -0.084 to 0.061 | 0.565 | estimated |
-| CDR-SB scale at 18 months | all_pet | 5 | -0.031 | -0.149 to 0.086 | 0.462 | estimated |
-| CDR-SB scale at 18 months | time_screen | 4 | -0.051 | -0.157 to 0.055 | 0.174 | estimated |
-| MMSE scale at 18 months | all_pet | 4 | 0.016 | -0.093 to 0.125 | 0.587 | estimated |
+| ADAS-Cog scale at 18 months | all_pet | 5 | -0.009 | -0.067 to 0.048 | 0.636 | estimated |
+| ADAS-Cog scale at 18 months | time_screen | 4 | -0.015 | -0.105 to 0.075 | 0.545 | estimated |
+| CDR-SB scale at 18 months | all_pet | 5 | 0.000 | -0.171 to 0.172 | 0.995 | estimated |
+| CDR-SB scale at 18 months | time_screen | 4 | -0.067 | -0.218 to 0.084 | 0.197 | estimated |
+| MMSE scale at 18 months | all_pet | 4 | 0.024 | -0.109 to 0.158 | 0.513 | estimated |
 | MMSE scale at 18 months | time_screen | 3 | NA | NA to NA | NA | not_estimable |
 
 Every trial and drug omission, including insufficient-data fits, is reported in results/audit/tables/continuous_clearance_sensitivity.csv. These exploratory analyses have no multiplicity adjustment and cannot establish individual-level mediation or clinical meaningfulness. Full inputs, decisions and curves are preserved in the companion CSV and JSON files.

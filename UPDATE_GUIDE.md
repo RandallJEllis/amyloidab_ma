@@ -2,22 +2,11 @@
 
 ## Evidence update
 
-1. Run the primary and extended reanalysis pipelines in the analysis workspace.
-2. Complete duplicate verification and adjudicate any changed extraction,
-   eligibility, endpoint, or risk-of-bias decisions.
-3. Refresh the website registry and downloadable artifacts:
-
-   ```bash
-   node living-meta-analysis-site/scripts/build-evidence-data.mjs
-   node living-meta-analysis-site/scripts/build-static.mjs
-   ```
-
-4. Replace the contents of this repository's `public/` directory with the
-   contents of `living-meta-analysis-site/dist/client/`.
-5. Increment the evidence version and release date in the source registry and
-   visible website copy.
-6. Update the changelog below and run `node scripts/verify.mjs`.
-7. Commit and push to GitHub. Cloudflare Pages will deploy the new release.
+1. Preserve the prior evidence in Git. Set the baseline commit, date, version and rationale in `analysis/reproducibility/config/release.json`. Update the visible version, citation, documentation and tests.
+2. Review changed extractions and record decisions in CORRECTIONS.md. Preserve the supplied Cochrane files.
+3. From the package directory run `Rscript environment/restore.R` once and `sh run_all.sh`. For an intentional change the snapshot comparison may stop. Resolve execution errors and review generated tables, membership and registry differences before acceptance.
+4. From the repository root run `node scripts/release.mjs --accept-snapshots` only for reviewed changes. Use `node scripts/release.mjs` for normal packaging. Both need the configured Git baseline available locally.
+5. Review the numerical ledger and run `sh scripts/reproduce.sh`. Review the publication checklist before external distribution.
 
 ## Release discipline
 

@@ -1,0 +1,21 @@
+export const downloadsBySource = [
+ ['generated/primary/all_outcome_sensitivity_results.csv','outcome-sensitivities.csv'],
+ ['generated/primary/continuous_clearance_meta_regression.csv','centiloid-meta-regressions.csv'],
+ ['generated/extended/agent_results.csv','agent-results.csv'],
+ ['generated/extended/absolute_safety.csv','absolute-safety.csv'],
+ ['generated/audit/calculation_inputs.csv','calculation-inputs.csv'],
+ ['generated/audit/continuous_clearance_models.csv','continuous-clearance-models.csv'],
+ ['generated/audit/continuous_clearance_sensitivity.csv','continuous-clearance-sensitivity.csv'],
+ ['generated/audit/continuous_clearance_inputs.csv','continuous-clearance-inputs.csv'],
+ ['generated/audit/cdr_sb_timing_sensitivity.csv','cdr-sb-timing-sensitivity.csv'],
+ ['generated/audit/cdr_sb_timing_inputs.csv','cdr-sb-timing-inputs.csv'],
+ ['generated/audit/cdr_sb_interval_sensitivity.csv','cdr-sb-interval-sensitivity.csv'],
+ ['generated/audit/cdr_sb_interval_inputs.csv','cdr-sb-interval-inputs.csv'],
+ ['generated/audit/pet_reconciliation.csv','pet-reconciliation.csv'],
+ ['generated/audit/pet_calibration_sensitivity.csv','pet-calibration-sensitivity.csv'],
+ ['generated/audit/pet_clinical_pairings.csv','pet-clinical-pairings.csv'],
+ ['generated/primary/amyloid_clearance_mapping.csv','amyloid-clearance-mapping.csv'],
+ ['generated/audit/independent_filter_sensitivities.csv','independent-filter-sensitivities.csv'],
+ ['manifest/release-differences.csv','release-differences.csv'],
+ ['generated/manuscript/methods-results.md','methods-results.md']
+];

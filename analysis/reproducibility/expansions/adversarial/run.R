@@ -13,7 +13,7 @@ z <- qnorm(.975)
 se_from_ci <- function(lower, upper) (upper - lower) / (2 * z)
 
 # Same-regimen clinical comparisons at the early PET landmark and final visit.
-pet <- read("../results/pet_model_inputs.csv")
+pet <- read(Sys.getenv("PET_INPUT", "../results/pet_model_inputs.csv"))
 pet_sources <- read("../data/pet_clinical.csv")
 pet <- subset(pet, !is.na(early_week))
 pet <- cbind(pet, pet_sources[match(pet$study, pet_sources$study),
@@ -150,7 +150,7 @@ slopes <- do.call(rbind, lapply(names(cohorts), function(name) {
 save_table(slopes, "landmark_slopes")
 
 # Replication across independently randomized trials and within-trial doses.
-arms <- read("../../reproducibility/data/raw/cochrane/CD016297-analysis-data/CD016297-data-rows.csv")
+arms <- read("../../data/raw/cochrane/CD016297-analysis-data/CD016297-data-rows.csv")
 replication_trials <- c("EMERGE", "ENGAGE")
 raw <- subset(arms, Analysis.group == 2 & Analysis.number == 1 & Study %in% paste(replication_trials, 2022))
 raw <- raw[match(paste(replication_trials, 2022), raw$Study), ]
@@ -175,7 +175,7 @@ replication$lower[direct_adjusted] <- adjusted$ci_lower
 replication$upper[direct_adjusted] <- adjusted$ci_upper
 save_table(replication, "pivotal_replication")
 
-dose <- read("../dose_response/results/correlation_sensitivity.csv")
+dose <- read(Sys.getenv("DOSE_INPUT", "../dose_response/results/correlation_sensitivity.csv"))
 widest <- subset(dose, rho == 0)
 widest$rho <- -1
 widest$se <- widest$lower_arm_se + widest$higher_arm_se
@@ -272,7 +272,7 @@ attenuation <- do.call(rbind, lapply(c(.25, .50), function(fraction) {
 save_table(attenuation, "frontal_tau_attenuation")
 
 coverage <- read("data/coverage.csv")
-annotations <- read("../../reproducibility/results/extended/tables/trial_annotations.csv")
+annotations <- read(Sys.getenv("ANNOTATIONS_INPUT", "../../results/extended/tables/trial_annotations.csv"))
 stopifnot(nrow(coverage) == 17, !anyDuplicated(coverage$study), setequal(coverage$study, annotations$Study))
 save_table(merge(coverage, annotations[c("Study", "termination_status", "termination_reason", "biomarker_status")],
   by.x = "study", by.y = "Study", sort = FALSE), "study_coverage")

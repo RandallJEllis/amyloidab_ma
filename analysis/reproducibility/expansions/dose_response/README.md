@@ -42,10 +42,10 @@ Dose assignment can affect clinical outcomes through multiple pathways, includin
 
 ## Reproduce
 
-Run with R 4.4.2 and ggplot2 4.0.0 from the [main analysis environment](../../reproducibility/renv.lock).
+Run with R 4.4.2 and ggplot2 4.0.0 from the [main analysis environment](../../renv.lock).
 
 ```sh
-cd analysis/expansions/dose_response
+cd analysis/reproducibility/expansions/dose_response
 Rscript run.R
 ```
 

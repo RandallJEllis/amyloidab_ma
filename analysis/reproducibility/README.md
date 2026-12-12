@@ -1,5 +1,11 @@
 # Living Amyloid Evidence: unified reproducibility package
 
+## Release 0.7.0
+
+Start with the [corrections](CORRECTIONS.md) and [audit tables](AUDIT.md). Run the quick start below from this folder. All four retrospective companions run after the core analysis. Their inputs and published snapshots live in [expansions](expansions/README.md). The companion pipeline reads fresh timing, annotation, PET and dose outputs during the build. It compares 26 companion CSVs at a scaled tolerance of 1e−8 and checks the three PNGs for successful creation. Font rendering can differ across systems.
+
+[Daily function](expansions/daily_function/README.md) · [Dose response](expansions/dose_response/README.md) · [Joint protocol](expansions/adversarial_protocol.md) · [Adversarial results](expansions/adversarial/README.md)
+
 ## Release 0.6.0
 
 `code/12_cdr_sb_sensitivities.R` adds two exploratory checks using the v0.5.1 evidence set. First, it compares the CDR-SB pools after checking clinical visits against the trial reports, requiring recorded PET, and limiting the PET-to-clinical gap to 13 or 4 weeks. The models use the existing ≥10 CL restriction where indicated and retain the release SMDs. Second, it compares pooled CDR-SB intervals for CLARITY AD and TRAILBLAZER-ALZ 2 using the published adjusted contrasts and the release's arm-based inputs. The output includes common-effect, REML Wald, Hartung–Knapp and fixed-heterogeneity intervals.
@@ -61,26 +67,26 @@ Additional pipeline outputs:
 - `calculation_inputs.csv`: arm inputs, raw effect reconstruction, variances and denominator fields.
 - `independent_filter_sensitivities.csv`: all outcomes crossed with enrollment, approval, PET thresholds and approximate time-screen options, including empty sets.
 - `clearance_influence.csv`: leave-one-study-out ecological regression sensitivity.
-- `manifest/release-differences.csv`: changed estimates relative to v0.1.1.
+- `manifest/release-differences.csv`: changed estimates relative to v0.6.0.
 - `generated/manuscript/methods-results.md`: recreated by `code/09_manuscript.mjs` after every run.
 
-`code/08_traceability.R` runs before registry assembly; audit snapshots are verified alongside primary and extended snapshots. The integrity audit reads the newly generated files. The repository's `scripts/release.mjs` assembles the website and single ZIP from this source tree; `--accept-snapshots` is reserved for intentional reviewed release updates. Source history at baseline commit b95530a preserves the previous release.
+`code/08_traceability.R` runs before registry assembly; audit snapshots are verified alongside primary and extended snapshots. The integrity audit reads the newly generated files. The repository's `scripts/release.mjs` assembles the website and single ZIP from this source tree; `--accept-snapshots` is reserved for intentional reviewed release updates. Source history at baseline commit cf474bf preserves the previous release.
 
-Evidence version: **0.6.0**
+Evidence version: **0.7.0**
 
-Evidence date: **1 December 2026**
+Evidence date: **12 December 2026**
 
 This single archive reproduces the statistical results displayed by Living Amyloid Evidence from the complete Cochrane CD016297 data package. It contains the raw Cochrane input, both analysis stages, published result snapshots, the exact website evidence registry, documentation, checksums, and automated verification.
 
 ## Quick start
 
-You need R 4.4 or later and a recent Node.js installation. The statistical scripts require the R packages `metafor`, `dplyr`, `readr`, `tidyr`, `ggplot2`, and `jsonlite`.
+You need R 4.4.2 and Node.js 22 (also tested on 20.17). The statistical scripts require the R packages `metafor`, `dplyr`, `readr`, `tidyr`, `ggplot2`, and `jsonlite`.
 
 From this directory:
 
 ```sh
 Rscript environment/restore.R
-./run_all.sh
+sh run_all.sh
 ```
 
 `run_all.sh` performs the complete auditable chain:
@@ -89,13 +95,13 @@ Rscript environment/restore.R
 2. Generates every primary table, JSON object, and statistical figure.
 3. Uses those generated primary tables as the only input to the extended analysis.
 4. Generates every extended table, JSON object, and statistical figure.
-5. Builds the exact `evidence.json` collection used by the public website.
+5. Runs the audits and four companion analyses. Builds the exact `evidence.json` collection used by the public website.
 6. Compares all generated CSVs with the published snapshots and compares the generated website registry with the published registry.
 
 Recreated files are written to `generated/`; the immutable published snapshots remain under `results/` and `site/`. A successful run ends with:
 
 ```text
-PASS: primary tables, extended tables, and website evidence registry match the published package.
+PASS: primary, extended, audit and companion tables and website evidence registry match the published package.
 ```
 
 ## What “primary” and “extended” mean
@@ -114,10 +120,10 @@ The number of contributing studies is outcome-specific: a trial belongs to a con
 |---|---|---|
 | All antibodies / Cochrane class pool | Every eligible trial in the corresponding Cochrane analysis | All 17 trials listed below |
 | Biomarker-confirmed | Amyloid pathology required at enrollment in the Cochrane study-characteristics source | CLARITY AD; CREAD; CREAD 2; EMERGE; ENGAGE; ENVISION; EXPEDITION 3; GRADUATE I; GRADUATE II; Marguerite RoAD; SCarlet RoAD; TRAILBLAZER-ALZ 2 |
-| Clears >=2 CL | Matched placebo-adjusted amyloid PET change <= -2 Centiloids; missing values are excluded, not imputed | EMERGE; ENGAGE; 3001 Carriers; CREAD 2; TRAILBLAZER-ALZ 2; SCarlet RoAD; CLARITY AD; GRADUATE I; GRADUATE II |
-| Clears >=4 CL | Matched placebo-adjusted amyloid PET change <= -4 Centiloids; missing values are excluded, not imputed | EMERGE; ENGAGE; 3001 Carriers; TRAILBLAZER-ALZ 2; SCarlet RoAD; CLARITY AD; GRADUATE I; GRADUATE II |
-| Clears >=6 CL | Matched placebo-adjusted amyloid PET change <= -6 Centiloids; missing values are excluded, not imputed | EMERGE; ENGAGE; 3001 Carriers; TRAILBLAZER-ALZ 2; SCarlet RoAD; CLARITY AD; GRADUATE I; GRADUATE II |
-| Clears >=8 CL | Matched placebo-adjusted amyloid PET change <= -8 Centiloids; missing values are excluded, not imputed | EMERGE; ENGAGE; 3001 Carriers; TRAILBLAZER-ALZ 2; SCarlet RoAD; CLARITY AD; GRADUATE I; GRADUATE II |
+| Clears >=2 CL | Matched placebo-adjusted amyloid PET change <= -2 Centiloids; missing values are excluded, not imputed | EMERGE; ENGAGE; CREAD 2; TRAILBLAZER-ALZ 2; SCarlet RoAD; CLARITY AD; GRADUATE I; GRADUATE II |
+| Clears >=4 CL | Matched placebo-adjusted amyloid PET change <= -4 Centiloids; missing values are excluded, not imputed | EMERGE; ENGAGE; TRAILBLAZER-ALZ 2; SCarlet RoAD; CLARITY AD; GRADUATE I; GRADUATE II |
+| Clears >=6 CL | Matched placebo-adjusted amyloid PET change <= -6 Centiloids; missing values are excluded, not imputed | EMERGE; ENGAGE; TRAILBLAZER-ALZ 2; SCarlet RoAD; CLARITY AD; GRADUATE I; GRADUATE II |
+| Clears >=8 CL | Matched placebo-adjusted amyloid PET change <= -8 Centiloids; missing values are excluded, not imputed | EMERGE; ENGAGE; TRAILBLAZER-ALZ 2; SCarlet RoAD; CLARITY AD; GRADUATE I; GRADUATE II |
 | Clears >=10 CL | Matched placebo-adjusted amyloid PET change <= -10 Centiloids; missing values are excluded, not imputed | EMERGE; ENGAGE; TRAILBLAZER-ALZ 2; SCarlet RoAD; CLARITY AD; GRADUATE I; GRADUATE II |
 | Clears >=12 CL | Matched placebo-adjusted amyloid PET change <= -12 Centiloids; missing values are excluded, not imputed | EMERGE; ENGAGE; TRAILBLAZER-ALZ 2; SCarlet RoAD; CLARITY AD; GRADUATE I; GRADUATE II |
 | Biomarker-confirmed, approved agents, ≥10 CL reduction | Biomarker-confirmed **and** approved-generation **and** clears >=10 CL | EMERGE; ENGAGE; CLARITY AD; TRAILBLAZER-ALZ 2 |
@@ -154,17 +160,23 @@ code/
   03_build_evidence_registry.mjs  Primary + extended JSON -> website registry
   04_verify_outputs.R             Table-by-table CSV comparison
   05_verify_evidence.mjs          Website-registry comparison
+  06–12                           Provenance, integrity, manuscript and sensitivities
+  13_companions.sh                Rebuild four companion analyses in order
+expansions/                       Companion code, extractions, protocol and reference results
+data/curated/                     Clinical adjudications and PET linkage
 data/raw/
   README.md                       Raw-data provenance and direct inputs
   cochrane/                       Complete supplied CD016297 data package
 results/
+  audit/tables/                   Audit and calibration snapshots
   primary/tables/                 Published primary CSV and JSON snapshots
   extended/tables/                Published extended CSV and JSON snapshots
 site/
   README.md                       Website data explanation
   evidence.json                   Exact published evidence registry
 environment/
-  install_dependencies.R          Installs missing direct R dependencies
+  restore.R                       Restore locked dependencies
+  check.R                         Verify effective R and package versions
   session-info.txt                Environment used for the published run
   R-packages.csv                  Direct package versions used
 manifest/
@@ -248,7 +260,10 @@ The website performs filtering and visualization only; it does not refit a meta-
 
 ## Verification and expected differences
 
-`verify.sh` compares every generated primary and extended CSV with its published counterpart. Text fields, row order, column order, and missingness must match exactly; numeric fields must agree within a relative tolerance of 1e-8. It then checks that the complete generated website registry matches the published JSON object.
+The cleaned analysis table retains the original generic inverse-variance fields GIV.Mean, GIV.SE and exported Weight as source metadata. Use yi, sei and vi for the fitted model. See the ENGAGE 3.8 replay for the effect of the corrected SE. Each scenario estimates its own weights.
+
+
+`verify.sh` compares primary, extended, audit and companion CSVs with its published counterpart. Text fields, row order, column order, and missingness must match exactly; numeric fields must agree within a relative tolerance of 1e-8. It then checks that the complete generated website registry matches the published JSON object.
 
 The published run reproduced all Cochrane class-pool point estimates with a maximum absolute difference below 0.00005. Some confidence intervals can differ from RevMan because small-sample and Hartung-Knapp implementations differ across software.
 

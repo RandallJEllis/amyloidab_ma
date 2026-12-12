@@ -1,6 +1,6 @@
 # Extended numerical results
 
-Evidence 0.6.0, 2026-12-01. Generated without manual numerical transcription. These exploratory analyses are subject to the limitations in methods-results.md and AUDIT.md. NA denotes unavailable or not estimable.
+Evidence 0.7.0, 2026-12-12. Generated without manual numerical transcription. These exploratory analyses are subject to the limitations in methods-results.md and AUDIT.md. NA denotes unavailable or not estimable.
 
 ## agent_results
 
@@ -44,7 +44,7 @@ Evidence 0.6.0, 2026-12-01. Generated without manual numerical transcription. Th
 | 3.6 | ADCS-iADL score at 18 months | SMD | Donanemab | 1 | 0.2086615152924401 | 0.09740270301361327 | 0.3199203275712669 | 0.0002370725624849359 | 0 | NA | NA | NA |
 | 3.7 | ADCS-ADL 24 months mean difference | MD | Crenezumab | 1 | -1.88 | -5.192339133872691 | 1.432339133872691 | 0.2659550155497046 | 0 | NA | NA | NA |
 | 3.7 | ADCS-ADL 24 months mean difference | MD | Gantenerumab | 1 | 3.84 | -1.216707080113341 | 8.896707080113341 | 0.136652792031436 | 0 | NA | NA | NA |
-| 3.8 | ADCS-ADL-MCI 18 months mean difference | MD | Aducanumab | 3 | 1.738620297163857 | 0.597945843332037 | 2.879294750995678 | 0.02247026910177821 | 0 | 0 | 0.597945843332037 | 2.879294750995678 |
+| 3.8 | ADCS-ADL-MCI 18 months mean difference | MD | Aducanumab | 3 | 1.227224792742792 | -0.746140984769591 | 3.200590570255175 | 0.115886607828599 | 0.263172025077076 | 36.35331274031247 | -1.733557022268989 | 4.188006607754573 |
 | 3.8 | ADCS-ADL-MCI 18 months mean difference | MD | Lecanemab | 1 | 2 | 1.196414766338578 | 2.803585233661422 | 0.000001071404313668343 | 0 | NA | NA | NA |
 | 4.1 | Any ARIA at 18 months | RR | Donanemab | 1 | 2.474848949409324 | 2.064395457621312 | 2.966910869611093 | 1.193695540901563e-22 | 0 | NA | NA | NA |
 | 4.1 | Any ARIA at 18 months | RR | Lecanemab | 1 | 2.268059740600026 | 1.788092097826977 | 2.876862435207978 | 1.475109929929371e-11 | 0 | NA | NA | NA |
@@ -152,7 +152,7 @@ Evidence 0.6.0, 2026-12-01. Generated without manual numerical transcription. Th
 | 2.4 | CDR-SB 24 months mean difference | 3 | 2 | MD | 0.0212046145460335 | 1 | 0.9079437081671855 | 0 | 0 |
 | 3.2 | ADCS-ADL score at 18 months | 3 | 2 | SMD | 11.606922897014043 | 1 | 0.1817572517632361 | 0 | 0 |
 | 3.5 | ADCS-ADL-MCI score at 18 months | 4 | 2 | SMD | 0.2449987985221541 | 1 | 0.6696502968924796 | 27.271818113711575 | 0.004898276682386567 |
-| 3.8 | ADCS-ADL-MCI 18 months mean difference | 4 | 2 | MD | 0.5848850369517318 | 1 | 0.5243202767190651 | 0 | 0 |
+| 3.8 | ADCS-ADL-MCI 18 months mean difference | 4 | 2 | MD | 1.028368845048884 | 1 | 0.417266385563643 | 36.35331274031241 | 0.2631720250770757 |
 | 4.2 | Any ARIA E at 18 months | 11 | 6 | RR | 1.815457289143508 | 5 | 0.2643304549385849 | 0.0002808066852416673 | 6.74890347531943e-7 |
 | 4.3 | Any ARIA E at 24 months | 4 | 3 | RR | 1.082499310401033 | 2 | 0.562099549791163 | 22.558747031633494 | 0.1310154688081684 |
 | 4.8 | Any ARIA H at 24 months | 4 | 3 | RR | 0.5295403039537427 | 2 | 0.6968885447095952 | 0 | 0 |
@@ -203,7 +203,7 @@ Evidence 0.6.0, 2026-12-01. Generated without manual numerical transcription. Th
 | 3.6 | ADCS-iADL score at 18 months | SMD | Exclude futility-terminated trials | 1 | 0.2086615152924401 | 0.09740270301361327 | 0.3199203275712669 | 0.0002370725624849359 | 0 | NA | NA | NA |
 | 3.6 | ADCS-iADL score at 18 months | SMD | Exclude all early-terminated trials | 1 | 0.2086615152924401 | 0.09740270301361327 | 0.3199203275712669 | 0.0002370725624849359 | 0 | NA | NA | NA |
 | 3.7 | ADCS-ADL 24 months mean difference | MD | Cochrane class pool | 2 | 0.6478059440559435 | -4.919750116189824 | 6.215362004301711 | 0.8196080459316482 | 11.602949999999998 | 70.92614553278888 | NA | NA |
-| 3.8 | ADCS-ADL-MCI 18 months mean difference | MD | Cochrane class pool | 4 | 1.89589160244829 | 1.401633901320093 | 2.390149303576488 | 0.001183624489583718 | 0 | 0 | 1.401633901320093 | 2.390149303576488 |
+| 3.8 | ADCS-ADL-MCI 18 months mean difference | MD | Cochrane class pool | 4 | 1.507458948172205 | 0.3341716245445627 | 2.680746271799847 | 0.02643909804849242 | 0.2718598091011844 | 46.578328780278596 | -0.5247786451068484 | 3.539696541451258 |
 | 3.8 | ADCS-ADL-MCI 18 months mean difference | MD | Exclude futility-terminated trials | 2 | 2.027207194310863 | 1.227837498512774 | 2.826576890108951 | 6.678648711519499e-7 | 0 | 0 | NA | NA |
 | 3.8 | ADCS-ADL-MCI 18 months mean difference | MD | Exclude all early-terminated trials | 1 | 2 | 1.196414766338578 | 2.803585233661422 | 0.000001071404313668343 | 0 | NA | NA | NA |
 | 4.1 | Any ARIA at 18 months | RR | Cochrane class pool | 2 | 2.396697026053298 | 2.074870925771338 | 2.768440466993058 | 1.481404164582036e-32 | 0 | 0 | NA | NA |

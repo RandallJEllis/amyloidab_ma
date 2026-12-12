@@ -27,7 +27,7 @@ The nominal 95% intervals use a Student t critical value with training contrasts
 
 ### PET provenance
 
-- EMERGE and ENGAGE use the high-dose label or sponsor-reported terminal differences of 64.2 and 53.5 Centiloids. The trial-specific terminal Centiloid-to-SUVR contrast ratio rescales the FDA’s rounded week-26 SUVR contrast, yielding early estimates of 18.9 and 15.2 Centiloids. The existing release’s PET map cites the 48.74 and 42.24 Centiloid estimates in Imbimbo et al. for those two trials. This pilot uses the trial-reported Centiloid calibrations. [EMERGE/ENGAGE trial report](https://doi.org/10.14283/jpad.2022.30) · [Sponsor PET figure](https://www.ema.europa.eu/en/documents/other/final-briefing-book-submitted-qualification-opinion-centiloid-measure-amyloid-pet-quantify-brain-amyloid-deposition_en.pdf#page=21) · [FDA EMERGE review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/Aducanumab_BLA761178_Dunn_2021_06_07.pdf#page=40) · [FDA ENGAGE review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/Aducanumab_BLA761178_Dunn_2021_06_07.pdf#page=33)
+- EMERGE and ENGAGE use the high-dose label or sponsor-reported terminal differences of 64.2 and 53.5 Centiloids. The trial-specific terminal Centiloid-to-SUVR contrast ratio rescales the FDA’s rounded week-26 SUVR contrast, yielding early estimates of 18.9 and 15.2 Centiloids. Release 0.7.0 shares the trial calibrations with this pilot. The earlier secondary estimates of 48.74 and 42.24 are retained in the [calibration comparison](../results/audit/tables/pet_calibration_sensitivity.csv). [EMERGE/ENGAGE trial report](https://doi.org/10.14283/jpad.2022.30) · [Sponsor PET figure](https://www.ema.europa.eu/en/documents/other/final-briefing-book-submitted-qualification-opinion-centiloid-measure-amyloid-pet-quantify-brain-amyloid-deposition_en.pdf#page=21) · [FDA EMERGE review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/Aducanumab_BLA761178_Dunn_2021_06_07.pdf#page=40) · [FDA ENGAGE review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/Aducanumab_BLA761178_Dunn_2021_06_07.pdf#page=33)
 - CLARITY AD uses tabulated week-27 and week-79 contrasts of 36.214 and 59.118 Centiloids. TRAILBLAZER-ALZ 2 uses approximately 63 Centiloids read from the combined population’s week-24 markers and 86.4 Centiloids from the FDA’s week-76 contrast. The GRADUATE contrasts are 66.44 and 56.46 Centiloids at 116 weeks. [CLARITY AD dossier, Table 4-49](https://www.g-ba.de/downloads/92-975-9109/2025_08_26_Modul4A_Lecanemab.pdf#page=172) · [TRAILBLAZER-ALZ 2, Figure 3A](https://pmc.ncbi.nlm.nih.gov/articles/PMC10352931/) · [FDA review, Table 12](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761248Orig1s000MedR.pdf#page=58) · [GRADUATE trial report](https://doi.org/10.1056/NEJMoa2304430)
 - The lecanemab and gantenerumab residuals are reported group means. The aducanumab and donanemab residuals add the adjusted active-arm change to the active-arm baseline mean. That approximation can differ from the observed terminal mean. These predictors describe trial arms and are sensitive to differences in baseline burden and PET sampling. Estimating time spent below a common plaque threshold would require longitudinal crossing and follow-up data. [Aducanumab label, Tables 6 and 8](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761178s007lbl.pdf) · [CLARITY AD sponsor results](https://www.eisai.com/news/2022/pdf/enews202285pdf.pdf#page=3) · [Donanemab FDA review, Table 12](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761248Orig1s000MedR.pdf#page=58) · [GRADUATE trial report](https://doi.org/10.1056/NEJMoa2304430)
 
@@ -62,10 +62,10 @@ The donanemab dossier excluded APOE ε4 homozygotes and baseline memantine users
 
 ## Reproduce
 
-From the repository root, run the companion analysis with R 4.4.2 and metafor 4.8-0, also pinned in the [main analysis lockfile](../reproducibility/renv.lock).
+From the repository root, run the companion analysis with R 4.4.2 and metafor 4.8-0, also pinned in the [main analysis lockfile](../renv.lock).
 
 ```sh
-cd analysis/expansions
+cd analysis/reproducibility/expansions
 Rscript run.R
 ```
 

@@ -39,31 +39,21 @@ if (anyDuplicated(cochrane_settings$analysis_id) ||
   stop("Cochrane inference settings are missing, duplicated, or use an unsupported CI method.")
 }
 
-# Trial-level placebo-adjusted amyloid PET changes (Centiloids). Negative values
-# indicate greater plaque reduction on antibody than placebo. The main source is
-# Imbimbo et al., Brain 2024, Table 1; GRADUATE values are taken from the primary
-# NEJM report because its direct Centiloid estimates supersede a discrepant value
-# in the secondary compilation.
-amyloid_map <- tibble::tribble(
-  ~Study, ~amyloid_change_cl, ~amyloid_source, ~mapping_note,
-  "EMERGE 2022", -48.74, "Imbimbo 2024 Table 1", "High-dose aducanumab, 78 weeks",
-  "ENGAGE 2022", -42.24, "Imbimbo 2024 Table 1", "High-dose aducanumab, 78 weeks",
-  "ENVISION", NA_real_, "Not available", "No matched trial-level Centiloid estimate",
-  "3000 Non Carriers 2016", 6.52, "Imbimbo 2024 Table 1", "Highest-dose bapineuzumab arm",
-  "3001 Carriers 2016", -9.60, "Imbimbo 2024 Table 1", "Bapineuzumab 0.5 mg/kg arm",
-  "Bapineuzumab-301 2014", NA_real_, "Not available", "No unambiguous matched trial-level estimate",
-  "Bapineuzumab-302 2014", NA_real_, "Not available", "No unambiguous matched trial-level estimate",
-  "CREAD 2 2022", -3.79, "Imbimbo 2024 Table 1", "Crenezumab 60 mg/kg, 53 weeks",
-  "CREAD 2022", -1.99, "Imbimbo 2024 Table 1", "Crenezumab 60 mg/kg, 105 weeks",
-  "TRAILBLAZER-ALZ 2 2023", -86.33, "Imbimbo 2024 Table 1", "Donanemab, 76 weeks",
-  "SCarlet RoAD 2017", -12.64, "Imbimbo 2024 Table 1; timing: Ostrowitzki 2017 Figure 3", "Gantenerumab 225 mg every 4 weeks; randomized-phase PET at week 100",
-  "Marguerite RoAD 2024", NA_real_, "Neve 2024 doi:10.3233/JAD-240221", "Prior -59.65 CL mapping quarantined: high-dose extension PET cannot establish placebo-adjusted removal during the low-dose randomized phase; compatible PET estimate unknown",
-  "CLARITY AD 2023", -59.12, "Imbimbo 2024 Table 1", "Lecanemab 10 mg/kg every 2 weeks",
-  "EXPEDITION - EXPEDITION 2 2016", NA_real_, "Not available", "No plaque PET reduction estimate; soluble-Aβ target",
-  "EXPEDITION 3 2018", NA_real_, "Not available", "No plaque PET reduction estimate; soluble-Aβ target",
-  "GRADUATE I 2023", -66.44, "Bateman 2023 NEJM", "Adjusted active-placebo Centiloid difference, week 116",
-  "GRADUATE II 2023", -56.46, "Bateman 2023 NEJM", "Adjusted active-placebo Centiloid difference, week 116"
-)
+# Use one terminal reduction and visit per pivotal trial across all analyses.
+pet <- read_csv("expansions/data/pet_clinical.csv", show_col_types = FALSE)
+mapping <- read_csv("data/curated/pet_mapping.csv", show_col_types = FALSE)
+stopifnot(!anyDuplicated(pet$study), !anyDuplicated(na.omit(mapping$companion)),
+          setequal(pet$study, na.omit(mapping$companion)),
+          all((mapping$status == "direct") == !is.na(mapping$companion)))
+mapping <- mapping %>% left_join(pet %>% select(study, reduction_cl, week = pet_week, terminal_source),
+                                 by = c("companion" = "study")) %>%
+  mutate(amyloid_change_cl = coalesce(-reduction_cl, amyloid_change_cl),
+         pet_week = coalesce(week, pet_week))
+stopifnot(all(is.na(mapping$amyloid_change_cl) == (mapping$status %in% c("unknown","quarantined"))),
+          all(is.na(mapping$amyloid_change_cl) == is.na(mapping$pet_week)))
+amyloid_map <- mapping %>% select(Study, amyloid_change_cl, amyloid_source, mapping_note)
+dir.create("generated/audit", recursive = TRUE, showWarnings = FALSE)
+write_csv(mapping %>% select(-week, -reduction_cl), "generated/audit/pet_reconciliation.csv")
 
 biomarker_confirmed_studies <- c(
   "CLARITY AD 2023", "CREAD 2022", "CREAD 2 2022", "EMERGE 2022", "ENGAGE 2022",
@@ -167,6 +157,28 @@ direct_md <- dat %>% filter(!is.na(direct_md_id)) %>%
     raw_md = NA_real_, raw_variance = NA_real_) %>%
   left_join(select(outcomes, analysis_id, Analysis.name), by = "analysis_id", relationship = "many-to-one")
 dat <- bind_rows(dat, direct_md) %>% select(-direct_md_id)
+
+# Apply the reported ENGAGE functional interval only to the direct MD.
+# The source reproduction above keeps the exported SE and original CI.
+engage <- read_csv("expansions/daily_function/data/contrasts.csv", show_col_types = FALSE) %>%
+  filter(unit == "engage", domain == "function", comparison == "matched")
+idx <- which(dat$Study == "ENGAGE 2022" & dat$analysis_id == "3.8")
+stopifnot(length(idx) == 1, dat$is_md[idx], nrow(engage) == 1,
+          dat$GIV.SE[idx] == 5.74, dat$Mean[idx] == engage$estimate,
+          engage$lower < engage$estimate, engage$estimate < engage$upper)
+dat$CI.start[idx] <- dat$adjusted_ci_low[idx] <- engage$lower
+dat$CI.end[idx] <- dat$adjusted_ci_high[idx] <- engage$upper
+dat$adjusted_md[idx] <- engage$estimate
+dat$sei[idx] <- (engage$upper - engage$lower) / (2 * qnorm(.975))
+dat$vi[idx] <- dat$sei[idx]^2
+dat$clinical_week[idx] <- 78
+dat$instrument[idx] <- engage$instrument
+dat$active_dose[idx] <- "High dose, target 10 mg/kg every four weeks"
+dat$analysis_population[idx] <- "Randomized and dosed efficacy population"
+dat$raw_method[idx] <- "Direct MD with SE reconstructed from published interval"
+dat$clinical_source[idx] <- engage$source_detail
+dat$clinical_source_url[idx] <- engage$source_url
+
 if (anyDuplicated(dat[c("Study", "analysis_id")])) stop("Duplicate adjudicated study-outcome contrast")
 
 fit_meta <- function(d, ci_method = NULL, p_method = c("current", "cochrane")) {
@@ -429,3 +441,20 @@ for (id in c("1.1", "2.1")) {
 
 cat("Wrote", nrow(summary_tbl), "sensitivity estimates and", nrow(reg_results), "meta-regressions\n")
 cat("Maximum absolute reproduction difference:", max(repro$abs_difference, na.rm = TRUE), "\n")
+
+# Separate changes in calibration from changes in trial linkage.
+scenarios <- list(previous = mapping$previous_cl,
+  calibration_only = ifelse(mapping$status == "direct", mapping$amyloid_change_cl, mapping$previous_cl),
+  current = mapping$amyloid_change_cl,
+  direct_only = ifelse(mapping$status == "direct", mapping$amyloid_change_cl, NA_real_))
+comparison <- bind_rows(lapply(names(scenarios), function(key) {
+  bind_rows(lapply(c("1.1","1.4","2.1"), function(id) {
+    x <- filter(dat, analysis_id == id)
+    x$amyloid_change_cl <- scenarios[[key]][match(x$Study, mapping$Study)]
+    m <- fit_meta_reg(x)
+    if (is.null(m)) m <- tibble(outcome = unique(x$Analysis.name), measure = "SMD",
+                                k = sum(!is.na(x$amyloid_change_cl)))
+    mutate(m, scenario = key, studies = paste(x$Study[!is.na(x$amyloid_change_cl)], collapse = "; "))
+  }))
+}))
+write_csv(comparison, "generated/audit/pet_calibration_sensitivity.csv")

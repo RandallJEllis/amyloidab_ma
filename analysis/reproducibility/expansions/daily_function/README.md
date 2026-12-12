@@ -42,10 +42,10 @@ The Cochrane direct mean-difference export (analysis 3.8) lists a standard error
 
 ## Reproduce
 
-Run from the repository root with R 4.4.2, metafor 4.8-0, and ggplot2 4.0.0 from the [main analysis environment](../../reproducibility/renv.lock).
+Run from the repository root with R 4.4.2, metafor 4.8-0, and ggplot2 4.0.0 from the [main analysis environment](../../renv.lock).
 
 ```sh
-cd analysis/expansions/daily_function
+cd analysis/reproducibility/expansions/daily_function
 Rscript run.R
 ```
 

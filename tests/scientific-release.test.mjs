@@ -61,9 +61,12 @@ test('clearance threshold ladder is explicit',()=>{
 });
 test('all recorded Centiloid mappings are retained as numeric trial inputs',()=>{
  const mapped=data.amyloidMapping.filter(r=>typeof r.amyloid_change_cl==='number');
- assert.equal(mapped.length,11);
- assert.ok(mapped.some(r=>r.Study==='EMERGE 2022'&&r.amyloid_change_cl===-48.74));
- assert.ok(mapped.some(r=>r.Study==='3000 Non Carriers 2016'&&r.amyloid_change_cl===6.52));
+ assert.equal(mapped.length,9);
+ assert.ok(mapped.some(r=>r.Study==='EMERGE 2022'&&r.amyloid_change_cl===-64.2));
+ assert.ok(mapped.some(r=>r.Study==='ENGAGE 2022'&&r.amyloid_change_cl===-53.5));
+ const bapi=data.amyloidMapping.filter(r=>/3000|3001|Bapineuzumab/.test(r.Study));
+ assert.equal(bapi.length,4);
+ assert.ok(bapi.every(r=>r.amyloid_change_cl===null));
 });
 test('SCarlet RoAD efficacy enters 24 months and retains its original export keys',()=>{
  const study = 'SCarlet RoAD 2017';
@@ -112,4 +115,27 @@ test('bapineuzumab annotations distinguish trial termination from dose-arm withd
  }
  const trial = data.trialAnnotations.find(r=>r.Study==='3000 Non Carriers 2016');
  assert.match(trial.status_source,/separate 2\.0 mg\/kg arm stopped for symptomatic ARIA-E/);
+});
+
+test('reanalysis uses the ENGAGE trial interval and preserves its direct mean difference',()=>{
+ const rows=data.conditionRegistry.filter(r=>r.study==='ENGAGE 2022'&&r.analysis_id==='3.8');
+ assert.equal(rows.length,1);
+ const [r]=rows;
+ assert.deepEqual([r.effect,r.ci_low,r.ci_high],[.7,-.2,1.6]);
+ assert.ok(Math.abs(r.variance-(1.8/(2*1.959963984540054))**2)<1e-10);
+ assert.match(r.source,/Table 2/);
+ const pools=data.outcomeSensitivities.filter(x=>x.analysis_id==='3.8');
+ const full=pools.find(x=>x.scenario==='Cochrane class pool');
+ assert.equal(full.k,4);
+ assert.ok(Math.abs(full.estimate-1.507458948)<1e-8);
+ const selected=pools.find(x=>x.scenario==='Biomarker-confirmed, >=10 CL reduction');
+ assert.equal(selected.k,3);
+ assert.ok(selected.ci_low<0 && selected.ci_high>0);
+});
+test('shared PET visits and changes agree across the website and timing analysis',()=>{
+ for(const r of data.cdrSbSensitivity.timingInputs){
+  const p=data.pairingAudit.find(x=>x.Study===r.study&&x.analysis_id===r.analysis_id);
+  assert.equal(p.pet_week,r.pet_week);
+  assert.equal(p.amyloid_change_cl,r.clearance_cl===null?null:-r.clearance_cl);
+ }
 });
