@@ -1,0 +1,4 @@
+id,visit,endpoint,units,modified,standard,modified_se,standard_se,source
+NCT05738486,76 weeks,ARIA-E,percent,15.6,24.2,,,https://doi.org/10.1016/j.tjpad.2025.100266
+NCT05738486,76 weeks,Symptomatic ARIA-E,percent,2.8,4.8,,,https://doi.org/10.1016/j.tjpad.2025.100266
+NCT05738486,76 weeks,Amyloid PET change,CL,-70.9,-72.1,1.4,1.4,https://pmc.ncbi.nlm.nih.gov/articles/PMC12413699/#fig0001

@@ -1,0 +1,15 @@
+name: Verify expanded evidence
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify frozen inputs, expanded tables and SQLite contents
+        working-directory: analysis/phase2
+        run: |
+          python3 build.py --check
+          python3 -m unittest test_phase2

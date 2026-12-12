@@ -1,0 +1,16 @@
+id,period,flow_group,arm,started,treated
+NCT01767311,Core Study Phase (18 Months),FG000,Core Study Phase: Placebo,247,245
+NCT01767311,Core Study Phase (18 Months),FG001,Core Study Phase: Lecanemab 2.5 mg/kg Biweekly,52,52
+NCT01767311,Core Study Phase (18 Months),FG002,Core Study Phase: Lecanemab 5 mg/kg Monthly,51,51
+NCT01767311,Core Study Phase (18 Months),FG003,Core Study Phase: Lecanemab 5 mg/kg Biweekly,92,92
+NCT01767311,Core Study Phase (18 Months),FG004,Core Study Phase: Lecanemab 10 mg/kg Monthly,253,253
+NCT01767311,Core Study Phase (18 Months),FG005,Core Study Phase: Lecanemab 10 mg/kg Biweekly,161,161
+NCT03367403,Overall Study,FG000,Donanemab Monotherapy (Donanemab-M),131,131
+NCT03367403,Overall Study,FG001,Placebo,126,125
+NCT03367403,Overall Study,FG002,Donanemab in Combination With LY3202626 (Donanemab-C),15,15
+NCT05108922,Overall Study,FG000,Aducanumab,74,69
+NCT05108922,Overall Study,FG001,Donanemab,74,71
+NCT05738486,Overall Study,FG000,1400 mg Donanemab - Standard Regimen,208,207
+NCT05738486,Overall Study,FG001,1400 mg Donanemab - Dose Skipping,210,210
+NCT05738486,Overall Study,FG002,1400 mg Donanemab - Titration,212,212
+NCT05738486,Overall Study,FG003,1400 mg Donanemab - Maximum Concentration (Cmax),213,213

@@ -1,330 +1,576 @@
-source,id,initial_route,title
-CTGOV,NCT00112073,pending,AAB-001 in Patients With Mild to Moderate Alzheimer's Disease
-CTGOV,NCT00174525,pending,Safety Study of Passive Immunization for Patients With Mild to Moderate Alzheimer's Disease
-CTGOV,NCT00329082,pending,Effects of LY2062430 in Subjects With Mild-to-Moderate Alzheimer's Disease and in Healthy Volunteers
-CTGOV,NCT00397891,pending,Study Evaluating Single Ascending Doses of AAB-001 Vaccine SAD Japanese Patients With Alzheimers Disease
-CTGOV,NCT00531804,pending,A Multiple Ascending Dose Study of R1450 in Patients With Alzheimer Disease.
-CTGOV,NCT00574132,pending,Bapineuzumab in Patients With Mild to Moderate Alzheimer's Disease (ApoE4 Non-Carrier)
-CTGOV,NCT00575055,pending,Bapineuzumab in Patients With Mild to Moderate Alzheimer's Disease (ApoE4 Carrier)
-CTGOV,NCT00663026,pending,Study Evaluating Bapineuzumab In Alzheimer Disease Subjects
-CTGOV,NCT00667810,pending,Study Evaluating The Efficacy And Safety Of Bapineuzumab In Alzheimer Disease Patients
-CTGOV,NCT00676143,pending,Study Evaluating the Safety and Efficacy of Bapineuzumab in Alzheimer Disease Patients
-CTGOV,NCT00749216,pending,Solanezumab Safety Study in Japanese Patients With Alzheimer's Disease
-CTGOV,NCT00904683,pending,Effect of LY2062430 on the Progression of Alzheimer's Disease
-CTGOV,NCT00905372,pending,Effect of LY2062430 on the Progression of Alzheimer's Disease
-CTGOV,NCT00937352,pending,A Long-Term Safety and Tolerability Study in Subjects With Mild to Moderate Alzheimer's Disease
-CTGOV,NCT00996918,pending,A Long-Term Safety And Tolerability Study Of Bapineuzumab In Alzheimer Disease Patients
-CTGOV,NCT01127633,pending,Continued Safety Monitoring of Solanezumab (LY2062430) in Alzheimer's Disease
-CTGOV,NCT01224106,pending,A Study of Gantenerumab in Participants With Prodromal Alzheimer's Disease
-CTGOV,NCT01230853,pending,"A Randomized, Double-blind, Placebo-controlled, Combined Single Ascending Dose and Multiple Ascending Dose Study"
-CTGOV,NCT01254773,pending,Amyloid Imaging And Safety Study Of Subcutaneous Bapineuzumab In Subjects With Mild to Moderate Alzheimer's Disease
-CTGOV,NCT01343966,pending,A Study to Evaluate the Efficacy and Safety of MABT5102A in Patients With Mild to Moderate Alzheimer's Disease (ABBY)
-CTGOV,NCT01397539,pending,Single Ascending Dose Study of BIIB037 in Participants With Alzheimer's Disease
-CTGOV,NCT01397578,pending,A Study to Evaluate the Impact of MABT5102A on Brain Amyloid Load and Related Biomarkers in Patients With Mild to Moderate Alzheimer's Disease
-CTGOV,NCT01656525,pending,A Multiple-dose Study of Gantenerumab in Japanese Alzheimer&Apos;s Disease Patients
-CTGOV,NCT01677572,separate,"Multiple Dose Study of Aducanumab (BIIB037) (Recombinant, Fully Human Anti-Aβ IgG1 mAb) in Participants With Prodromal or Mild Alzheimer's Disease"
-CTGOV,NCT01760005,separate,Dominantly Inherited Alzheimer Network Trial: An Opportunity to Prevent Dementia. A Study of Potential Disease Modifying Treatments in Individuals at Risk for or With a Type of Early Onset Alzheimer's Disease Caused by a Genetic Mutation. Master Protocol DIAN-TU-001
-CTGOV,NCT01767311,candidate,"A Study to Evaluate Safety, Tolerability, and Efficacy of Lecanemab in Subjects With Early Alzheimer's Disease"
-CTGOV,NCT01837641,pending,A Study of LY3002813 in Participants With Alzheimer's Disease
-CTGOV,NCT01900665,pending,Progress of Mild Alzheimer's Disease in Participants on Solanezumab Versus Placebo
-CTGOV,NCT01998841,pending,"A Study of Crenezumab Versus Placebo in Preclinical Presenilin1 (PSEN1) E280A Mutation Carriers to Evaluate Efficacy and Safety in the Treatment of Autosomal-Dominant Alzheimer's Disease (AD), Including a Placebo-Treated Non-Carrier Cohort"
-CTGOV,NCT02008357,pending,Clinical Trial of Solanezumab for Older Individuals Who May be at Risk for Memory Loss
-CTGOV,NCT02051608,pending,A Study of Gantenerumab in Participants With Mild Alzheimer Disease
-CTGOV,NCT02094729,pending,"A Randomized, Double-blind, Placebo-controlled Study to Assess Safety, Tolerability, Pharmacokinetics, Immunogenicity, and Pharmacodynamic Response of Repeated Intravenous Infusions of BAN2401 in Subjects With Mild Cognitive Impairment Due to Alzheimer's Disease and Mild Alzheimer's Disease"
-CTGOV,NCT02353598,pending,A Study of Crenezumab in Participants With Mild to Moderate Alzheimer Disease
-CTGOV,NCT02434718,pending,Single and Multiple Ascending Dose Study of Aducanumab (BIIB037) in Japanese Participants With Alzheimer's Disease
-CTGOV,NCT02477800,pending,221AD301 Phase 3 Study of Aducanumab (BIIB037) in Early Alzheimer's Disease
-CTGOV,NCT02484547,pending,221AD302 Phase 3 Study of Aducanumab (BIIB037) in Early Alzheimer's Disease
-CTGOV,NCT02614131,pending,A Study of LY2599666 in Healthy Participants and Participants With Mild Cognitive Impairment or Alzheimer's Disease (AD)
-CTGOV,NCT02624778,pending,A Study of LY3002813 in Participants With Memory Damage Due to Alzheimer's Disease (AD) or AD
-CTGOV,NCT02670083,pending,A Study Evaluating the Efficacy and Safety of Crenezumab Versus Placebo in Participants With Prodromal to Mild Alzheimer's Disease (AD).
-CTGOV,NCT02760602,pending,A Study of Solanezumab (LY2062430) in Participants With Prodromal Alzheimer's Disease
-CTGOV,NCT02782975,pending,"Absolute Bioavailability of a Single, Fixed Subcutaneous Dose of Aducanumab in Healthy Participants"
-CTGOV,NCT03114657,pending,A Study of Crenezumab Versus Placebo to Evaluate the Efficacy and Safety in Participants With Prodromal to Mild Alzheimer's Disease (AD)
-CTGOV,NCT03367403,candidate,A Study of LY3002813 in Participants With Early Symptomatic Alzheimer's Disease (TRAILBLAZER-ALZ)
-CTGOV,NCT03443973,pending,Safety and Efficacy Study of Gantenerumab in Participants With Early Alzheimer's Disease (AD)
-CTGOV,NCT03444870,pending,Efficacy and Safety Study of Gantenerumab in Participants With Early Alzheimer's Disease (AD)
-CTGOV,NCT03639987,pending,A Study of Aducanumab in Participants With Mild Cognitive Impairment Due to Alzheimer's Disease or With Mild Alzheimer's Disease Dementia to Evaluate the Safety of Continued Dosing in Participants With Asymptomatic Amyloid-Related Imaging Abnormalities
-CTGOV,NCT03720548,pending,A Study of LY3372993 in Healthy Participants and Participants With Alzheimer's Disease (AD)
-CTGOV,NCT03887455,duplicate,A Study to Confirm Safety and Efficacy of Lecanemab in Participants With Early Alzheimer's Disease
-CTGOV,NCT03977584,pending,Tau Positron Emission Tomography (PET) Longitudinal Substudy Associated With: Study of Crenezumab Versus Placebo in Preclinical Presenilin1 (PSEN1) E280A Mutation Carriers in the Treatment of Autosomal-Dominant Alzheimer's Disease
-CTGOV,NCT04437511,pending,A Study of Donanemab (LY3002813) in Participants With Early Alzheimer's Disease (TRAILBLAZER-ALZ 2)
-CTGOV,NCT04451408,pending,A Study of LY3372993 in Participants With Alzheimer's Disease (AD) and Healthy Participants
-CTGOV,NCT04468659,pending,AHEAD 3-45 Study: A Study to Evaluate Efficacy and Safety of Treatment With Lecanemab in Participants With Preclinical Alzheimer's Disease and Elevated Amyloid and Also in Participants With Early Preclinical Alzheimer's Disease and Intermediate Amyloid
-CTGOV,NCT04623242,pending,Dominantly Inherited Alzheimer Network Trial: An Opportunity to Prevent Dementia. A Study of Potential Disease Modifying Treatments in Individuals at Risk for or With a Type of Early Onset Alzheimer's Disease Caused by a Genetic Mutation.
-CTGOV,NCT04639050,pending,"Brainshuttle AD: A Multiple Ascending Dose Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RO7126209 Following Intravenous Infusion in Participants With Prodromal or Mild to Moderate Alzheimer's Disease"
-CTGOV,NCT04931459,pending,"A Study to Evaluate the Safety, Tolerability, and Blood Levels of ACU193 in Participants With MCI or Mild AD"
-CTGOV,NCT05026866,pending,A Donanemab (LY3002813) Study in Participants With Preclinical Alzheimer's Disease (TRAILBLAZER-ALZ 3)
-CTGOV,NCT05108922,head_to_head,A Study of Donanemab (LY3002813) Compared With Aducanumab in Participants With Early Symptomatic Alzheimer's Disease (TRAILBLAZER-ALZ 4)
-CTGOV,NCT05256134,pending,A Study to Evaluate the Efficacy and Safety of Gantenerumab in Participants at Risk for or at the Earliest Stages of Alzheimer's Disease (AD)
-CTGOV,NCT05269394,pending,Dominantly Inherited Alzheimer Network Trial: An Opportunity to Prevent Dementia. A Study of Potential Disease Modifying Treatments in Individuals With a Type of Early Onset Alzheimer's Disease Caused by a Genetic Mutation (DIAN-TU)
-CTGOV,NCT05310071,pending,A Study to Verify the Clinical Benefit of Aducanumab in Participants With Early Alzheimer's Disease
-CTGOV,NCT05463731,watch,A Study of Remternetug (LY3372993) in Participants With Alzheimer's Disease (TRAILRUNNER-ALZ 1)
-CTGOV,NCT05508789,watch,A Study of Donanemab (LY3002813) in Participants With Early Symptomatic Alzheimer's Disease (TRAILBLAZER-ALZ 5)
-CTGOV,NCT05552157,pending,A Study of Potential Disease Modifying Treatments in Individuals at Risk for or With a Type of Early Onset AD Caused by a Genetic Mutation
-CTGOV,NCT05738486,regimen,A Study of Different Donanemab (LY3002813) Dosing Regimens in Adults With Early Alzheimer's Disease (TRAILBLAZER-ALZ 6)
-CTGOV,NCT06335173,pending,A Study to Evaluate Efficacy and Safety of Intravenous Sabirnetug in Participants With Early Alzheimer's Disease (ALTITUDE-AD)
-CTGOV,NCT06530732,pending,Deep Cervical Lymphatlc-Venous Anastomosis Surgery for the Treatment of Alzheimer's Disease: A Pilot Study (DIVA Study)
-CTGOV,NCT06602258,pending,A Study of E2814 With Concurrent Lecanemab Treatment in Participants With Early Alzheimer's Disease
-CTGOV,NCT06647498,pending,A Study of a Potential Disease Modifying Treatment in Individuals at Risk for or With a Type of Early Onset AD Caused by a Genetic Mutation
-CTGOV,NCT06653153,watch,A Study of Remternetug (LY3372993) in Early Alzheimer's Disease (TRAILRUNNER-ALZ 3)
-CTGOV,NCT06911944,pending,Amyloid Lowering for Alzheimer's in Down's With Donanemab Investigation
-CTGOV,NCT06957418,pending,Alzheimer's Tau Platform: Master Protocol
-CTGOV,NCT06992804,pending,Near-Infrared Light Therapy Combined With Lecanemab for Mild Alzheimer's Disease
-CTGOV,NCT06996730,separate,"A Study of Donanemab, RG6289, or the Combination of Donanemab and RG6289 in Presenilin 1 (PSEN1) E280A Mutation Carriers for the Treatment of Autosomal-Dominant Alzheimer's Disease"
-CTGOV,NCT07167966,pending,Alzheimer's Tau Platform: Regimen A - AADvac1
-CTGOV,NCT07169578,pending,A Study of Trontinemab in Participants With Early Symptomatic Alzheimer's Disease
-CTGOV,NCT07170150,pending,A Clinical Trial of Trontinemab in Participants With Early Symptomatic Alzheimer's Disease
-CTGOV,NCT07212062,pending,The Purpose of This Study is to Evaluate the Safety and Tolerability of X/T+X-EC in Participants With Alzheimer's Disease Who Are Currently Treated With Lecanemab.
-CTGOV,NCT07571161,pending,Donanemab (LY3002813) Trial in Chinese Participants With Cognitively Unimpaired (Preclinical) Alzheimer's Disease
-CTGOV,NCT07589595,pending,A Study of Donanemab (LY3002813) in Participants With Early Cognitive Decline (TRAILBLAZER-ALZ 7)
-CTGOV,NCT07602582,pending,A Study of Donanemab (LY3002813) in Participants Who Completed Study AACM (TRAILBLAZER-ALZ 3-EXT).
-CTGOV,NCT07604896,pending,Evaluating the Efficacy and Safety of Lecanemab in Alzheimer's Disease Through Multi-omics Approachs
-CTGOV,NCT07717411,pending,A Study of Trontinemab in Cognitively Unimpaired Individuals at Risk for Progression to Symptomatic Alzheimer's Disease
-CTGOV,NCT07756294,pending,Restoring Vascular and Insulin Function To Augment Anti-Amyloid Therapy in Alzheimer's Disease
-MED,39226167,pending,Emerging Roles of Adaptive Immune Response in Alzheimer's Disease.
-MED,40692324,pending,Efficacy and &lt;i&gt;APOE&lt;/i&gt; ε4-stratified risk of donanemab in Alzheimer's disease: A systematic review and meta-analysis of randomized clinical trials.
-MED,40734422,pending,The structural foundations of anti-amyloid-β immunotherapies: Unravelling antibody-antigen interactions in Alzheimer's disease treatment.
-MED,40790925,pending,Donanemab for Alzheimer's disease: from preclinical research to the clinical application.
-MED,40801838,pending,Reducing ARIA risk in Alzheimer's disease: Real-world impact of &lt;i&gt;APOE&lt;/i&gt; genotype-guided slow titration with aducanumab and lecanemab.
-MED,40830489,pending,Early intervention anti-Aβ immunotherapy attenuates microglial activation without inducing exhaustion at residual plaques.
-MED,40861822,pending,Racial and ethnic differences in plasma p-tau217 ratio biomarker eligibility rates in a preclinical AD trial with lecanemab.
-MED,40871020,pending,The Efficacy of Solanezumab in Patients with Alzheimer's Disease: A Systematic Review and Meta-Analysis of Clinical Trials.
-MED,40895811,pending,Long-term value of lecanemab to individuals and families.
-MED,40904419,pending,Donanemab immunogenicity in participants with early symptomatic Alzheimer's disease.
-MED,40911712,pending,Clinical progression on CDR-SB©: Progression-free time at each 0.5 unit level in dominantly inherited and sporadic Alzheimer's disease populations.
-MED,40917029,pending,Structural and Functional Determinants of ARIA-H Risk in Anti-Amyloid Monoclonal Antibodies: A Comparative Mechanistic Framework for Alzheimer's Immunotherapy Development.
-MED,40940304,pending,Review of anti-amyloid-beta (Aβ) monoclonal antibodies for the treatment of Alzheimer's disease.
-MED,40953123,pending,"Efficacy of AD04, an aluminum-based vaccine adjuvant, in patients with early Alzheimer's disease: Post hoc analysis of AFF006 (NCT01117818), a proof-of-concept, phase 2 randomized controlled trial."
-MED,40955720,pending,Donanemab in preclinical Alzheimer's disease: Screening and baseline data from TRAILBLAZER-ALZ 3.
-MED,40985290,pending,The relationship of soluble tau species with Alzheimer's disease amyloid plaque removal and tau pathology.
-MED,40990131,pending,Multimodal prognostic modeling of individual cognitive trajectories to enhance trial efficiency in preclinical Alzheimer's disease.
-MED,40993929,pending,From Bench to Bedside: Cutting-Edge and Emerging Therapies for Alzheimer's Disease.
-MED,41016570,pending,Mapping the evolving landscape of lecanemab research in Alzheimer's Disease: A bibliometric analysis.
-MED,41023855,pending,Elevated D-dimer levels after lecanemab infusions: a case report.
-MED,41070367,pending,Recruitment and eligibility in a Phase 1 early Alzheimer's disease trial of Sabirnetug.
-MED,41077117,pending,Anti-amyloid monoclonal antibody therapies in Alzheimer's disease - a scoping review.
-MED,41082199,pending,Posttreatment Amyloid Levels and Clinical Outcomes Following Donanemab for Early Symptomatic Alzheimer Disease: A Secondary Analysis of the TRAILBLAZER-ALZ 2 Randomized Clinical Trial.
-MED,41096792,pending,The Biomarker Profile of Alzheimer's Disease for Disease-Modifying Treatment Eligibility: Questions and Debates.
-MED,41096797,pending,"Anti-Amyloid Therapies for Alzheimer's Disease: Progress, Pitfalls, and the Path Ahead."
-MED,41102562,pending,MRI-based multi-organ clocks for healthy aging and disease assessment.
-MED,41102913,pending,Multiple ischemic strokes in a patient treated with Lecanemab: a case report.
-MED,41109234,pending,Neuropathological changes and amyloid-related imaging abnormalities in Alzheimer's disease treated with aducanumab versus untreated: a retrospective case-control study.
-MED,41126950,pending,"Tau biology, biomarkers, and therapeutics."
-MED,41145337,pending,Alzheimer Combination Therapies: Overview and Scenarios.
-MED,41145342,pending,The impact of recent approvals on future alzheimer's disease clinical development: Statistical considerations for combination trials.
-MED,41158654,pending,"Taxifolin for prevention of COGnitive impairment (T-COG trial): a study protocol for a randomized, double-blind, placebo-controlled trial."
-MED,41170658,pending,Combining CSF MTBR-tau243 and plasma pTau217 ratio enhances the prediction of continuous regional tau PET burden in early Alzheimer's disease.
-MED,41250235,pending,Drug repurposing for Alzheimer's disease: a Delphi consensus and stakeholder consultation.
-MED,41276859,pending,Higher phosphorylated tau levels predict cognitive decline and amyloid-related imaging abnormalities during lecanemab treatment: clinical practice data.
-MED,41280755,pending,Nanomedicine Solutions for Alzheimer's Disease: A Critical Review of Therapeutic Nanoparticle Strategies.
-MED,41301520,pending,ScFv-h3D6 Prevents Bapineuzumab-Induced Hemorrhagic Events in the APP23 Mouse Model of Alzheimer's Disease.
-MED,41304975,pending,"Targeting Amyloid-β Proteins as Potential Alzheimer's Disease Therapeutics: Anti-Amyloid Drug Discovery, Emerging Therapeutics, Clinical Trials and Implications for Public Health."
-MED,41306895,pending,Leveraging recent advances in plasma biomarkers to optimize early proof of concept trials in Alzheimer's disease.
-MED,41307609,pending,Care Partners' Perceptions of Amyloid-Targeting Therapy and Treat‑to‑Clearance for Alzheimer's Disease in Japan: A Qualitative Study.
-MED,41318018,pending,"Advances in neurological therapies: A review of clinical trials in Alzheimer's, Parkinson's, and multiple sclerosis."
-MED,41322352,pending,Comparative efficacy and safety of symptomatic therapy and disease-modifying therapy for Alzheimer's disease: a systematic review and network meta-analysis.
-MED,41324786,pending,Hippocampal Atrophy on Magnetic Resonance Imaging as a Surrogate Marker for Clinical Benefit and Neurodegeneration in Early Symptomatic Alzheimer's Disease: Synthesis of Evidence from Observational and Interventional Trials.
-MED,41328259,pending,Assessing safety and efficacy in subpopulations in Alzheimer's disease clinical trials: contextualizing representativeness.
-MED,41328628,pending,Evaluating amyloid-beta as a surrogate endpoint in trials of anti-amyloid-beta drugs in Alzheimer's disease: a Bayesian meta-analysis.
-MED,41330788,pending,Donanemab in early symptomatic Alzheimer's disease: results from the TRAILBLAZER-ALZ 2 long-term extension.
-MED,41352683,pending,Influence of patient characteristics on efficacy and safety of anti-amyloid monoclonal antibodies in Alzheimer's disease: A systematic review and meta-analysis.
-MED,41355080,pending,Long-term safety and efficacy of lecanemab in early Alzheimer's disease: Results from the clarity AD open-label extension study.
-MED,41355388,pending,Efficacy and Safety of Gantenerumab in Patients With Alzheimer Disease: A Systematic Review and Meta-analysis.
-MED,41386339,pending,"Unveiling Alzheimer's disease (1901-2025): Historical insights, global burden, biological mechanisms, diagnostics, and therapeutic strategies."
-MED,41396015,pending,Real-world experience with baseline characteristics and safety of lecanemab for Alzheimer's disease in Eastern China.
-MED,41424842,pending,Clearance of amyloid plaque via focused ultrasonication in a mouse model of Alzheimer's disease.
-MED,41428477,pending,"Comparing clinical effect sizes of Souvenaid&lt;sup&gt;TM&lt;/sup&gt;, lecanemab, and donanemab in early Alzheimer's disease."
-MED,41478541,pending,Precision therapeutic strategies for Alzheimer's disease: Amyloid β-targeted foundations and multimodal next-generation approaches.
-MED,41478817,pending,Safety profiles of lecanemab: A systematic review and meta-analysis of randomized controlled trials and real-world evidence.
-MED,41510728,pending,New Drug Therapies Against Targeting Neurodegenerative Diseases: A Comprehensive Review.
-MED,41514416,pending,Lecanemab treatment for mild alzheimer's disease with high risk of cerebral hemorrhage: a case report.
-MED,41517979,pending,"Safety, Tolerability, and Pharmacokinetics of Single Doses of ABBV-916, an Anti-Amyloid Antibody, in Healthy Participants."
-MED,41543367,pending,Brain Amyloid Plaque Levels Affect Clinical Progression in Alzheimer Disease: Assessment of Amyloid PET and Change in CDR-SB Utilizing Semi-Mechanistic Model.
-MED,41548526,pending,A regional framework for the detection and management of ARIA with anti-amyloid therapies in early Alzheimer's disease in Asia.
-MED,41551731,pending,Sex differences in efficacy/safety of anti-amyloid-beta monoclonal antibodies for the treatment of Alzheimer's disease.
-MED,41560693,pending,Perceptions of Peruvian neurologists toward the implementation of anti-amyloid drugs for early Alzheimer's disease in the departments of neurology.
-MED,41561733,pending,Real-world experience with lecanemab therapy for Alzheimer's disease in the Intermountain West.
-MED,41564814,pending,The influence of bapineuzumab and semagacestat on rapid progressors: A retrospective cohort study.
-MED,41579901,pending,"Safety and efficacy of crenezumab in cognitively unimpaired carriers of the PSEN1&lt;sup&gt;Glu280Ala&lt;/sup&gt; mutation at risk for autosomal-dominant Alzheimer's disease in Colombia (API ADAD Colombia Trial): a phase 2, randomised, double-blind, placebo-controlled trial."
-MED,41596530,pending,FDA-Approved Passive Immunization Treatments Against Aβ in Alzheimer's Disease: Where Are We Now?
-MED,41622475,pending,Analysis of the dual role of amyloid-beta in Alzheimer's disease through multi-omics integration.
-MED,41689888,pending,Lecanemab for treatment of individuals with early Alzheimer's Disease (AD) who are apolipoprotein E ε4 (ApoE ε4) non-carriers or heterozygotes.
-MED,41694525,pending,Lifetime cost-effectiveness of lecanemab for early Alzheimer's disease.
-MED,41699438,pending,Time From Initial Community-Based Dementia Consultation to Confirmed Diagnosis: A Retrospective Analysis.
-MED,41700142,pending,Evaluation of amyloid change as a surrogate for cognitive decline: demonstration in individual-level data from the A4 study of solanezumab.
-MED,41710946,pending,Bioequivalence Between a Gantenerumab Disposable Syringe and an Autoinjector: A Randomized Controlled Trial in Healthy Volunteers.
-MED,41712029,pending,Current progress in pathway-targeted therapeutics for Alzheimer's disease: mechanistic insights and windows of opportunity.
-MED,41726622,pending,Immunocapture-LC-MS/MS Method for Quantification of the Anti-Alzheimer's Monoclonal Antibody Donanemab in Human and Mice Serum.
-MED,41735210,pending,"Antibody Therapies Targeting Amyloid-β and Tau in Alzheimer's Disease with Insights on Mechanisms, Clinical Trials, and Challenges."
-MED,41754934,pending,Recent Advances in Nanoparticle-Based Drug Delivery Strategies to Cross the Blood-Brain Barrier in Targeted Treatment of Alzheimer's Disease.
-MED,41760397,pending,Cumulative cognitive benefits and brain volume change with anti-amyloid therapies for Alzheimer's disease.
-MED,41760995,pending,The evolving landscape of amyloid-targeting therapies in Alzheimer's disease: progress and challenges.
-MED,41773781,pending,Likelihood ratio test for the disease progression model to measure saved time in Alzheimer's disease.
-MED,41782463,pending,Quantitative Systems Pharmacology Models of Anti-Amyloid Treatments for Alzheimer's Disease: A Systematic Review.
-MED,41792131,pending,Neuro-Dynamic Quantitative Systems Pharmacology (QSP) model describing Alzheimer's disease pathophysiology and treatment effects.
-MED,41804324,pending,Infusion-related reactions in donanemab-treated participants with early symptomatic Alzheimer's disease.
-MED,41834394,pending,CTAD 2025: Key trends redefining therapeutic and diagnostic strategies in Alzheimer's disease.
-MED,41848892,pending,From bench to bedside: Emerging therapeutics for alzheimer's disease in clinical trials.
-MED,41849958,pending,Interim analysis of all-case post-marketing surveillance study in Japan: lecanemab in patients with early Alzheimer's disease.
-MED,41860361,pending,Serious doubts about amyloid-β (Aβ) biomarkers and anti-Aβ immunotherapy.
-MED,41865008,pending,Eligibility for amyloid targeting therapies among primary care patients with cognitive symptoms.
-MED,41872339,pending,Eligibility for lecanemab treatment in a French memory clinic setting.
-MED,41872889,pending,Elucidating the phase 1 trial experience among study participants following completion of the INTERCEPT-AD study of sabirnetug (ACU193) for early Alzheimer's disease: a qualitative interview study.
-MED,41879436,pending,Efficacy and Safety of Donanemab in the Treatment of Alzheimer's Disease: A Systematic Review and Meta-Analysis.
-MED,41885326,pending,Incidence of amyloid-related imaging abnormalities and health resource utilization in patients with Alzheimer disease receiving monoclonal antibody treatments: A real-world evidence study.
-MED,41915579,pending,Leqembi (Lecanemab) in Early Alzheimer's Disease: A Review of Clinical Trial Evidence and Therapeutic Implications.
-MED,41918206,pending,Amyloid-Beta Immunotherapies for Alzheimer's Disease: Current Progress.
-MED,41923420,pending,Low Sensitivity of Neuropsychological Scales Hinder Detection of Potential Benefit of Treatments in Alzheimer's Disease: A Position Paper.
-MED,41929952,pending,Network meta-analysis of the efficacy of nine drugs for cognitive function in patients with Alzheimer's disease.
-MED,41936348,pending,Amyloid-related imaging abnormalities in Japanese patients with Alzheimer's disease treated with Lecanemab: A real-world study.
-MED,41950544,pending,Late-life body mass index and amyloid interaction on cognitive decline in unimpaired older adults.
-MED,41956136,pending,Drug repurposing in Alzheimer's disease: Emerging therapeutic strategies and promising candidates.
-MED,41966037,pending,Review of Donanemab and Lecanemab in Mild Dementia Stage of Alzheimer's Disease: Progress and Challenges.
-MED,41981185,pending,Anti-amyloid antibody equilibrium binding to Aβ aggregates from human Alzheimer's disease brain.
-MED,41985900,pending,Amyloid-beta-targeting monoclonal antibodies for people with mild cognitive impairment or mild dementia due to Alzheimer's disease.
-MED,41988809,pending,Longitudinal Multi-Domain Cognitive Assessment of Anti-Amyloid Monoclonal Antibodies Versus Acetylcholinesterase Inhibitors in Early Alzheimer's Disease: A Systematic Review and Meta-Analysis.
-MED,42022334,pending,Pharmacokinetic/pharmacodynamic analyses of plasma pathophysiology biomarkers in subjects with early Alzheimer's disease following lecanemab treatment.
-MED,42033406,pending,Dementia screening with the Rivermead Behavioural Memory Test: A machine learning analysis.
-MED,42046390,pending,Medial temporal lobe tau-neurodegeneration mismatch from structural imaging and plasma biomarkers.
-MED,42055092,pending,Serious side effects of Alzheimer's immunotherapy demand scrutiny.
-MED,42084750,pending,A new era in neuropharmacology: assessing the efficacy and safety of novel anti-amyloid and non-amyloid drug targets for Alzheimer's disease.
-MED,42088086,pending,"Stage-Specific Efficacy of Lecanemab and Donanemab in Early Alzheimer's Disease: An Indirect, Comparative Interpretation of Phase 3 Trials."
-MED,42093461,pending,Baseline epidemiological differences between donanemab and lecanemab users in real-world settings: a retrospective cohort study.
-MED,42096531,pending,"Global perspectives on central nervous system drug innovation: achievements, barriers, and priorities for the next decade."
-MED,42099163,pending,Comparative Efficacy and Safety of Cholinesterase Inhibitors and NMDA Receptor Antagonists in Alzheimer's Disease: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials.
-MED,42108615,pending,The social value of lecanemab for patients with early Alzheimer's disease in Japan.
-MED,42114723,pending,Advances in modeling memory decline: A critical overview of current animal and human paradigms.
-MED,42128444,pending,Clinical Meaningfulness of Donanemab in Early Symptomatic Alzheimer Disease: Data From the Randomized Phase 3 TRAILBLAZER-ALZ 2 Trial.
-MED,42130609,pending,Functional connectome metrics reveal distinct prognostic subtypes in two Phase 3 gantenerumab trials.
-MED,42147344,pending,Understanding quantitative effects of anti-amyloid therapies on tau biomarkers and functional outcome. Insights from a comprehensive mechanistic quantitative systems pharmacology study.
-MED,42159020,pending,[New therapies and ongoing clinical trials in Alzheimer's disease].
-MED,42170124,pending,Integrative Analysis of Pharmacological and Non-pharmacological Interventions in Alzheimer's Dementia.
-MED,42196607,pending,Tracking of Neuroinflammation Dynamics During Combined Anti-β-Amyloid Therapy (AAT) and Immunomodulation in a Preclinical Alzheimer's Disease Model.
-MED,42202469,pending,Efficacy and safety of donanemab in the European eligible population: TRAILBLAZER-ALZ 2 post-hoc analyses.
-MED,42214359,pending,[Advances in Anti-Dementia Therapies in Older Adults].
-MED,42227470,pending,Immunotherapeutic Advances in Alzheimer's Disease: The Convergence of Vaccinology and Nanoscience.
-MED,42253439,pending,Worth their weight in gray matter? A narrative review of cost-effectiveness analyses of monoclonal antibodies for Alzheimer's disease.
-MED,42255952,pending,From clinical trial to clinical experience: Lecanemab therapy in a real-world case series.
-MED,42273802,pending,Donanemab treatment effect by baseline tau burden and disease severity: Observations from the TRAILBLAZER-ALZ 2 trial.
-MED,42287259,pending,Quantitative Medicine to Support Drug Development and Regulatory Decisions: A UK Regulatory Approach Informed by ICH M15.
-MED,42297931,pending,Baseline amyloid deposition phenotypes inform the spatial distribution of early amyloid clearance with lecanemab in Alzheimer's disease.
-MED,42301522,pending,Neuropathological study of the effects of aducanumab anti-Aβ immunotherapy on patients with Alzheimer's disease.
-MED,42332768,pending,Real-world effectiveness of monoclonal antibody lecanemab versus acetylcholinesterase inhibitors in Alzheimer's disease: a target trial emulation.
-MED,42337598,pending,Clinico-biological trajectories stratified by combined tau biomarkers in preclinical Alzheimer's disease.
-MED,42338648,pending,FDA Approval of Donanemab-azbt: A New Dawn in Alzheimer's Disease Treatment.
-MED,42339400,pending,Simulation of long-term lecanemab treatment effect on Alzheimer's disease progression.
-MED,42366543,pending,Predicting cognitive function in Alzheimer's clinical trials via amyloid β-protein biomarkers.
-MED,42378088,pending,"Immunotherapy with B28, an antibody to Aβ oligomers, potently decreases amyloid plaques, microgliosis, and memory decline in APP knock-in mice."
-MED,42385586,pending,Therapeutic plasma exchange in Alzheimer's disease: From clinical trial to real-world evidence.
-MED,42386684,pending,What should convince a clinician of disease modification in Alzheimer's disease clinical trials?
-MED,42422228,pending,Relationships between longitudinal retinal amyloid imaging and amyloid PET in the A4 Trial.
-MED,42423023,pending,"Efficacy, safety and policy implications of anti-amyloid monoclonal antibodies for Alzheimer's disease: protocol for a living systematic review and meta-analysis."
-MED,42434897,pending,Comparative risk of amyloid-related imaging abnormalities with anti-amyloid-β monoclonal antibodies: A systematic review and penalized likelihood network meta-analysis of randomized trials.
-MED,42436821,pending,Statistical inference for saved time based on disease progression curves in Alzheimer's disease research.
-MED,42437499,pending,Clinicopathologic Evaluation of Amyloid Clearance in Alzheimer Disease.
-MED,42449395,pending,Real-world safety and implementation challenges of lecanemab therapy for Alzheimer's disease in South Korea: a single-center experience.
-MED,42458104,pending,Tau-mediated Mechanisms in Alzheimer's Disease Pathogenesis.
-MED,42467046,pending,Hospital Budget Impact and Provider-Side Economic Evaluation of Lecanemab and Donanemab Under Japan's National Fee Schedule: A Head-to-Head Linear Model.
-MED,42468111,pending,"Baseline and placebo-related imaging, cerebrospinal fluid, plasma biomarker, and cognitive findings in unimpaired PSEN1 E280A mutation carriers and non-carriers in the Alzheimer's Prevention Initiative Autosomal Dominant Alzheimer's Disease Colombia Trial."
-MED,42484938,pending,The Clearance-Centered Bottleneck in Alzheimer's Disease: From Coupled Glymphatic-Lymphatic Circuits to Therapeutic Opportunities.
-MED,42498669,pending,Sustaining Drug Discovery Amid the Limits of Alzheimer's Disease Immunotherapies.
-MED,42506306,pending,Pharmacological and Clinical Heterogeneity of Anti-Amyloid Monoclonal Antibodies in Early Alzheimer's Disease: A Systematic Review and Meta-Analysis of Randomized Trials.
-MED,42506943,pending,Integration of multi-omics and artificial intelligence for therapeutic insights in Alzheimer's disease: A comprehensive review.
-MED,42511671,pending,"Phytochemicals in Alzheimer's Disease Prevention and Management: Molecular Mechanisms, Therapeutic Potential, Translational Challenges, and Emerging Research Directions."
-MED,42520782,pending,Anti-Amyloid Therapies for Early Alzheimer's Disease: Evidence-Based Recommendations.
-MED,42552749,pending,Further data to address the Alzheimer's coverage with evidence development questions.
-MED,42555876,pending,Eligibility for Anti-Amyloid Therapies in Patients With Biomarker-Confirmed Atypical Alzheimer Disease Phenotypes.
-MED,42559122,pending,"Multi-organ AI endophenotypes chart the heterogeneity of brain, eye and heart pan-disease."
-MED,42565262,pending,Plasma P-tau217 for detecting amyloid clearance after donanemab in Alzheimer's disease.
-MED,42589569,pending,CellSwarm-AD: A Multi-Scale Agent-Based Framework for Virtual Alzheimer's Disease Trials.
-MED,42594414,pending,"The missing improvers: Tau pathology, neuroplasticity, and the case for tau-informed patient selection before amyloid immunotherapy."
-MED,42597430,pending,Medical comorbidities of patients receiving amyloid-targeting treatments in a memory clinic.
-MED,42598748,pending,Volume change with gantenerumab: Impact of amyloid-related imaging abnormalities and amyloid removal.
-MED,42602524,pending,Comparison of double-blind and open-label decline rates in lecanemab and donanemab trials in Alzheimer's disease.
-MED,42605139,pending,Gantenerumab for Early Alzheimer's Disease: An Updated Systematic Review and Meta-Analysis.
-MED,42619623,pending,Anatomy of a Setback: A Taxonomy of Clinical Trial Failures in Alzheimer's Disease and Strategic Lessons for the Future.
-MED,42642841,pending,APOE-guided lecanemab dosing dissociates ARIA-E from ARIA-H: The K-ROAD study.
-MED,42644303,pending,Donanemab for early symptomatic AD in the UK-indicated population: safety and efficacy in those who are non-carriers or heterozygous for &lt;i&gt;APOE&lt;/i&gt; ε4.
-MED,42644414,pending,Estimating treatment effects in clinical studies of Alzheimer's disease: What are estimands and why do we need them?
-MED,42657501,pending,Dynamic imaging markers of incident microhemorrhages and superficial siderosis in the A4 study: A longitudinal person-interval analysis.
-MED,42661728,pending,Real-world evidence for amyloid-targeted therapies: Lecanemab and donanemab.
-MED,42665238,pending,Clinical immunology lessons from failed α-Synuclein and Tau immunotherapies: A roadmap for combination strategies in Alzheimer's disease.
-MED,42676462,pending,"Lecanemab in symptomatic PSEN1 p.Met233Val early-onset Alzheimer's disease: Neuroimaging safety, regional amyloid-PET dynamics, and longitudinal plasma biomarkers."
-MED,42684813,pending,Real-World Challenges in the MRI Detection and Classification of Amyloid-Related Imaging Abnormalities.
-MED,42688139,pending,Anti-amyloid treatment in Alzheimer disease: updated implications for patients with cerebral amyloid angiopathy and other cerebrovascular conditions.
-MED,42708376,pending,Arterial spin labeling-derived cerebral blood flow as a translational biomarker and candidate surrogate endpoint for cognitive impairment.
-MED,42713877,pending,More efficient screening for preclinical Alzheimer's clinical trials using mixture of experts.
-MED,42716047,pending,Clinical pathways for cognitively unimpaired individuals with Alzheimer's disease neuropathological change.
-MED,42720909,pending,Amyloid-β PET Radioligands in Alzheimer's Disease: From Plaque Detection to Biomarker-Guided Patient Stratification and Therapeutic Monitoring.
-MED,42727484,pending,The path to treating multiple-etiology dementia: Combining vascular risk control and disease-modifying neurodegenerative therapies.
-MED,42742914,pending,From Proof of Principle to Therapeutic Discipline: Strategies to Improve the Benefit/Risk Profile of Amyloid-Targeting Treatments for Alzheimer's Disease.
-MED,42750195,pending,Operationalizing Alzheimer's disease trials in the era of targeted therapies.
-MED,42750203,pending,Rethinking tau-targeted therapy in Alzheimer's disease: Toward a dual biomarker strategy.
-MED,42750750,pending,Effective amyloid clearance with lecanemab in a female with Alzheimer's disease: A case report.
-MED,42764107,pending,Unlocking the blood-brain barrier: Can low-intensity focused ultrasound enable effective delivery of anti-amyloid and anti-tau antibodies in Alzheimer's disease?
-MED,42771742,pending,"Lecanemab (Leqembi): Indication: For the treatment of adult patients with a clinical diagnosis of mild cognitive impairment or mild dementia due to Alzheimer's disease (early Alzheimer's disease), who are apolipoprotein E epsilon 4 (ApoE epsilon 4) noncarriers or heterozygotes, and who have confirmed amyloid pathology: Reimbursement Recommendation"
-MED,42784125,pending,Anti-Amyloid Monoclonal Antibodies in Early Alzheimer Disease: Lecanemab and Donanemab.
-MED,42798750,pending,Real-world implementation of lecanemab in Alzheimer's disease: A Japanese cohort.
-MED,42801246,pending,Alzheimer's Disease: From Molecular Pathogenesis to Disease-Modifying Therapies and Clinical Implementation in Aging Populations.
-MED,42803728,pending,"Efficacy and safety of aducanumab, lecanemab, and donanemab in Alzheimer's disease: A meta-analysis of randomized controlled trials."
-MED,42825842,pending,"Incidence, severity, and associated risk factors for amyloid-related imaging abnormalities in anti-amyloid monoclonal antibody therapy for early Alzheimer's disease: a systematic review and meta-analysis."
-MED,42853396,pending,"[Anti-amyloid antibodies against Alzheimer's disease : Lecanemab and donanemab in practice-Clinical importance, patient selection and safety management]."
-MED,42854182,pending,Clinical Meaningfulness of Donanemab in Early Symptomatic Alzheimer Disease: Data From the Randomized Phase 3 TRAILBLAZER-ALZ 2 Trial.
-MED,42865480,pending,Efficacy and safety of lecanemab monoclonal antibody in the treatment of mild to moderate Alzheimer's disease: a systematic review and meta-analysis.
-MED,42872652,pending,Transitioning from Clinical Trial to Clinical Practice for Long-Term Lecanemab Treatment in Early Alzheimer's Disease: Perspectives from a Cohort Study from the Alzheimer's Research and Treatment Center.
-MED,42875639,pending,Targeting the P2X7 receptor in Alzheimer's disease: mechanistic insights and emerging therapeutic strategies.
-MED,42877383,pending,Lecanemab real-world treatment outcomes from cohort study in early Alzheimer's disease.
-MED,42880054,pending,Updated Italian intersocietal recommendations for the appropriate use of anti-amyloid monoclonal antibodies in Alzheimer's disease.
-MED,42885677,pending,Immunoglobulin GM (γ marker) allotypes as potential genetic markers of efficacy of lecanemab therapy in Alzheimer's disease.
-MED,42887030,pending,Amyloid-β Immunotherapy in Alzheimer's Disease: Challenges and Opportunities.
-MED,42890205,pending,"Safety of lecanemab in real-world patients with Alzheimer's disease: a prospective, observational case series supported by FAERS signal analysis."
-MED,42890315,pending,Lecanemab-Monoclonal Antibodies for the Treatment of Early Alzheimer's Disease.
-MED,42898907,pending,Ethical challenges in the clinical translation of anti-amyloid monoclonal antibodies for Alzheimer's disease: a scoping review.
-MED,42907679,pending,Real-world safety and efficacy of lecanemab in the treatment of Alzheimer's disease: a systematic review and meta-analysis.
-MED,42918974,pending,Gut-brain axis in Alzheimer's disease: neuroinflammatory mechanisms and immunopharmacological interventions.
-MED,42934592,pending,Spectrum of amyloid-related imaging abnormalities associated with aducanumab treatment: a case series report.
-MED,42968820,pending,"Language Impairment in Alzheimer's Disease: An Updated Narrative Review of Digital Assessment, Social Interventions, and Medical Treatment, 2016-2026."
-MED,42973348,pending,"AI-integrated Approaches in Alzheimer's Disease: Linking Molecular Pathways, Biomarkers, and Emerging Therapies."
-MED,42979167,pending,Emerging and Repurposed Immune System Modulators for Alzheimer's Disease.
-MED,42988979,pending,Amyloid PET is a cost-effective exam to monitor Donanemab treatment in Alzheimer's disease.
-MED,42992662,pending,Age-linked biological context shapes adaptive immunity in Alzheimer's disease.
-MED,42994417,pending,[Donanemab in Early Symptomatic Alzheimer's Disease: Navigating Divergent Evidence Standards Between Regulatory Approval and Added-Benefit Assessment (AMNOG)].
-MED,42994843,pending,Neurological and systemic adverse event reporting patterns for lecanemab: A global WHO VigiAccess analysis.
-MED,42995156,pending,Lecanemab in Singapore: Appropriate use recommendations for early Alzheimer's disease.
-MED,43095077,pending,Baseline CSF p-tau181/Aβ42 ratio is associated with ARIA risk in lecanemab patients.
-MED,43105079,pending,Bayesian reappraisal of favorable anti-amyloid trials in Alzheimer's disease: updating the cumulative evidence.
-MED,43114784,pending,An estimate of cost-effectiveness of delayed Alzheimer disease progression with lecanemab and donanemab.
-MED,43126217,pending,Intermittent fasting as a therapeutic strategy for cognitive impairment: From molecular mechanisms to clinical applications.
-MED,43127839,pending,Assessment of Donanemab Modified Titration for Alzheimer's Disease in Japanese Patients Using Pharmacokinetic/Pharmacodynamic Modeling and Simulation.
-MED,43136547,pending,Abstract Supplement: Basic Science and Pathogenesis.
-MED,43136548,pending,Abstract Supplement: Basic Science and Pathogenesis.
-MED,43136659,pending,Abstract Supplement: Basic Science and Pathogenesis.
-MED,43136807,pending,Abstract Supplement: Basic Science and Pathogenesis.
-MED,43137279,pending,Abstract Supplement: Basic Science and Pathogenesis.
-MED,43150900,pending,Donanemab exposure-response including TRAILBLAZER-ALZ 6 and long-term off-treatment data from TRAILBLAZER-ALZ 2.
-MED,43169424,pending,"Alzheimer's disease: recent advances in pathophysiology, biomarkers, diagnosis, and therapeutics-challenges for clinical translation."
-PMC,PMC12725387,pending,"A Phase 3 Clinical Protocol: Placebo‐Controlled, Double‐Blind, Parallel‐Group to Study the Safety and Efficacy of NA‐831 in Combination with Donanemab in Subjects with Early Alzheimer's Disease"
-PMC,PMC12739673,pending,ALTITUDE‐AD: Cost Savings Using a pTau217 Screening Assay in an Ongoing Phase 2 Study of Sabirnetug in Early Alzheimer's Disease
-PMC,PMC12739676,pending,"A randomized, double‐blind, placebo‐controlled phase 2 study of SHR‐1707, an anti‐amyloid‐β antibody, in patients with mild cognitive impairment and mild Alzheimer's disease"
-PMC,PMC12739811,pending,Transitioning from Clinical Trial to Clinical Practice for Long‐Term Lecanemab Treatment in Early Alzheimer’s Disease: Perspectives from an Alzheimer’s Disease Treatment Center
-PMC,PMC12741723,pending,TRONTIER 1 and TRONTIER 2: Pivotal trials of trontinemab in early symptomatic Alzheimer’s disease
-PMC,PMC12741874,pending,Non‐inferior screen fail rate for persons under the age of 65 in an anti‐amyloid monoclonal antibody clinical trial on Alzheimer’s Disease
-PPR,PPR1064427,pending,"Multi-organ AI Endophenotypes Chart the Heterogeneity of Pan-disease in the Brain, Eye, and Heart"
-PPR,PPR1068441,pending,Medial temporal lobe Tau-Neurodegeneration  <i>mismatch</i>  from MRI and plasma biomarkers identifies vulnerable and resilient phenotypes with AD
-PPR,PPR1083358,pending,Tau-Connectome Subtypes and Solanezumab Response in Preclinical Alzheimer’s Disease
-PPR,PPR1101988,pending,"Scalable Markers for Early Cognitive Decline: Plasma p-tau217, Subjective Cognitive Concerns, and Digital Testing: Results from the A4/LEARN studies"
-PPR,PPR1110023,pending,Nanobody Therapeutics in Alzheimer’s Disease: From Molecular Mechanisms to Translational Approaches
-PPR,PPR1115068,pending,ScFv-h3D6 Prevents Bapineuzumab-Induced Hemorrhagic Events in the APP23 Mouse Model of Alzheimer’s Disease
-PPR,PPR1133866,pending,FDA-Approved Passive Immunization Treatments Against Aβ in Alzheimer’s Disease: Where Are We Now?
-PPR,PPR1138690,pending,Precision Medicine Treatment of Alzheimer’s Disease: Successful Randomized Controlled Trial
-PPR,PPR1139470,pending,A Biophysical Framework for Neurodegeneration: Prioritizing Protein Homeostasis Over Aggregate Toxicity
-PPR,PPR1175298,pending,Tracking of Neuroinflammation Dynamics During Combined Anti-β-Amyloid Therapy (AAT) and Immunomodulation in a Preclinical Alzheimer’s Disease Model
-PPR,PPR1297234,pending,Effectiveness of Modern Diagnostic and Therapeutic Interventions for Major Neurological Disorders: A Systematic Literature Review
-PPR,PPR1303555,pending,Quantitative Systems Pharmacology Analysis of Amyloid Aggregation and Hippocampal Atrophy Trajectories in Alzheimer’s Disease by APOE4 Genotype and Valiltramiprosate/ALZ-801 Treatment
-PPR,PPR1331788,pending,APOE ε4 Carrier Status and Cognitive Decline in Mild-to-Moderate Alzheimer’s Disease: A Linear Mixed-Effects Analysis of the Placebo Arm of EXPEDITION 1
-PPR,PPR1331811,pending,Gantenerumab reduces brain amyloid-β proteoforms: Biochemical evaluation in dominantly inherited Alzheimer disease
-PPR,PPR1335230,pending,When Is Amyloid Really Cleared? Substantial Discordance Between Centiloid Quantitation and Visual Reads of Amyloid PET after Amyloid-Targeting Therapy
-PPR,PPR1369725,pending,Real-World Incidence of Amyloid-Related Imaging Abnormalities Associated with Lecanemab: A Systematic Review and Meta-Analysis
-PPR,PPR1375355,pending,Missing Outcomes and Treatment Effect Estimates in the A4 Study of Solanezumab
-PPR,PPR1384977,pending,Physiological Factors and Agreement Between Plasma Alzheimer Disease Biomarker Assays: A Within-Sample Comparison Across Six Platforms
+source,id,searches,decision,trial_link,title
+CTGOV,NCT00112073,registry,mixed_severity,NCT00112073,AAB-001 in Patients With Mild to Moderate Alzheimer's Disease
+CTGOV,NCT00174525,registry,mixed_severity,NCT00174525,Safety Study of Passive Immunization for Patients With Mild to Moderate Alzheimer's Disease
+CTGOV,NCT00329082,registry,mixed_severity,NCT00329082,Effects of LY2062430 in Subjects With Mild-to-Moderate Alzheimer's Disease and in Healthy Volunteers
+CTGOV,NCT00397891,registry,early_phase,NCT00397891,Study Evaluating Single Ascending Doses of AAB-001 Vaccine SAD Japanese Patients With Alzheimers Disease
+CTGOV,NCT00455000,registry,early_phase,NCT00455000,"A Phase I, Single IV Dose Of PF-04360365 In Adults With Mild To Moderate Alzheimer's Disease"
+CTGOV,NCT00459550,registry,early_phase,NCT00459550,A Clinical Study to Assess Single and Repeat Doses of a New Medication (GSK933776) in Patients With Alzheimer's Disease
+CTGOV,NCT00531804,registry,early_phase,NCT00531804,A Multiple Ascending Dose Study of R1450 in Patients With Alzheimer Disease.
+CTGOV,NCT00574132,registry,frozen,NCT00574132,Bapineuzumab in Patients With Mild to Moderate Alzheimer's Disease (ApoE4 Non-Carrier)
+CTGOV,NCT00575055,registry,frozen,NCT00575055,Bapineuzumab in Patients With Mild to Moderate Alzheimer's Disease (ApoE4 Carrier)
+CTGOV,NCT00607308,registry,early_phase,NCT00607308,"A Phase I, Single Dose Study Of PF-04360365 In Japanese Patients With Mild To Moderate Alzheimer's Disease"
+CTGOV,NCT00663026,registry,early_phase,NCT00663026,Study Evaluating Bapineuzumab In Alzheimer Disease Subjects
+CTGOV,NCT00667810,registry,frozen,NCT00667810,Study Evaluating The Efficacy And Safety Of Bapineuzumab In Alzheimer Disease Patients
+CTGOV,NCT00676143,registry,frozen,NCT00676143,Study Evaluating the Safety and Efficacy of Bapineuzumab in Alzheimer Disease Patients
+CTGOV,NCT00722046,registry,mixed_severity,NCT00722046,Multiple IV Dose Study Of PF-04360365 In Patients With Mild To Moderate Alzheimer's Disease
+CTGOV,NCT00736775,registry,early_phase,NCT00736775,"A Study of the Safety, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of Anti-Abeta (MABT5102A) in Patients With Alzheimer's Disease"
+CTGOV,NCT00749216,registry,early_phase,NCT00749216,Solanezumab Safety Study in Japanese Patients With Alzheimer's Disease
+CTGOV,NCT00838084,registry,other_target,NCT00838084,A Safety Study of LY2811376 Single Doses in Healthy Subjects
+CTGOV,NCT00904683,registry,frozen,NCT00904683,Effect of LY2062430 on the Progression of Alzheimer's Disease
+CTGOV,NCT00905372,registry,frozen,NCT00905372,Effect of LY2062430 on the Progression of Alzheimer's Disease
+CTGOV,NCT00937352,registry,extension,NCT00937352,A Long-Term Safety and Tolerability Study in Subjects With Mild to Moderate Alzheimer's Disease
+CTGOV,NCT00945672,registry,mixed_severity,NCT00945672,A Multiple Dose Study of PF-04360365 In Patients With Mild to Moderate Alzheimer's Disease
+CTGOV,NCT00996918,registry,extension,NCT00996918,A Long-Term Safety And Tolerability Study Of Bapineuzumab In Alzheimer Disease Patients
+CTGOV,NCT01005862,registry,early_phase,NCT01005862,Effect of PF-04360365 On ABETA In Patients With Alzheimer's Disease And Healthy Volunteers
+CTGOV,NCT01125631,registry,early_phase,NCT01125631,Multiple Intravenous Dose Study Of PF-04360365 In Japanese Patients With Mild To Moderate Alzheimer's Disease
+CTGOV,NCT01127633,registry,extension,NCT01127633,Continued Safety Monitoring of Solanezumab (LY2062430) in Alzheimer's Disease
+CTGOV,NCT01224106,registry,frozen,NCT01224106,A Study of Gantenerumab in Participants With Prodromal Alzheimer's Disease
+CTGOV,NCT01230853,registry,early_phase,NCT01230853,"A Randomized, Double-blind, Placebo-controlled, Combined Single Ascending Dose and Multiple Ascending Dose Study"
+CTGOV,NCT01254773,registry,mixed_severity,NCT01254773,Amyloid Imaging And Safety Study Of Subcutaneous Bapineuzumab In Subjects With Mild to Moderate Alzheimer's Disease
+CTGOV,NCT01343966,registry,mixed_severity,NCT01343966,A Study to Evaluate the Efficacy and Safety of MABT5102A in Patients With Mild to Moderate Alzheimer's Disease (ABBY)
+CTGOV,NCT01397539,registry,early_phase,NCT01397539,Single Ascending Dose Study of BIIB037 in Participants With Alzheimer's Disease
+CTGOV,NCT01397578,registry,mixed_severity,NCT01397578,A Study to Evaluate the Impact of MABT5102A on Brain Amyloid Load and Related Biomarkers in Patients With Mild to Moderate Alzheimer's Disease
+CTGOV,NCT01485302,registry,early_phase,NCT01485302,Single and Repeated Dosing Study to Assess the Safety and the Concentration-time Profile of SAR228810 in Alzheimer's Patients
+CTGOV,NCT01656525,registry,early_phase,NCT01656525,A Multiple-dose Study of Gantenerumab in Japanese Alzheimer&Apos;s Disease Patients
+CTGOV,NCT01677572,registry,phase1_companion,NCT01677572,"Multiple Dose Study of Aducanumab (BIIB037) (Recombinant, Fully Human Anti-Aβ IgG1 mAb) in Participants With Prodromal or Mild Alzheimer's Disease"
+CTGOV,NCT01760005,registry,prevention_or_genetic,NCT01760005,Dominantly Inherited Alzheimer Network Trial: An Opportunity to Prevent Dementia. A Study of Potential Disease Modifying Treatments in Individuals at Risk for or With a Type of Early Onset Alzheimer's Disease Caused by a Genetic Mutation. Master Protocol DIAN-TU-001
+CTGOV,NCT01767311,registry,placebo_core,NCT01767311,"A Study to Evaluate Safety, Tolerability, and Efficacy of Lecanemab in Subjects With Early Alzheimer's Disease"
+CTGOV,NCT01837641,registry,early_phase,NCT01837641,A Study of LY3002813 in Participants With Alzheimer's Disease
+CTGOV,NCT01900665,registry,frozen,NCT01900665,Progress of Mild Alzheimer's Disease in Participants on Solanezumab Versus Placebo
+CTGOV,NCT01998841,registry,prevention_or_genetic,NCT01998841,"A Study of Crenezumab Versus Placebo in Preclinical Presenilin1 (PSEN1) E280A Mutation Carriers to Evaluate Efficacy and Safety in the Treatment of Autosomal-Dominant Alzheimer's Disease (AD), Including a Placebo-Treated Non-Carrier Cohort"
+CTGOV,NCT02008357,registry,prevention_or_genetic,NCT02008357,Clinical Trial of Solanezumab for Older Individuals Who May be at Risk for Memory Loss
+CTGOV,NCT02036645,registry,early_phase,NCT02036645,"SAD/MAD Study to Assess Safety, Tolerability, PK & PD of MEDI1814 in Subjects With Mild-Moderate Alzheimer's Disease."
+CTGOV,NCT02051608,registry,frozen,NCT02051608,A Study of Gantenerumab in Participants With Mild Alzheimer Disease
+CTGOV,NCT02094729,registry,early_phase,NCT02094729,"A Randomized, Double-blind, Placebo-controlled Study to Assess Safety, Tolerability, Pharmacokinetics, Immunogenicity, and Pharmacodynamic Response of Repeated Intravenous Infusions of BAN2401 in Subjects With Mild Cognitive Impairment Due to Alzheimer's Disease and Mild Alzheimer's Disease"
+CTGOV,NCT02353598,registry,early_phase,NCT02353598,A Study of Crenezumab in Participants With Mild to Moderate Alzheimer Disease
+CTGOV,NCT02434718,registry,early_phase,NCT02434718,Single and Multiple Ascending Dose Study of Aducanumab (BIIB037) in Japanese Participants With Alzheimer's Disease
+CTGOV,NCT02477800,registry,frozen,NCT02477800,221AD301 Phase 3 Study of Aducanumab (BIIB037) in Early Alzheimer's Disease
+CTGOV,NCT02484547,registry,frozen,NCT02484547,221AD302 Phase 3 Study of Aducanumab (BIIB037) in Early Alzheimer's Disease
+CTGOV,NCT02551809,registry,other_target,NCT02551809,"Evaluate the Safety, Tolerability, Immunogenicity and Efficacy of UB-311 in Mild Alzheimer's Disease (AD) Patients"
+CTGOV,NCT02614131,registry,early_phase,NCT02614131,A Study of LY2599666 in Healthy Participants and Participants With Mild Cognitive Impairment or Alzheimer's Disease (AD)
+CTGOV,NCT02624778,registry,early_phase,NCT02624778,A Study of LY3002813 in Participants With Memory Damage Due to Alzheimer's Disease (AD) or AD
+CTGOV,NCT02670083,registry,frozen,NCT02670083,A Study Evaluating the Efficacy and Safety of Crenezumab Versus Placebo in Participants With Prodromal to Mild Alzheimer's Disease (AD).
+CTGOV,NCT02760602,registry,no_analyzed_primary,NCT02760602,A Study of Solanezumab (LY2062430) in Participants With Prodromal Alzheimer's Disease
+CTGOV,NCT02782975,registry,early_phase,NCT02782975,"Absolute Bioavailability of a Single, Fixed Subcutaneous Dose of Aducanumab in Healthy Participants"
+CTGOV,NCT03008161,registry,other_target,NCT03008161,Multiple Dose Safety Study of NPT088 in Patients With Mild to Moderate Probable Alzheimer's Disease
+CTGOV,NCT03114657,registry,frozen,NCT03114657,A Study of Crenezumab Versus Placebo to Evaluate the Efficacy and Safety in Participants With Prodromal to Mild Alzheimer's Disease (AD)
+CTGOV,NCT03367403,registry,placebo_core,NCT03367403,A Study of LY3002813 in Participants With Early Symptomatic Alzheimer's Disease (TRAILBLAZER-ALZ)
+CTGOV,NCT03443973,registry,frozen,NCT03443973,Safety and Efficacy Study of Gantenerumab in Participants With Early Alzheimer's Disease (AD)
+CTGOV,NCT03444870,registry,frozen,NCT03444870,Efficacy and Safety Study of Gantenerumab in Participants With Early Alzheimer's Disease (AD)
+CTGOV,NCT03639987,registry,no_analyzed_primary,NCT03639987,A Study of Aducanumab in Participants With Mild Cognitive Impairment Due to Alzheimer's Disease or With Mild Alzheimer's Disease Dementia to Evaluate the Safety of Continued Dosing in Participants With Asymptomatic Amyloid-Related Imaging Abnormalities
+CTGOV,NCT03720548,registry,early_phase,NCT03720548,A Study of LY3372993 in Healthy Participants and Participants With Alzheimer's Disease (AD)
+CTGOV,NCT03887455,registry,frozen,NCT03887455,A Study to Confirm Safety and Efficacy of Lecanemab in Participants With Early Alzheimer's Disease
+CTGOV,NCT03944460,registry,other_target,NCT03944460,SAD Phase I Study (First-in-human) to Investigate Contraloid Acetate
+CTGOV,NCT03955380,registry,other_target,NCT03955380,MAD Phase I Study to Investigate Contraloid Acetate
+CTGOV,NCT03977584,registry,prevention_or_genetic,NCT03977584,Tau Positron Emission Tomography (PET) Longitudinal Substudy Associated With: Study of Crenezumab Versus Placebo in Preclinical Presenilin1 (PSEN1) E280A Mutation Carriers in the Treatment of Autosomal-Dominant Alzheimer's Disease
+CTGOV,NCT04023994,registry,early_phase,NCT04023994,"A Single Ascending Dose Study to Investigate the Safety, Tolerability, Immunogenicity and Pharmacokinetics of Intravenously Administered RO7126209 in Healthy Participants"
+CTGOV,NCT04437511,registry,frozen,NCT04437511,A Study of Donanemab (LY3002813) in Participants With Early Alzheimer's Disease (TRAILBLAZER-ALZ 2)
+CTGOV,NCT04451408,registry,early_phase,NCT04451408,A Study of LY3372993 in Participants With Alzheimer's Disease (AD) and Healthy Participants
+CTGOV,NCT04468659,registry,prevention_or_genetic,NCT04468659,AHEAD 3-45 Study: A Study to Evaluate Efficacy and Safety of Treatment With Lecanemab in Participants With Preclinical Alzheimer's Disease and Elevated Amyloid and Also in Participants With Early Preclinical Alzheimer's Disease and Intermediate Amyloid
+CTGOV,NCT04623242,registry,prevention_or_genetic,NCT04623242,Dominantly Inherited Alzheimer Network Trial: An Opportunity to Prevent Dementia. A Study of Potential Disease Modifying Treatments in Individuals at Risk for or With a Type of Early Onset Alzheimer's Disease Caused by a Genetic Mutation.
+CTGOV,NCT04639050,registry,mechanistic,NCT04639050,"Brainshuttle AD: A Multiple Ascending Dose Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RO7126209 Following Intravenous Infusion in Participants With Prodromal or Mild to Moderate Alzheimer's Disease"
+CTGOV,NCT04745104,registry,early_phase,NCT04745104,A Trial of SHR-1707 in Healthy Young Adult and Elderly Subjects
+CTGOV,NCT04931459,registry,early_phase,NCT04931459,"A Study to Evaluate the Safety, Tolerability, and Blood Levels of ACU193 in Participants With MCI or Mild AD"
+CTGOV,NCT04973189,registry,early_phase,NCT04973189,A Study of SHR-1707 in Healthy Young Adult and Elderly Subjects
+CTGOV,NCT05026866,registry,prevention_or_genetic,NCT05026866,A Donanemab (LY3002813) Study in Participants With Preclinical Alzheimer's Disease (TRAILBLAZER-ALZ 3)
+CTGOV,NCT05108922,registry,active_comparator,NCT05108922,A Study of Donanemab (LY3002813) Compared With Aducanumab in Participants With Early Symptomatic Alzheimer's Disease (TRAILBLAZER-ALZ 4)
+CTGOV,NCT05256134,registry,prevention_or_genetic,NCT05256134,A Study to Evaluate the Efficacy and Safety of Gantenerumab in Participants at Risk for or at the Earliest Stages of Alzheimer's Disease (AD)
+CTGOV,NCT05269394,registry,prevention_or_genetic,NCT05269394,Dominantly Inherited Alzheimer Network Trial: An Opportunity to Prevent Dementia. A Study of Potential Disease Modifying Treatments in Individuals With a Type of Early Onset Alzheimer's Disease Caused by a Genetic Mutation (DIAN-TU)
+CTGOV,NCT05291234,registry,mechanistic,NCT05291234,A Study to Assess Safety of ABBV-916 and How Intravenous ABBV-916 Moves Through Body and Affects Brain Amyloid Plaque Clearance in Adult Participants (Aged 50-90 Years) With Early Alzheimer's Disease
+CTGOV,NCT05310071,registry,frozen,NCT05310071,A Study to Verify the Clinical Benefit of Aducanumab in Participants With Early Alzheimer's Disease
+CTGOV,NCT05328115,registry,other_target,NCT05328115,"A Study on the Safety, Tolerability and Immunogenicity of ALZ-101 in Participants With Early Alzheimer's Disease"
+CTGOV,NCT05462106,registry,other_target,NCT05462106,A Study to Assess the Effects of ACI-24.060 in Alzheimer's Disease and in Down Syndrome (ABATE Study)
+CTGOV,NCT05463731,registry,follow_up,NCT05463731,A Study of Remternetug (LY3372993) in Participants With Alzheimer's Disease (TRAILRUNNER-ALZ 1)
+CTGOV,NCT05508789,registry,follow_up,NCT05508789,A Study of Donanemab (LY3002813) in Participants With Early Symptomatic Alzheimer's Disease (TRAILBLAZER-ALZ 5)
+CTGOV,NCT05552157,registry,prevention_or_genetic,NCT05552157,A Study of Potential Disease Modifying Treatments in Individuals at Risk for or With a Type of Early Onset AD Caused by a Genetic Mutation
+CTGOV,NCT05681819,registry,early_phase,NCT05681819,A Study of SHR-1707 With Mild Cognitive Impairment Due to Alzheimer's Disease or Mild Alzheimer's Disease
+CTGOV,NCT05738486,registry,active_comparator,NCT05738486,A Study of Different Donanemab (LY3002813) Dosing Regimens in Adults With Early Alzheimer's Disease (TRAILBLAZER-ALZ 6)
+CTGOV,NCT06079190,registry,other_target,NCT06079190,Efficacy and Safety of GSK4527226 [AL101] in Participants With Early Alzheimer's Disease
+CTGOV,NCT06114745,registry,early_phase,NCT06114745,A Trial of SHR-1707 Infusion in Patients With Mild Cognitive Impairment Due to Alzheimer's Disease and Mild Alzheimer's Disease
+CTGOV,NCT06199037,registry,mechanistic,NCT06199037,Safety and Pharmacodynamics of SHR-1707 in Alzheimer's Disease Patients
+CTGOV,NCT06268886,registry,other_target,NCT06268886,"Study to Evaluate the Efficacy, Safety, and Tolerability of an Anti-MTBR Tau Monoclonal Antibody (BMS-986446) in Participants With Early Alzheimer's Disease"
+CTGOV,NCT06335173,registry,topline_only,NCT06335173,A Study to Evaluate Efficacy and Safety of Intravenous Sabirnetug in Participants With Early Alzheimer's Disease (ALTITUDE-AD)
+CTGOV,NCT06530732,registry,background_or_combination,NCT06530732,Deep Cervical Lymphatlc-Venous Anastomosis Surgery for the Treatment of Alzheimer's Disease: A Pilot Study (DIVA Study)
+CTGOV,NCT06602258,registry,background_or_combination,NCT06602258,A Study of E2814 With Concurrent Lecanemab Treatment in Participants With Early Alzheimer's Disease
+CTGOV,NCT06647498,registry,prevention_or_genetic,NCT06647498,A Study of a Potential Disease Modifying Treatment in Individuals at Risk for or With a Type of Early Onset AD Caused by a Genetic Mutation
+CTGOV,NCT06653153,registry,follow_up,NCT06653153,A Study of Remternetug (LY3372993) in Early Alzheimer's Disease (TRAILRUNNER-ALZ 3)
+CTGOV,NCT06750432,registry,early_phase,NCT06750432,PMN310 in Patients With Early Alzheimer's Disease (PRECISE-AD)
+CTGOV,NCT06774261,registry,other_target,NCT06774261,"Phenserine on the Alzheimer's Treatment Horizon, Study 1"
+CTGOV,NCT06911944,registry,prevention_or_genetic,NCT06911944,Amyloid Lowering for Alzheimer's in Down's With Donanemab Investigation
+CTGOV,NCT06957418,registry,background_or_combination,NCT06957418,Alzheimer's Tau Platform: Master Protocol
+CTGOV,NCT06992804,registry,background_or_combination,NCT06992804,Near-Infrared Light Therapy Combined With Lecanemab for Mild Alzheimer's Disease
+CTGOV,NCT06996730,registry,prevention_or_genetic,NCT06996730,"A Study of Donanemab, RG6289, or the Combination of Donanemab and RG6289 in Presenilin 1 (PSEN1) E280A Mutation Carriers for the Treatment of Autosomal-Dominant Alzheimer's Disease"
+CTGOV,NCT07167966,registry,background_or_combination,NCT07167966,Alzheimer's Tau Platform: Regimen A - AADvac1
+CTGOV,NCT07169578,registry,follow_up,NCT07169578,A Study of Trontinemab in Participants With Early Symptomatic Alzheimer's Disease
+CTGOV,NCT07170150,registry,follow_up,NCT07170150,A Clinical Trial of Trontinemab in Participants With Early Symptomatic Alzheimer's Disease
+CTGOV,NCT07212062,registry,background_or_combination,NCT07212062,The Purpose of This Study is to Evaluate the Safety and Tolerability of X/T+X-EC in Participants With Alzheimer's Disease Who Are Currently Treated With Lecanemab.
+CTGOV,NCT07571161,registry,follow_up,NCT07571161,Donanemab (LY3002813) Trial in Chinese Participants With Cognitively Unimpaired (Preclinical) Alzheimer's Disease
+CTGOV,NCT07589595,registry,follow_up,NCT07589595,A Study of Donanemab (LY3002813) in Participants With Early Cognitive Decline (TRAILBLAZER-ALZ 7)
+CTGOV,NCT07602582,registry,extension,NCT07602582,A Study of Donanemab (LY3002813) in Participants Who Completed Study AACM (TRAILBLAZER-ALZ 3-EXT).
+CTGOV,NCT07604896,registry,follow_up,NCT07604896,Evaluating the Efficacy and Safety of Lecanemab in Alzheimer's Disease Through Multi-omics Approachs
+CTGOV,NCT07717411,registry,prevention_or_genetic,NCT07717411,A Study of Trontinemab in Cognitively Unimpaired Individuals at Risk for Progression to Symptomatic Alzheimer's Disease
+CTGOV,NCT07756294,registry,background_or_combination,NCT07756294,Restoring Vascular and Insulin Function To Augment Anti-Amyloid Therapy in Alzheimer's Disease
+MED,39226167,update,no_new_randomized_estimate,,Emerging Roles of Adaptive Immune Response in Alzheimer's Disease.
+MED,40692324,update,no_new_randomized_estimate,,Efficacy and &lt;i&gt;APOE&lt;/i&gt; ε4-stratified risk of donanemab in Alzheimer's disease: A systematic review and meta-analysis of randomized clinical trials.
+MED,40734422,update,no_new_randomized_estimate,,The structural foundations of anti-amyloid-β immunotherapies: Unravelling antibody-antigen interactions in Alzheimer's disease treatment.
+MED,40790925,update,no_new_randomized_estimate,,Donanemab for Alzheimer's disease: from preclinical research to the clinical application.
+MED,40801838,update,observational,,Reducing ARIA risk in Alzheimer's disease: Real-world impact of &lt;i&gt;APOE&lt;/i&gt; genotype-guided slow titration with aducanumab and lecanemab.
+MED,40830489,update,no_new_randomized_estimate,,Early intervention anti-Aβ immunotherapy attenuates microglial activation without inducing exhaustion at residual plaques.
+MED,40861822,update,observational,,Racial and ethnic differences in plasma p-tau217 ratio biomarker eligibility rates in a preclinical AD trial with lecanemab.
+MED,40871020,update|wide,no_new_randomized_estimate,,The Efficacy of Solanezumab in Patients with Alzheimer's Disease: A Systematic Review and Meta-Analysis of Clinical Trials.
+MED,40895811,update,no_new_randomized_estimate,,Long-term value of lecanemab to individuals and families.
+MED,40904419,update|wide,secondary,NCT03367403|NCT04437511,Donanemab immunogenicity in participants with early symptomatic Alzheimer's disease.
+MED,40911712,update,secondary,,Clinical progression on CDR-SB©: Progression-free time at each 0.5 unit level in dominantly inherited and sporadic Alzheimer's disease populations.
+MED,40917029,update,no_new_randomized_estimate,,Structural and Functional Determinants of ARIA-H Risk in Anti-Amyloid Monoclonal Antibodies: A Comparative Mechanistic Framework for Alzheimer's Immunotherapy Development.
+MED,40940304,update,no_new_randomized_estimate,,Review of anti-amyloid-beta (Aβ) monoclonal antibodies for the treatment of Alzheimer's disease.
+MED,40953123,update|wide|pubmed,other_target,,"Efficacy of AD04, an aluminum-based vaccine adjuvant, in patients with early Alzheimer's disease: Post hoc analysis of AFF006 (NCT01117818), a proof-of-concept, phase 2 randomized controlled trial."
+MED,40955720,update|wide|pubmed,prevention_or_genetic,NCT05026866,Donanemab in preclinical Alzheimer's disease: Screening and baseline data from TRAILBLAZER-ALZ 3.
+MED,40985290,update|wide|pubmed,prevention_or_genetic,NCT01760005,The relationship of soluble tau species with Alzheimer's disease amyloid plaque removal and tau pathology.
+MED,40990131,update|wide|pubmed,no_new_randomized_estimate,,Multimodal prognostic modeling of individual cognitive trajectories to enhance trial efficiency in preclinical Alzheimer's disease.
+MED,40993929,update,no_new_randomized_estimate,,From Bench to Bedside: Cutting-Edge and Emerging Therapies for Alzheimer's Disease.
+MED,41016570,update,no_new_randomized_estimate,,Mapping the evolving landscape of lecanemab research in Alzheimer's Disease: A bibliometric analysis.
+MED,41023855,update,observational,,Elevated D-dimer levels after lecanemab infusions: a case report.
+MED,41070367,update|wide,early_phase,NCT04931459,Recruitment and eligibility in a Phase 1 early Alzheimer's disease trial of Sabirnetug.
+MED,41077117,update,no_new_randomized_estimate,,Anti-amyloid monoclonal antibody therapies in Alzheimer's disease - a scoping review.
+MED,41082199,update|wide|pubmed,secondary,NCT04437511,Posttreatment Amyloid Levels and Clinical Outcomes Following Donanemab for Early Symptomatic Alzheimer Disease: A Secondary Analysis of the TRAILBLAZER-ALZ 2 Randomized Clinical Trial.
+MED,41096792,update,observational,,The Biomarker Profile of Alzheimer's Disease for Disease-Modifying Treatment Eligibility: Questions and Debates.
+MED,41096797,update,no_new_randomized_estimate,,"Anti-Amyloid Therapies for Alzheimer's Disease: Progress, Pitfalls, and the Path Ahead."
+MED,41102562,update,no_new_randomized_estimate,,MRI-based multi-organ clocks for healthy aging and disease assessment.
+MED,41102913,update,observational,,Multiple ischemic strokes in a patient treated with Lecanemab: a case report.
+MED,41109234,update|wide|pubmed,secondary,,Neuropathological changes and amyloid-related imaging abnormalities in Alzheimer's disease treated with aducanumab versus untreated: a retrospective case-control study.
+MED,41126950,update,no_new_randomized_estimate,,"Tau biology, biomarkers, and therapeutics."
+MED,41145337,update|wide,no_new_randomized_estimate,,Alzheimer Combination Therapies: Overview and Scenarios.
+MED,41145342,update,no_new_randomized_estimate,,The impact of recent approvals on future alzheimer's disease clinical development: Statistical considerations for combination trials.
+MED,41158654,update|wide,other_target,,"Taxifolin for prevention of COGnitive impairment (T-COG trial): a study protocol for a randomized, double-blind, placebo-controlled trial."
+MED,41170658,update|pubmed,secondary,NCT03887455,Combining CSF MTBR-tau243 and plasma pTau217 ratio enhances the prediction of continuous regional tau PET burden in early Alzheimer's disease.
+MED,41250235,update,no_new_randomized_estimate,,Drug repurposing for Alzheimer's disease: a Delphi consensus and stakeholder consultation.
+MED,41276859,update,observational,,Higher phosphorylated tau levels predict cognitive decline and amyloid-related imaging abnormalities during lecanemab treatment: clinical practice data.
+MED,41280755,update,no_new_randomized_estimate,,Nanomedicine Solutions for Alzheimer's Disease: A Critical Review of Therapeutic Nanoparticle Strategies.
+MED,41301520,update,other_target,,ScFv-h3D6 Prevents Bapineuzumab-Induced Hemorrhagic Events in the APP23 Mouse Model of Alzheimer's Disease.
+MED,41304975,update,no_new_randomized_estimate,,"Targeting Amyloid-β Proteins as Potential Alzheimer's Disease Therapeutics: Anti-Amyloid Drug Discovery, Emerging Therapeutics, Clinical Trials and Implications for Public Health."
+MED,41306895,update,no_new_randomized_estimate,,Leveraging recent advances in plasma biomarkers to optimize early proof of concept trials in Alzheimer's disease.
+MED,41307609,update,observational,,Care Partners' Perceptions of Amyloid-Targeting Therapy and Treat‑to‑Clearance for Alzheimer's Disease in Japan: A Qualitative Study.
+MED,41318018,update,no_new_randomized_estimate,,"Advances in neurological therapies: A review of clinical trials in Alzheimer's, Parkinson's, and multiple sclerosis."
+MED,41322352,update,no_new_randomized_estimate,,Comparative efficacy and safety of symptomatic therapy and disease-modifying therapy for Alzheimer's disease: a systematic review and network meta-analysis.
+MED,41324786,update,no_new_randomized_estimate,,Hippocampal Atrophy on Magnetic Resonance Imaging as a Surrogate Marker for Clinical Benefit and Neurodegeneration in Early Symptomatic Alzheimer's Disease: Synthesis of Evidence from Observational and Interventional Trials.
+MED,41328259,update,secondary,,Assessing safety and efficacy in subpopulations in Alzheimer's disease clinical trials: contextualizing representativeness.
+MED,41328628,update,no_new_randomized_estimate,,Evaluating amyloid-beta as a surrogate endpoint in trials of anti-amyloid-beta drugs in Alzheimer's disease: a Bayesian meta-analysis.
+MED,41330788,update|wide|pubmed,extension,NCT04437511,Donanemab in early symptomatic Alzheimer's disease: results from the TRAILBLAZER-ALZ 2 long-term extension.
+MED,41352683,update,no_new_randomized_estimate,,Influence of patient characteristics on efficacy and safety of anti-amyloid monoclonal antibodies in Alzheimer's disease: A systematic review and meta-analysis.
+MED,41355080,update|wide|pubmed,extension,NCT03887455,Long-term safety and efficacy of lecanemab in early Alzheimer's disease: Results from the clarity AD open-label extension study.
+MED,41355388,update,no_new_randomized_estimate,,Efficacy and Safety of Gantenerumab in Patients With Alzheimer Disease: A Systematic Review and Meta-analysis.
+MED,41386339,update,no_new_randomized_estimate,,"Unveiling Alzheimer's disease (1901-2025): Historical insights, global burden, biological mechanisms, diagnostics, and therapeutic strategies."
+MED,41396015,update,observational,,Real-world experience with baseline characteristics and safety of lecanemab for Alzheimer's disease in Eastern China.
+MED,41424842,update,no_new_randomized_estimate,,Clearance of amyloid plaque via focused ultrasonication in a mouse model of Alzheimer's disease.
+MED,41428477,update,no_new_randomized_estimate,,"Comparing clinical effect sizes of Souvenaid&lt;sup&gt;TM&lt;/sup&gt;, lecanemab, and donanemab in early Alzheimer's disease."
+MED,41478541,update,no_new_randomized_estimate,,Precision therapeutic strategies for Alzheimer's disease: Amyloid β-targeted foundations and multimodal next-generation approaches.
+MED,41478817,update,no_new_randomized_estimate,,Safety profiles of lecanemab: A systematic review and meta-analysis of randomized controlled trials and real-world evidence.
+MED,41510728,update,no_new_randomized_estimate,,New Drug Therapies Against Targeting Neurodegenerative Diseases: A Comprehensive Review.
+MED,41514416,update,observational,,Lecanemab treatment for mild alzheimer's disease with high risk of cerebral hemorrhage: a case report.
+MED,41517979,update|wide|pubmed,early_phase,,"Safety, Tolerability, and Pharmacokinetics of Single Doses of ABBV-916, an Anti-Amyloid Antibody, in Healthy Participants."
+MED,41543367,update|wide|pubmed,secondary,,Brain Amyloid Plaque Levels Affect Clinical Progression in Alzheimer Disease: Assessment of Amyloid PET and Change in CDR-SB Utilizing Semi-Mechanistic Model.
+MED,41548526,update,no_new_randomized_estimate,,A regional framework for the detection and management of ARIA with anti-amyloid therapies in early Alzheimer's disease in Asia.
+MED,41551731,update,no_new_randomized_estimate,,Sex differences in efficacy/safety of anti-amyloid-beta monoclonal antibodies for the treatment of Alzheimer's disease.
+MED,41560693,update,observational,,Perceptions of Peruvian neurologists toward the implementation of anti-amyloid drugs for early Alzheimer's disease in the departments of neurology.
+MED,41561733,update,observational,,Real-world experience with lecanemab therapy for Alzheimer's disease in the Intermountain West.
+MED,41564814,update|wide|pubmed,secondary,,The influence of bapineuzumab and semagacestat on rapid progressors: A retrospective cohort study.
+MED,41579901,update|wide|pubmed,prevention_or_genetic,NCT01998841,"Safety and efficacy of crenezumab in cognitively unimpaired carriers of the PSEN1&lt;sup&gt;Glu280Ala&lt;/sup&gt; mutation at risk for autosomal-dominant Alzheimer's disease in Colombia (API ADAD Colombia Trial): a phase 2, randomised, double-blind, placebo-controlled trial."
+MED,41596530,update,no_new_randomized_estimate,,FDA-Approved Passive Immunization Treatments Against Aβ in Alzheimer's Disease: Where Are We Now?
+MED,41622475,update,no_new_randomized_estimate,,Analysis of the dual role of amyloid-beta in Alzheimer's disease through multi-omics integration.
+MED,41689888,update|wide|pubmed,secondary,NCT03887455,Lecanemab for treatment of individuals with early Alzheimer's Disease (AD) who are apolipoprotein E ε4 (ApoE ε4) non-carriers or heterozygotes.
+MED,41694525,update,no_new_randomized_estimate,,Lifetime cost-effectiveness of lecanemab for early Alzheimer's disease.
+MED,41699438,update,observational,,Time From Initial Community-Based Dementia Consultation to Confirmed Diagnosis: A Retrospective Analysis.
+MED,41700142,update,no_new_randomized_estimate,,Evaluation of amyloid change as a surrogate for cognitive decline: demonstration in individual-level data from the A4 study of solanezumab.
+MED,41710946,update|wide|pubmed,early_phase,,Bioequivalence Between a Gantenerumab Disposable Syringe and an Autoinjector: A Randomized Controlled Trial in Healthy Volunteers.
+MED,41712029,update,no_new_randomized_estimate,,Current progress in pathway-targeted therapeutics for Alzheimer's disease: mechanistic insights and windows of opportunity.
+MED,41726622,update,no_new_randomized_estimate,,Immunocapture-LC-MS/MS Method for Quantification of the Anti-Alzheimer's Monoclonal Antibody Donanemab in Human and Mice Serum.
+MED,41735210,update|wide,no_new_randomized_estimate,,"Antibody Therapies Targeting Amyloid-β and Tau in Alzheimer's Disease with Insights on Mechanisms, Clinical Trials, and Challenges."
+MED,41754934,update,no_new_randomized_estimate,,Recent Advances in Nanoparticle-Based Drug Delivery Strategies to Cross the Blood-Brain Barrier in Targeted Treatment of Alzheimer's Disease.
+MED,41760397,update,secondary,,Cumulative cognitive benefits and brain volume change with anti-amyloid therapies for Alzheimer's disease.
+MED,41760995,update,no_new_randomized_estimate,,The evolving landscape of amyloid-targeting therapies in Alzheimer's disease: progress and challenges.
+MED,41773781,update|wide,no_new_randomized_estimate,,Likelihood ratio test for the disease progression model to measure saved time in Alzheimer's disease.
+MED,41782463,update,no_new_randomized_estimate,,Quantitative Systems Pharmacology Models of Anti-Amyloid Treatments for Alzheimer's Disease: A Systematic Review.
+MED,41792131,update,no_new_randomized_estimate,,Neuro-Dynamic Quantitative Systems Pharmacology (QSP) model describing Alzheimer's disease pathophysiology and treatment effects.
+MED,41804324,update,secondary,,Infusion-related reactions in donanemab-treated participants with early symptomatic Alzheimer's disease.
+MED,41834394,update,no_new_randomized_estimate,,CTAD 2025: Key trends redefining therapeutic and diagnostic strategies in Alzheimer's disease.
+MED,41848892,update,no_new_randomized_estimate,,From bench to bedside: Emerging therapeutics for alzheimer's disease in clinical trials.
+MED,41849958,update,observational,,Interim analysis of all-case post-marketing surveillance study in Japan: lecanemab in patients with early Alzheimer's disease.
+MED,41860361,update,no_new_randomized_estimate,,Serious doubts about amyloid-β (Aβ) biomarkers and anti-Aβ immunotherapy.
+MED,41865008,update,observational,,Eligibility for amyloid targeting therapies among primary care patients with cognitive symptoms.
+MED,41872339,update,observational,,Eligibility for lecanemab treatment in a French memory clinic setting.
+MED,41872889,update|pubmed,no_new_randomized_estimate,,Elucidating the phase 1 trial experience among study participants following completion of the INTERCEPT-AD study of sabirnetug (ACU193) for early Alzheimer's disease: a qualitative interview study.
+MED,41879436,update|wide,no_new_randomized_estimate,,Efficacy and Safety of Donanemab in the Treatment of Alzheimer's Disease: A Systematic Review and Meta-Analysis.
+MED,41885326,update,observational,,Incidence of amyloid-related imaging abnormalities and health resource utilization in patients with Alzheimer disease receiving monoclonal antibody treatments: A real-world evidence study.
+MED,41915579,update,no_new_randomized_estimate,,Leqembi (Lecanemab) in Early Alzheimer's Disease: A Review of Clinical Trial Evidence and Therapeutic Implications.
+MED,41918206,update,no_new_randomized_estimate,,Amyloid-Beta Immunotherapies for Alzheimer's Disease: Current Progress.
+MED,41923420,update,no_new_randomized_estimate,,Low Sensitivity of Neuropsychological Scales Hinder Detection of Potential Benefit of Treatments in Alzheimer's Disease: A Position Paper.
+MED,41929952,update,no_new_randomized_estimate,,Network meta-analysis of the efficacy of nine drugs for cognitive function in patients with Alzheimer's disease.
+MED,41936348,update,observational,,Amyloid-related imaging abnormalities in Japanese patients with Alzheimer's disease treated with Lecanemab: A real-world study.
+MED,41950544,update|wide|pubmed,observational,,Late-life body mass index and amyloid interaction on cognitive decline in unimpaired older adults.
+MED,41956136,update,no_new_randomized_estimate,,Drug repurposing in Alzheimer's disease: Emerging therapeutic strategies and promising candidates.
+MED,41966037,update,no_new_randomized_estimate,,Review of Donanemab and Lecanemab in Mild Dementia Stage of Alzheimer's Disease: Progress and Challenges.
+MED,41981185,update,no_new_randomized_estimate,,Anti-amyloid antibody equilibrium binding to Aβ aggregates from human Alzheimer's disease brain.
+MED,41985900,update,no_new_randomized_estimate,,Amyloid-beta-targeting monoclonal antibodies for people with mild cognitive impairment or mild dementia due to Alzheimer's disease.
+MED,41988809,update,no_new_randomized_estimate,,Longitudinal Multi-Domain Cognitive Assessment of Anti-Amyloid Monoclonal Antibodies Versus Acetylcholinesterase Inhibitors in Early Alzheimer's Disease: A Systematic Review and Meta-Analysis.
+MED,42022334,update|wide,secondary,,Pharmacokinetic/pharmacodynamic analyses of plasma pathophysiology biomarkers in subjects with early Alzheimer's disease following lecanemab treatment.
+MED,42033406,update,no_new_randomized_estimate,,Dementia screening with the Rivermead Behavioural Memory Test: A machine learning analysis.
+MED,42046390,update,no_new_randomized_estimate,,Medial temporal lobe tau-neurodegeneration mismatch from structural imaging and plasma biomarkers.
+MED,42055092,update,no_new_randomized_estimate,,Serious side effects of Alzheimer's immunotherapy demand scrutiny.
+MED,42084750,update,no_new_randomized_estimate,,A new era in neuropharmacology: assessing the efficacy and safety of novel anti-amyloid and non-amyloid drug targets for Alzheimer's disease.
+MED,42088086,update,no_new_randomized_estimate,,"Stage-Specific Efficacy of Lecanemab and Donanemab in Early Alzheimer's Disease: An Indirect, Comparative Interpretation of Phase 3 Trials."
+MED,42093461,update,observational,,Baseline epidemiological differences between donanemab and lecanemab users in real-world settings: a retrospective cohort study.
+MED,42096531,update,no_new_randomized_estimate,,"Global perspectives on central nervous system drug innovation: achievements, barriers, and priorities for the next decade."
+MED,42099163,update|wide,no_new_randomized_estimate,,Comparative Efficacy and Safety of Cholinesterase Inhibitors and NMDA Receptor Antagonists in Alzheimer's Disease: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials.
+MED,42108615,update,no_new_randomized_estimate,,The social value of lecanemab for patients with early Alzheimer's disease in Japan.
+MED,42114723,update,no_new_randomized_estimate,,Advances in modeling memory decline: A critical overview of current animal and human paradigms.
+MED,42128444,update|wide|pubmed,secondary,NCT04437511,Clinical Meaningfulness of Donanemab in Early Symptomatic Alzheimer Disease: Data From the Randomized Phase 3 TRAILBLAZER-ALZ 2 Trial.
+MED,42130609,update,secondary,,Functional connectome metrics reveal distinct prognostic subtypes in two Phase 3 gantenerumab trials.
+MED,42147344,update,secondary,,Understanding quantitative effects of anti-amyloid therapies on tau biomarkers and functional outcome. Insights from a comprehensive mechanistic quantitative systems pharmacology study.
+MED,42159020,update,no_new_randomized_estimate,,[New therapies and ongoing clinical trials in Alzheimer's disease].
+MED,42170124,update,no_new_randomized_estimate,,Integrative Analysis of Pharmacological and Non-pharmacological Interventions in Alzheimer's Dementia.
+MED,42196607,update,other_target,,Tracking of Neuroinflammation Dynamics During Combined Anti-β-Amyloid Therapy (AAT) and Immunomodulation in a Preclinical Alzheimer's Disease Model.
+MED,42202469,update|wide|pubmed,secondary,NCT04437511,Efficacy and safety of donanemab in the European eligible population: TRAILBLAZER-ALZ 2 post-hoc analyses.
+MED,42214359,update,no_new_randomized_estimate,,[Advances in Anti-Dementia Therapies in Older Adults].
+MED,42227470,update,no_new_randomized_estimate,,Immunotherapeutic Advances in Alzheimer's Disease: The Convergence of Vaccinology and Nanoscience.
+MED,42253439,update,no_new_randomized_estimate,,Worth their weight in gray matter? A narrative review of cost-effectiveness analyses of monoclonal antibodies for Alzheimer's disease.
+MED,42255952,update,observational,,From clinical trial to clinical experience: Lecanemab therapy in a real-world case series.
+MED,42273802,update|wide|pubmed,secondary,NCT04437511,Donanemab treatment effect by baseline tau burden and disease severity: Observations from the TRAILBLAZER-ALZ 2 trial.
+MED,42287259,update,no_new_randomized_estimate,,Quantitative Medicine to Support Drug Development and Regulatory Decisions: A UK Regulatory Approach Informed by ICH M15.
+MED,42297931,update,secondary,,Baseline amyloid deposition phenotypes inform the spatial distribution of early amyloid clearance with lecanemab in Alzheimer's disease.
+MED,42301522,update,secondary,,Neuropathological study of the effects of aducanumab anti-Aβ immunotherapy on patients with Alzheimer's disease.
+MED,42332768,update,observational,,Real-world effectiveness of monoclonal antibody lecanemab versus acetylcholinesterase inhibitors in Alzheimer's disease: a target trial emulation.
+MED,42337598,update|wide|pubmed,no_new_randomized_estimate,,Clinico-biological trajectories stratified by combined tau biomarkers in preclinical Alzheimer's disease.
+MED,42338648,update,no_new_randomized_estimate,,FDA Approval of Donanemab-azbt: A New Dawn in Alzheimer's Disease Treatment.
+MED,42339400,update,no_new_randomized_estimate,,Simulation of long-term lecanemab treatment effect on Alzheimer's disease progression.
+MED,42366543,update,no_new_randomized_estimate,,Predicting cognitive function in Alzheimer's clinical trials via amyloid β-protein biomarkers.
+MED,42378088,update,other_target,,"Immunotherapy with B28, an antibody to Aβ oligomers, potently decreases amyloid plaques, microgliosis, and memory decline in APP knock-in mice."
+MED,42385586,update,other_target,,Therapeutic plasma exchange in Alzheimer's disease: From clinical trial to real-world evidence.
+MED,42386684,update,no_new_randomized_estimate,,What should convince a clinician of disease modification in Alzheimer's disease clinical trials?
+MED,42422228,update,secondary,,Relationships between longitudinal retinal amyloid imaging and amyloid PET in the A4 Trial.
+MED,42423023,update,no_new_randomized_estimate,,"Efficacy, safety and policy implications of anti-amyloid monoclonal antibodies for Alzheimer's disease: protocol for a living systematic review and meta-analysis."
+MED,42434897,update|wide,no_new_randomized_estimate,,Comparative risk of amyloid-related imaging abnormalities with anti-amyloid-β monoclonal antibodies: A systematic review and penalized likelihood network meta-analysis of randomized trials.
+MED,42436821,update|wide,no_new_randomized_estimate,,Statistical inference for saved time based on disease progression curves in Alzheimer's disease research.
+MED,42437499,update,secondary,,Clinicopathologic Evaluation of Amyloid Clearance in Alzheimer Disease.
+MED,42449395,update,observational,,Real-world safety and implementation challenges of lecanemab therapy for Alzheimer's disease in South Korea: a single-center experience.
+MED,42458104,update,no_new_randomized_estimate,,Tau-mediated Mechanisms in Alzheimer's Disease Pathogenesis.
+MED,42467046,update,no_new_randomized_estimate,,Hospital Budget Impact and Provider-Side Economic Evaluation of Lecanemab and Donanemab Under Japan's National Fee Schedule: A Head-to-Head Linear Model.
+MED,42468111,update|wide|pubmed,prevention_or_genetic,NCT01998841,"Baseline and placebo-related imaging, cerebrospinal fluid, plasma biomarker, and cognitive findings in unimpaired PSEN1 E280A mutation carriers and non-carriers in the Alzheimer's Prevention Initiative Autosomal Dominant Alzheimer's Disease Colombia Trial."
+MED,42484938,update,no_new_randomized_estimate,,The Clearance-Centered Bottleneck in Alzheimer's Disease: From Coupled Glymphatic-Lymphatic Circuits to Therapeutic Opportunities.
+MED,42498669,update,no_new_randomized_estimate,,Sustaining Drug Discovery Amid the Limits of Alzheimer's Disease Immunotherapies.
+MED,42506306,update|wide,no_new_randomized_estimate,,Pharmacological and Clinical Heterogeneity of Anti-Amyloid Monoclonal Antibodies in Early Alzheimer's Disease: A Systematic Review and Meta-Analysis of Randomized Trials.
+MED,42506943,update,no_new_randomized_estimate,,Integration of multi-omics and artificial intelligence for therapeutic insights in Alzheimer's disease: A comprehensive review.
+MED,42511671,update,no_new_randomized_estimate,,"Phytochemicals in Alzheimer's Disease Prevention and Management: Molecular Mechanisms, Therapeutic Potential, Translational Challenges, and Emerging Research Directions."
+MED,42520782,update,no_new_randomized_estimate,,Anti-Amyloid Therapies for Early Alzheimer's Disease: Evidence-Based Recommendations.
+MED,42552749,update,no_new_randomized_estimate,,Further data to address the Alzheimer's coverage with evidence development questions.
+MED,42555876,update,observational,,Eligibility for Anti-Amyloid Therapies in Patients With Biomarker-Confirmed Atypical Alzheimer Disease Phenotypes.
+MED,42559122,update,no_new_randomized_estimate,,"Multi-organ AI endophenotypes chart the heterogeneity of brain, eye and heart pan-disease."
+MED,42565262,update|wide|pubmed,secondary,,Plasma P-tau217 for detecting amyloid clearance after donanemab in Alzheimer's disease.
+MED,42589569,update,no_new_randomized_estimate,,CellSwarm-AD: A Multi-Scale Agent-Based Framework for Virtual Alzheimer's Disease Trials.
+MED,42594414,update,no_new_randomized_estimate,,"The missing improvers: Tau pathology, neuroplasticity, and the case for tau-informed patient selection before amyloid immunotherapy."
+MED,42597430,update,observational,,Medical comorbidities of patients receiving amyloid-targeting treatments in a memory clinic.
+MED,42598748,update|wide|pubmed,secondary,NCT03443973|NCT03444870,Volume change with gantenerumab: Impact of amyloid-related imaging abnormalities and amyloid removal.
+MED,42602524,update|wide,extension,,Comparison of double-blind and open-label decline rates in lecanemab and donanemab trials in Alzheimer's disease.
+MED,42605139,update,no_new_randomized_estimate,,Gantenerumab for Early Alzheimer's Disease: An Updated Systematic Review and Meta-Analysis.
+MED,42619623,update,no_new_randomized_estimate,,Anatomy of a Setback: A Taxonomy of Clinical Trial Failures in Alzheimer's Disease and Strategic Lessons for the Future.
+MED,42642841,update,observational,,APOE-guided lecanemab dosing dissociates ARIA-E from ARIA-H: The K-ROAD study.
+MED,42644303,update,secondary,NCT03367403|NCT04437511,Donanemab for early symptomatic AD in the UK-indicated population: safety and efficacy in those who are non-carriers or heterozygous for &lt;i&gt;APOE&lt;/i&gt; ε4.
+MED,42644414,update,no_new_randomized_estimate,,Estimating treatment effects in clinical studies of Alzheimer's disease: What are estimands and why do we need them?
+MED,42657501,update,secondary,,Dynamic imaging markers of incident microhemorrhages and superficial siderosis in the A4 study: A longitudinal person-interval analysis.
+MED,42661728,update,observational,,Real-world evidence for amyloid-targeted therapies: Lecanemab and donanemab.
+MED,42665238,update,no_new_randomized_estimate,,Clinical immunology lessons from failed α-Synuclein and Tau immunotherapies: A roadmap for combination strategies in Alzheimer's disease.
+MED,42676462,update,observational,,"Lecanemab in symptomatic PSEN1 p.Met233Val early-onset Alzheimer's disease: Neuroimaging safety, regional amyloid-PET dynamics, and longitudinal plasma biomarkers."
+MED,42684813,update,observational,,Real-World Challenges in the MRI Detection and Classification of Amyloid-Related Imaging Abnormalities.
+MED,42688139,update,no_new_randomized_estimate,,Anti-amyloid treatment in Alzheimer disease: updated implications for patients with cerebral amyloid angiopathy and other cerebrovascular conditions.
+MED,42708376,update,no_new_randomized_estimate,,Arterial spin labeling-derived cerebral blood flow as a translational biomarker and candidate surrogate endpoint for cognitive impairment.
+MED,42713877,update,no_new_randomized_estimate,,More efficient screening for preclinical Alzheimer's clinical trials using mixture of experts.
+MED,42716047,update,no_new_randomized_estimate,,Clinical pathways for cognitively unimpaired individuals with Alzheimer's disease neuropathological change.
+MED,42720909,update,no_new_randomized_estimate,,Amyloid-β PET Radioligands in Alzheimer's Disease: From Plaque Detection to Biomarker-Guided Patient Stratification and Therapeutic Monitoring.
+MED,42727484,update|wide,no_new_randomized_estimate,,The path to treating multiple-etiology dementia: Combining vascular risk control and disease-modifying neurodegenerative therapies.
+MED,42742914,update,no_new_randomized_estimate,,From Proof of Principle to Therapeutic Discipline: Strategies to Improve the Benefit/Risk Profile of Amyloid-Targeting Treatments for Alzheimer's Disease.
+MED,42750195,update,no_new_randomized_estimate,,Operationalizing Alzheimer's disease trials in the era of targeted therapies.
+MED,42750203,update,no_new_randomized_estimate,,Rethinking tau-targeted therapy in Alzheimer's disease: Toward a dual biomarker strategy.
+MED,42750750,update,observational,,Effective amyloid clearance with lecanemab in a female with Alzheimer's disease: A case report.
+MED,42764107,update,no_new_randomized_estimate,,Unlocking the blood-brain barrier: Can low-intensity focused ultrasound enable effective delivery of anti-amyloid and anti-tau antibodies in Alzheimer's disease?
+MED,42771742,update,no_new_randomized_estimate,,"Lecanemab (Leqembi): Indication: For the treatment of adult patients with a clinical diagnosis of mild cognitive impairment or mild dementia due to Alzheimer's disease (early Alzheimer's disease), who are apolipoprotein E epsilon 4 (ApoE epsilon 4) noncarriers or heterozygotes, and who have confirmed amyloid pathology: Reimbursement Recommendation"
+MED,42784125,update,no_new_randomized_estimate,,Anti-Amyloid Monoclonal Antibodies in Early Alzheimer Disease: Lecanemab and Donanemab.
+MED,42798750,update,observational,,Real-world implementation of lecanemab in Alzheimer's disease: A Japanese cohort.
+MED,42801246,update,no_new_randomized_estimate,,Alzheimer's Disease: From Molecular Pathogenesis to Disease-Modifying Therapies and Clinical Implementation in Aging Populations.
+MED,42803728,update,no_new_randomized_estimate,,"Efficacy and safety of aducanumab, lecanemab, and donanemab in Alzheimer's disease: A meta-analysis of randomized controlled trials."
+MED,42825842,update|wide,no_new_randomized_estimate,,"Incidence, severity, and associated risk factors for amyloid-related imaging abnormalities in anti-amyloid monoclonal antibody therapy for early Alzheimer's disease: a systematic review and meta-analysis."
+MED,42853396,update,no_new_randomized_estimate,,"[Anti-amyloid antibodies against Alzheimer's disease : Lecanemab and donanemab in practice-Clinical importance, patient selection and safety management]."
+MED,42854182,update|wide,secondary,NCT04437511,Clinical Meaningfulness of Donanemab in Early Symptomatic Alzheimer Disease: Data From the Randomized Phase 3 TRAILBLAZER-ALZ 2 Trial.
+MED,42865480,update,no_new_randomized_estimate,,Efficacy and safety of lecanemab monoclonal antibody in the treatment of mild to moderate Alzheimer's disease: a systematic review and meta-analysis.
+MED,42872652,update,observational,,Transitioning from Clinical Trial to Clinical Practice for Long-Term Lecanemab Treatment in Early Alzheimer's Disease: Perspectives from a Cohort Study from the Alzheimer's Research and Treatment Center.
+MED,42875639,update,no_new_randomized_estimate,,Targeting the P2X7 receptor in Alzheimer's disease: mechanistic insights and emerging therapeutic strategies.
+MED,42877383,update,observational,,Lecanemab real-world treatment outcomes from cohort study in early Alzheimer's disease.
+MED,42880054,update,no_new_randomized_estimate,,Updated Italian intersocietal recommendations for the appropriate use of anti-amyloid monoclonal antibodies in Alzheimer's disease.
+MED,42885677,update,no_new_randomized_estimate,,Immunoglobulin GM (γ marker) allotypes as potential genetic markers of efficacy of lecanemab therapy in Alzheimer's disease.
+MED,42887030,update,no_new_randomized_estimate,,Amyloid-β Immunotherapy in Alzheimer's Disease: Challenges and Opportunities.
+MED,42890205,update,observational,,"Safety of lecanemab in real-world patients with Alzheimer's disease: a prospective, observational case series supported by FAERS signal analysis."
+MED,42890315,update|wide,no_new_randomized_estimate,,Lecanemab-Monoclonal Antibodies for the Treatment of Early Alzheimer's Disease.
+MED,42898907,update,no_new_randomized_estimate,,Ethical challenges in the clinical translation of anti-amyloid monoclonal antibodies for Alzheimer's disease: a scoping review.
+MED,42907679,update,observational,,Real-world safety and efficacy of lecanemab in the treatment of Alzheimer's disease: a systematic review and meta-analysis.
+MED,42918974,update,no_new_randomized_estimate,,Gut-brain axis in Alzheimer's disease: neuroinflammatory mechanisms and immunopharmacological interventions.
+MED,42934592,update|wide,secondary,NCT02477800|NCT02484547,Spectrum of amyloid-related imaging abnormalities associated with aducanumab treatment: a case series report.
+MED,42968820,update,no_new_randomized_estimate,,"Language Impairment in Alzheimer's Disease: An Updated Narrative Review of Digital Assessment, Social Interventions, and Medical Treatment, 2016-2026."
+MED,42973348,update,no_new_randomized_estimate,,"AI-integrated Approaches in Alzheimer's Disease: Linking Molecular Pathways, Biomarkers, and Emerging Therapies."
+MED,42979167,update,no_new_randomized_estimate,,Emerging and Repurposed Immune System Modulators for Alzheimer's Disease.
+MED,42988979,update,no_new_randomized_estimate,,Amyloid PET is a cost-effective exam to monitor Donanemab treatment in Alzheimer's disease.
+MED,42992662,update,no_new_randomized_estimate,,Age-linked biological context shapes adaptive immunity in Alzheimer's disease.
+MED,42994417,update,no_new_randomized_estimate,,[Donanemab in Early Symptomatic Alzheimer's Disease: Navigating Divergent Evidence Standards Between Regulatory Approval and Added-Benefit Assessment (AMNOG)].
+MED,42994843,update,observational,,Neurological and systemic adverse event reporting patterns for lecanemab: A global WHO VigiAccess analysis.
+MED,42995156,update,no_new_randomized_estimate,,Lecanemab in Singapore: Appropriate use recommendations for early Alzheimer's disease.
+MED,43095077,update,observational,,Baseline CSF p-tau181/Aβ42 ratio is associated with ARIA risk in lecanemab patients.
+MED,43105079,update,no_new_randomized_estimate,,Bayesian reappraisal of favorable anti-amyloid trials in Alzheimer's disease: updating the cumulative evidence.
+MED,43114784,update,no_new_randomized_estimate,NCT03887455|NCT04437511,An estimate of cost-effectiveness of delayed Alzheimer disease progression with lecanemab and donanemab.
+MED,43126217,update,no_new_randomized_estimate,,Intermittent fasting as a therapeutic strategy for cognitive impairment: From molecular mechanisms to clinical applications.
+MED,43127839,update|pubmed,secondary,NCT05738486,Assessment of Donanemab Modified Titration for Alzheimer's Disease in Japanese Patients Using Pharmacokinetic/Pharmacodynamic Modeling and Simulation.
+MED,43136547,update,observational,,Abstract Supplement: Basic Science and Pathogenesis.
+MED,43136548,update,observational,,Abstract Supplement: Basic Science and Pathogenesis.
+MED,43136659,update,no_new_randomized_estimate,,Abstract Supplement: Basic Science and Pathogenesis.
+MED,43136807,update,no_new_randomized_estimate,,Abstract Supplement: Basic Science and Pathogenesis.
+MED,43137279,update,secondary,,Abstract Supplement: Basic Science and Pathogenesis.
+MED,43150900,update|wide|pubmed,secondary,NCT02624778|NCT03367403|NCT04437511|NCT04640077|NCT05738486,Donanemab exposure-response including TRAILBLAZER-ALZ 6 and long-term off-treatment data from TRAILBLAZER-ALZ 2.
+MED,43169424,update,no_new_randomized_estimate,,"Alzheimer's disease: recent advances in pathophysiology, biomarkers, diagnosis, and therapeutics-challenges for clinical translation."
+PMC,PMC12725387,update|wide,protocol,,"A Phase 3 Clinical Protocol: Placebo‐Controlled, Double‐Blind, Parallel‐Group to Study the Safety and Efficacy of NA‐831 in Combination with Donanemab in Subjects with Early Alzheimer's Disease"
+PMC,PMC12739673,update,protocol,NCT06335173,ALTITUDE‐AD: Cost Savings Using a pTau217 Screening Assay in an Ongoing Phase 2 Study of Sabirnetug in Early Alzheimer's Disease
+PMC,PMC12739676,update|wide,mechanistic,NCT06199037,"A randomized, double‐blind, placebo‐controlled phase 2 study of SHR‐1707, an anti‐amyloid‐β antibody, in patients with mild cognitive impairment and mild Alzheimer's disease"
+PMC,PMC12739811,update,observational,,Transitioning from Clinical Trial to Clinical Practice for Long‐Term Lecanemab Treatment in Early Alzheimer’s Disease: Perspectives from an Alzheimer’s Disease Treatment Center
+PMC,PMC12741723,update,protocol,NCT07169578|NCT07170150,TRONTIER 1 and TRONTIER 2: Pivotal trials of trontinemab in early symptomatic Alzheimer’s disease
+PMC,PMC12741874,update,no_new_randomized_estimate,,Non‐inferior screen fail rate for persons under the age of 65 in an anti‐amyloid monoclonal antibody clinical trial on Alzheimer’s Disease
+PPR,PPR1064427,update,no_new_randomized_estimate,,"Multi-organ AI Endophenotypes Chart the Heterogeneity of Pan-disease in the Brain, Eye, and Heart"
+PPR,PPR1068441,update,no_new_randomized_estimate,,Medial temporal lobe Tau-Neurodegeneration  <i>mismatch</i>  from MRI and plasma biomarkers identifies vulnerable and resilient phenotypes with AD
+PPR,PPR1083358,update,prevention_or_genetic,,Tau-Connectome Subtypes and Solanezumab Response in Preclinical Alzheimer’s Disease
+PPR,PPR1101988,update,no_new_randomized_estimate,,"Scalable Markers for Early Cognitive Decline: Plasma p-tau217, Subjective Cognitive Concerns, and Digital Testing: Results from the A4/LEARN studies"
+PPR,PPR1110023,update,no_new_randomized_estimate,,Nanobody Therapeutics in Alzheimer’s Disease: From Molecular Mechanisms to Translational Approaches
+PPR,PPR1115068,update,no_new_randomized_estimate,,ScFv-h3D6 Prevents Bapineuzumab-Induced Hemorrhagic Events in the APP23 Mouse Model of Alzheimer’s Disease
+PPR,PPR1133866,update,no_new_randomized_estimate,,FDA-Approved Passive Immunization Treatments Against Aβ in Alzheimer’s Disease: Where Are We Now?
+PPR,PPR1138690,update,other_target,,Precision Medicine Treatment of Alzheimer’s Disease: Successful Randomized Controlled Trial
+PPR,PPR1139470,update,no_new_randomized_estimate,,A Biophysical Framework for Neurodegeneration: Prioritizing Protein Homeostasis Over Aggregate Toxicity
+PPR,PPR1175298,update,other_target,,Tracking of Neuroinflammation Dynamics During Combined Anti-β-Amyloid Therapy (AAT) and Immunomodulation in a Preclinical Alzheimer’s Disease Model
+PPR,PPR1297234,update,no_new_randomized_estimate,,Effectiveness of Modern Diagnostic and Therapeutic Interventions for Major Neurological Disorders: A Systematic Literature Review
+PPR,PPR1303555,update,no_new_randomized_estimate,,Quantitative Systems Pharmacology Analysis of Amyloid Aggregation and Hippocampal Atrophy Trajectories in Alzheimer’s Disease by APOE4 Genotype and Valiltramiprosate/ALZ-801 Treatment
+PPR,PPR1331788,update|wide,secondary,,APOE ε4 Carrier Status and Cognitive Decline in Mild-to-Moderate Alzheimer’s Disease: A Linear Mixed-Effects Analysis of the Placebo Arm of EXPEDITION 1
+PPR,PPR1331811,update,prevention_or_genetic,,Gantenerumab reduces brain amyloid-β proteoforms: Biochemical evaluation in dominantly inherited Alzheimer disease
+PPR,PPR1335230,update,observational,,When Is Amyloid Really Cleared? Substantial Discordance Between Centiloid Quantitation and Visual Reads of Amyloid PET after Amyloid-Targeting Therapy
+PPR,PPR1369725,update|wide,observational,,Real-World Incidence of Amyloid-Related Imaging Abnormalities Associated with Lecanemab: A Systematic Review and Meta-Analysis
+PPR,PPR1375355,update,secondary,,Missing Outcomes and Treatment Effect Estimates in the A4 Study of Solanezumab
+PPR,PPR1384977,update,no_new_randomized_estimate,,Physiological Factors and Agreement Between Plasma Alzheimer Disease Biomarker Assays: A Within-Sample Comparison Across Six Platforms
+MED,19923550,wide|pubmed,mixed_severity,NCT00112073,A phase 2 multiple ascending dose trial of bapineuzumab in mild to moderate Alzheimer disease.
+MED,20189881,wide|pubmed,mixed_severity,,"11C-PiB PET assessment of change in fibrillar amyloid-beta load in patients with Alzheimer's disease treated with bapineuzumab: a phase 2, double-blind, placebo-controlled, ascending-dose study."
+MED,20505438,wide|pubmed,early_phase,,A single ascending dose study of bapineuzumab in patients with Alzheimer disease.
+MED,21784350,wide|pubmed,secondary,,Prevalence of asymptomatic vasogenic edema in pretreatment Alzheimer's disease study cohorts from phase 3 trials of semagacestat and solanezumab.
+MED,21987394,wide|pubmed,secondary,,Mechanism of amyloid removal in patients with Alzheimer disease treated with gantenerumab.
+MED,22473769,wide|pubmed,secondary,NCT00112073,Effect of immunotherapy with bapineuzumab on cerebrospinal fluid biomarker levels in patients with mild to moderate Alzheimer disease.
+MED,22672770,wide|pubmed,mixed_severity,NCT00329082,Safety and biomarker effects of solanezumab in patients with Alzheimer's disease.
+MED,22787053,wide|pubmed,other_target,,An effector-reduced anti-β-amyloid (Aβ) antibody with unique aβ binding properties promotes neuroprotection and glial engulfment of Aβ.
+MED,23085451,wide,no_new_randomized_estimate,,Pathogenesis and disease-modifying therapy in Alzheimer's disease: the flat line of progress.
+MED,23334069,wide|pubmed,early_phase,,Safety and pharmacology of ponezumab (PF-04360365) after a single 10-minute intravenous infusion in subjects with mild to moderate Alzheimer disease.
+MED,23334070,wide|pubmed,early_phase,,"Safety and pharmacology of a single intravenous dose of ponezumab in subjects with mild-to-moderate Alzheimer disease: a phase I, randomized, placebo-controlled, double-blind, dose-escalation study."
+MED,24450890,wide|pubmed,frozen,NCT00904683|NCT00905372,Phase 3 trials of solanezumab for mild-to-moderate Alzheimer's disease.
+MED,24450891,wide|pubmed,frozen,NCT00574132|NCT00575055,Two phase 3 trials of bapineuzumab in mild-to-moderate Alzheimer's disease.
+MED,25125457,wide|pubmed,secondary,,Cognitive and functional decline and their relationship in patients with mild Alzheimer's dementia.
+MED,25187399,wide|pubmed,secondary,,Confirmatory population pharmacokinetic analysis for bapineuzumab phase 3 studies in patients with mild to moderate Alzheimer's disease.
+MED,25669746,wide,secondary,,"Amyloid-related imaging abnormalities-haemosiderin (ARIA-H) in patients with Alzheimer's disease treated with bapineuzumab: a historical, prospective secondary analysis."
+MED,25781335,wide,secondary,,A novel approach to delayed-start analyses for demonstrating disease-modifying effects in Alzheimer's disease.
+MED,25789616,wide|pubmed,early_phase,,"First administration of the Fc-attenuated anti-β amyloid antibody GSK933776 to patients with mild Alzheimer's disease: a randomized, placebo-controlled study."
+MED,26044070,wide|pubmed,early_phase,,Safety and pharmacokinetics of bapineuzumab in a single ascending-dose study in Japanese patients with mild to moderate Alzheimer's disease.
+MED,26208959,wide|pubmed,secondary,NCT00574132|NCT00575055,Amyloid-β 11C-PiB-PET imaging results from 2 randomized bapineuzumab phase 3 AD trials.
+MED,26238576,wide|pubmed,frozen,NCT00904683|NCT00905372,Phase 3 solanezumab trials: Secondary outcomes in mild Alzheimer's disease patients.
+MED,26402769,wide|pubmed,secondary,,Cognitive Impairment Precedes and Predicts Functional Impairment in Mild Alzheimer's Disease.
+MED,26639957,wide|pubmed,secondary,,Changes in Brain Volume with Bapineuzumab in Mild to Moderate Alzheimer's Disease.
+MED,26925577,wide|pubmed,early_phase,,First-In-Human safety and long-term exposure data for AAB-003 (PF-05236812) and biomarkers after intravenous infusions of escalating doses in patients with mild to moderate Alzheimer's disease.
+MED,27048170,wide|pubmed,early_phase,,Safety and tolerability of BAN2401--a clinical study in Alzheimer's disease with a protofibril selective Aβ antibody.
+MED,27163805,wide|pubmed,secondary,,Biomarker Exposure-Response Analysis in Mild-To-Moderate Alzheimer's Disease Trials of Bapineuzumab.
+MED,27176461,wide|pubmed,frozen,NCT00667810|NCT00676143,"Bapineuzumab for mild to moderate Alzheimer's disease in two global, randomized, phase 3 trials."
+MED,27223100,wide,no_new_randomized_estimate,,Analysis of recent failures of disease modifying therapies in Alzheimer's disease suggesting a new methodology for future studies.
+MED,27239538,wide,secondary,,Amyloid-related imaging abnormalities from trials of solanezumab for Alzheimer's disease.
+MED,27334799,wide|pubmed,extension,,Long-term safety and tolerability of bapineuzumab in patients with Alzheimer's disease in two phase 3 extension studies.
+MED,27589523,wide|pubmed,mixed_severity,,"A Phase II, Randomized, Double-Blind, Placebo-Controlled Study of Safety, Pharmacokinetics, and Biomarker Results of Subcutaneous Bapineuzumab in Patients with mild to moderate Alzheimer's disease."
+MED,28269765,wide|pubmed,secondary,,Central Review of Amyloid-Related Imaging Abnormalities in Two Phase III Clinical Trials of Bapineuzumab in Mild-To-Moderate Alzheimer's Disease Patients.
+MED,28365320,wide|pubmed,secondary,,Use of white matter reference regions for detection of change in florbetapir positron emission tomography from completed phase 3 solanezumab trials.
+MED,28593105,wide,other_target,,"Photobiomodulation with Near Infrared Light Helmet in a Pilot, Placebo Controlled Clinical Trial in Dementia Patients Testing Memory and Cognition."
+MED,28956123,wide|pubmed,secondary,,The value of subtraction MRI in detection of amyloid-related imaging abnormalities with oedema or effusion in Alzheimer's patients: An interobserver study.
+MED,29067290,wide,protocol,,"Design of a Bayesian adaptive phase 2 proof-of-concept trial for BAN2401, a putative disease-modifying monoclonal antibody for the treatment of Alzheimer's disease."
+MED,29067304,wide,early_phase,,"First-in-human, double-blind, placebo-controlled, single-dose escalation study of aducanumab (BIIB037) in mild-to-moderate Alzheimer's disease."
+MED,29067345,wide,mixed_severity,NCT00945672,Ponezumab in mild-to-moderate Alzheimer's disease: Randomized phase II PET-PIB study.
+MED,29205252,wide,secondary,,Correlation between Cognition and Function across the Spectrum of Alzheimer's Disease.
+MED,29221491,wide|pubmed,frozen,NCT01224106,A phase III randomized trial of gantenerumab in prodromal Alzheimer's disease.
+MED,29365294,wide|pubmed,frozen,NCT01900665,Trial of Solanezumab for Mild Dementia Due to Alzheimer's Disease.
+MED,29405226,wide|pubmed,secondary,NCT01900665,Delayed-Start Analyses in the Phase 3 Solanezumab EXPEDITION3 Study in Mild Alzheimer's Disease.
+MED,29429971,wide|pubmed,secondary,,Biomarker pattern of ARIA-E participants in phase 3 randomized clinical trials with bapineuzumab.
+MED,29616706,wide|pubmed,secondary,NCT01900665,The Integrated Alzheimer's Disease Rating Scale (iADRS) Findings from the EXPEDITION3 Trial.
+MED,29695589,wide|pubmed,mixed_severity,NCT01343966,ABBY: A phase 2 randomized trial of crenezumab in mild to moderate Alzheimer disease.
+MED,29777003,wide|pubmed,secondary,NCT01677572,Impact of Reference and Target Region Selection on Amyloid PET SUV Ratios in the Phase 1b PRIME Study of Aducanumab.
+MED,29854935,wide,secondary,,Alzheimer's disease assessment scale-cognitive 11-item progression model in mild-to-moderate Alzheimer's disease trials of bapineuzumab.
+MED,29914022,wide|pubmed,extension,,"Long-Term Follow Up of Patients with Mild-to-Moderate Alzheimer's Disease Treated with Bapineuzumab in a Phase III, Open-Label, Extension Study."
+MED,29920980,wide|pubmed,early_phase,,"Pharmacokinetics, Pharmacodynamics, and Safety of Subcutaneous Bapineuzumab: A Single-Ascending-Dose Study in Patients With Mild to Moderate Alzheimer Disease."
+MED,29955659,wide,prevention_or_genetic,,"The Alzheimer's Prevention Initiative Autosomal-Dominant Alzheimer's Disease Trial: A study of crenezumab versus placebo in preclinical <i>PSEN1</i> E280A mutation carriers to evaluate efficacy and safety in the treatment of autosomal-dominant Alzheimer's disease, including a placebo-treated noncarrier cohort."
+MED,29972211,wide,secondary,,Analysis of the Relationship of Cognitive Impairment and Functional Impairment in Mild Alzheimer's Disease in EXPEDITION 3.
+MED,30129411,wide|pubmed,extension,,"Long-Term Safety and Efficacy of Bapineuzumab in Patients with Mild-to-Moderate Alzheimer's Disease: A Phase 2, Open-Label Extension Study."
+MED,30231896,wide|pubmed,mixed_severity,NCT01397578,"Amyloid positron emission tomography and cerebrospinal fluid results from a crenezumab anti-amyloid-beta antibody double-blind, placebo-controlled, randomized phase II study in mild-to-moderate Alzheimer's disease (BLAZE)."
+MED,30261916,wide,secondary,,Correction to: A phase III randomized trial of gantenerumab in prodromal Alzheimer's disease.
+MED,30277096,wide,other_target,,BACE inhibitors in clinical development for the treatment of Alzheimer's disease.
+MED,30412493,wide,secondary,NCT00574132|NCT00575055,Clinical Evaluation of Amyloid-Related Imaging Abnormalities in Bapineuzumab Phase III Studies.
+MED,30741684,wide|pubmed,early_phase,,"Pharmacokinetics and Pharmacodynamics of LY2599666, a PEG-Linked Antigen Binding Fragment that Targets Soluble Monomer Amyloid-β."
+MED,31168802,wide|pubmed,secondary,NCT01343966|NCT01397578,Target engagement in an alzheimer trial: Crenezumab lowers amyloid β oligomers in cerebrospinal fluid.
+MED,31388559,wide,secondary,NCT01900665,Magnetic resonance imaging measures of brain atrophy from the EXPEDITION3 trial in mild Alzheimer's disease.
+MED,31831056,wide,extension,NCT01224106|NCT02051608,Gantenerumab reduces amyloid-β plaques in patients with prodromal to moderate Alzheimer's disease: a PET substudy interim analysis.
+MED,31883703,wide|pubmed,early_phase,,"A Phase I Study to Assess the Effect of Speed of Injection on Pain, Tolerability, and Pharmacokinetics After High-volume Subcutaneous Administration of Gantenerumab in Healthy Volunteers."
+MED,31969177,wide|pubmed,secondary,NCT01343966|NCT01397578|NCT02353598,Pharmacokinetics and pharmacodynamic effect of crenezumab on plasma and cerebrospinal fluid beta-amyloid in patients with mild-to-moderate Alzheimer's disease.
+MED,32040044,wide,no_new_randomized_estimate,,Passive antiamyloid immunotherapy for Alzheimer's disease.
+MED,32255562,wide,no_new_randomized_estimate,,Learning from amyloid trials in Alzheimer's disease. A virtual patient analysis using a quantitative systems pharmacology approach.
+MED,32568196,wide|pubmed,early_phase,NCT02353598,"Safety, Tolerability, and Pharmacokinetics of Crenezumab in Patients with Mild-to-Moderate Alzheimer's Disease Treated with Escalating Doses for up to 133 Weeks."
+MED,32772738,wide,no_new_randomized_estimate,,Anti-amyloid-β protein agents for the treatment of Alzheimer's disease: an update on emerging drugs.
+MED,33336218,wide|pubmed,extension,,Thirty-Six-Month Amyloid Positron Emission Tomography Results Show Continued Reduction in Amyloid Burden with Subcutaneous Gantenerumab.
+MED,33614890,wide,early_phase,NCT01837641,Donanemab (LY3002813) dose-escalation study in Alzheimer's disease.
+MED,33720637,wide|pubmed,placebo_core,NCT03367403,Donanemab in Early Alzheimer's Disease.
+MED,33831607,wide,no_new_randomized_estimate,,Effects of monoclonal antibodies against amyloid-β on clinical and biomarker outcomes and adverse event risks: A systematic review and meta-analysis of phase III RCTs in Alzheimer's disease.
+MED,33865446,wide|pubmed,placebo_core,NCT01767311,"A randomized, double-blind, phase 2b proof-of-concept clinical trial in early Alzheimer's disease with lecanemab, an anti-Aβ protofibril antibody."
+MED,34155411,wide|pubmed,prevention_or_genetic,NCT01760005,A trial of gantenerumab or solanezumab in dominantly inherited Alzheimer's disease.
+MED,34347883,wide|pubmed,early_phase,,"Safety, Tolerability, and Pharmacokinetics of High-Volume Subcutaneous Crenezumab, With and Without Recombinant Human Hyaluronidase in Healthy Volunteers."
+MED,34585215,wide|pubmed,early_phase,NCT02624778,Donanemab (LY3002813) Phase 1b Study in Alzheimer's Disease: Rapid and Sustained Reduction of Brain Amyloid Measured by Florbetapir F18 Imaging.
+MED,34807243,wide|pubmed,secondary,NCT02484547|NCT02477800,Amyloid-Related Imaging Abnormalities in 2 Phase 3 Studies Evaluating Aducanumab in Patients With Early Alzheimer Disease.
+MED,34842189,wide,no_new_randomized_estimate,,Anti-Inflammatory Agents: An Approach to Prevent Cognitive Decline in Alzheimer's Disease.
+MED,35129210,wide|pubmed,no_new_randomized_estimate,,Public opinion regarding U.S. Food and Drug Administration approval of aducanumab and potential policy responses: A nationally representative survey.
+MED,35197360,wide,no_new_randomized_estimate,,Aducanumab Use in Symptomatic Alzheimer Disease Evidence in Focus [RETIRED]: A Report of the AAN Guidelines Subcommittee.
+MED,35310531,wide,no_new_randomized_estimate,,Application of predictive models in boosting power of Alzheimer's disease clinical trials: A post hoc analysis of phase 3 solanezumab trials.
+MED,35344024,wide,no_new_randomized_estimate,,Cost-effectiveness of Aducanumab and Donanemab for Early Alzheimer Disease in the US.
+MED,35542991,wide|pubmed,frozen,NCT02484547|NCT02477800,Two Randomized Phase 3 Studies of Aducanumab in Early Alzheimer's Disease.
+MED,35557606,wide,protocol,,ACU193: An Immunotherapeutic Poised to Test the Amyloid β Oligomer Hypothesis of Alzheimer's Disease.
+MED,35581440,wide,secondary,,Alzheimer disease neuropathology in a patient previously treated with aducanumab.
+MED,35588964,wide,no_new_randomized_estimate,,Treatment effects on event-related EEG potentials and oscillations in Alzheimer's disease.
+MED,35598024,wide,secondary,NCT01767311,"Correction to: A randomized, double-blind, phase 2b proof-of-concept clinical trial in early Alzheimer's disease with lecanemab, an anti-Aβ protofibril antibody."
+MED,35696185,wide|pubmed,other_target,,Safety and Efficacy of Semorinemab in Individuals With Prodromal to Mild Alzheimer Disease: A Randomized Clinical Trial.
+MED,35841240,wide,no_new_randomized_estimate,,The Future of AD Clinical Trials with the Advent of Anti-Amyloid Therapies: An CTAD Task Force Report.
+MED,35879846,wide,no_new_randomized_estimate,,"Aducanumab for Alzheimer's Disease: Summarized Data From EMERGE, ENGAGE, and PRIME Studies."
+MED,35971310,wide,prevention_or_genetic,,The AHEAD 3-45 Study: Design of a prevention trial for Alzheimer's disease.
+MED,36038268,wide,secondary,,Incidence of Amyloid-Related Imaging Abnormalities in Patients With Alzheimer Disease Treated With Anti-β-Amyloid Immunotherapy: A Meta-analysis.
+MED,36094645,wide|pubmed,secondary,NCT03367403,Association of Amyloid Reduction After Donanemab Treatment With Tau Pathology and Clinical Outcomes: The TRAILBLAZER-ALZ Randomized Clinical Trial.
+MED,36121669,wide|pubmed,frozen,NCT02670083|NCT03114657,Evaluating the Safety and Efficacy of Crenezumab vs Placebo in Adults With Early Alzheimer Disease: Two Phase 3 Randomized Placebo-Controlled Trials.
+MED,36184326,wide,no_new_randomized_estimate,,"High-clearance anti-amyloid immunotherapies in Alzheimer's disease. Part 1: Meta-analysis and review of efficacy and safety data, and medico-economical aspects."
+MED,36251300,wide|pubmed,secondary,NCT03367403,Association of Donanemab Treatment With Exploratory Plasma Biomarkers in Early Symptomatic Alzheimer Disease: A Secondary Analysis of the TRAILBLAZER-ALZ Randomized Clinical Trial.
+MED,36449413,wide|pubmed,frozen,NCT03887455,Lecanemab in Early Alzheimer's Disease.
+MED,36482412,wide|pubmed,secondary,NCT01767311,Consistency of efficacy results across various clinical measures and statistical methods in the lecanemab phase 2 trial of early Alzheimer's disease.
+MED,36544184,wide|pubmed,secondary,NCT01767311,"Lecanemab in patients with early Alzheimer's disease: detailed results on biomarker, cognitive, and clinical effects from the randomized and open-label extension of the phase 2 proof-of-concept study."
+MED,36600109,wide|pubmed,secondary,NCT01767311,Characterization of exposure-Clinical Dementia Rating-Sum of Boxes relationship in subjects with early Alzheimer's disease from the aducanumab Phase 3 trials.
+MED,36641606,wide,no_new_randomized_estimate,,"ACU193, a Monoclonal Antibody that Selectively Binds Soluble Aß Oligomers: Development Rationale, Phase 1 Trial Design, and Clinical Development Plan."
+MED,36730056,wide,other_target,,"Tilavonemab in early Alzheimer's disease: results from a phase 2, randomized, double-blind study."
+MED,36795603,wide|pubmed,secondary,NCT02477800|NCT02484547,CSF biomarker concordance with amyloid PET in Phase 3 studies of aducanumab.
+MED,36805552,wide|pubmed,secondary,,"Donanemab Population Pharmacokinetics, Amyloid Plaque Reduction, and Safety in Participants with Alzheimer's Disease."
+MED,36891463,wide,secondary,NCT03367403,Meaningful Clinical Changes in Alzheimer Disease Measured With the iADRS and Illustrated Using the Donanemab TRAILBLAZER-ALZ Study Findings.
+MED,36946443,wide|pubmed,secondary,NCT02484547|NCT02477800,Investigating Partially Discordant Results in Phase 3 Studies of Aducanumab.
+MED,36946448,wide|pubmed,secondary,NCT01343966|NCT01397578,Longitudinal Exposure-Response Modeling of Multiple Indicators of Alzheimer's Disease Progression.
+MED,36946603,wide,no_new_randomized_estimate,,Targeting amyloid β in Alzheimer's disease: Meta-analysis of low-dose solanezumab in Alzheimer's disease with mild dementia studies.
+MED,36949897,wide,secondary,NCT01767311,ARIA in patients treated with lecanemab (BAN2401) in a phase 2 study in early Alzheimer's disease.
+MED,37009976,wide,no_new_randomized_estimate,,A Path to Improved Alzheimer's Care: Simulating Long-Term Health Outcomes of Lecanemab in Early Alzheimer's Disease from the CLARITY AD Trial.
+MED,37017737,wide|pubmed,prevention_or_genetic,NCT01760005,Longitudinal head-to-head comparison of &lt;sup&gt;11&lt;/sup&gt;C-PiB and &lt;sup&gt;18&lt;/sup&gt;F-florbetapir PET in a Phase 2/3 clinical trial of anti-amyloid-β monoclonal antibodies in dominantly inherited Alzheimer's disease.
+MED,37040116,wide|pubmed,secondary,NCT01767311,Lecanemab for Patients With Early Alzheimer Disease: Bayesian Analysis of a Phase 2b Dose-Finding Randomized Clinical Trial.
+MED,37226162,wide,no_new_randomized_estimate,,Avoiding future controversies in the Alzheimer's disease space through understanding the aducanumab data and FDA review.
+MED,37295957,wide|pubmed,no_new_randomized_estimate,,Implications of the Approval of Lecanemab for Alzheimer Disease Patient Care: Incremental Step or Paradigm Shift?
+MED,37392597,wide|pubmed,other_target,,"Safety, tolerability, immunogenicity, and efficacy of UB-311 in participants with mild Alzheimer's disease: a randomised, double-blind, placebo-controlled, phase 2a study."
+MED,37414156,wide,no_new_randomized_estimate,,Passive Alzheimer's immunotherapy: A promising or uncertain option?
+MED,37423541,wide,no_new_randomized_estimate,,Efficacy and safety of anti-amyloid-β monoclonal antibodies in current Alzheimer's disease phase III clinical trials: A systematic review and interactive web app-based meta-analysis.
+MED,37458272,wide|pubmed,prevention_or_genetic,NCT02008357,Trial of Solanezumab in Preclinical Alzheimer's Disease.
+MED,37459141,wide,frozen,NCT04437511,Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-ALZ 2 Randomized Clinical Trial.
+MED,37638445,wide|pubmed,no_new_randomized_estimate,,Unleashing the Power of Bayesian Re-Analysis: Enhancing Insights into Lecanemab (Clarity AD) Phase III Trial Through Informed t-Test.
+MED,37830926,wide,secondary,,"Eligibility Rates among Racially and Ethnically Diverse US Participants in Phase 2 and Phase 3 Placebo-Controlled, Double-Blind, Randomized Trials of Lecanemab and Elenbecestat in Early Alzheimer Disease."
+MED,37874099,wide|pubmed,secondary,NCT03887455,"Lecanemab Clarity AD: Quality-of-Life Results from a Randomized, Double-Blind Phase 3 Trial in Early Alzheimer's Disease."
+MED,37902139,wide,no_new_randomized_estimate,,Novel anti-amyloid-beta (Aβ) monoclonal antibody lecanemab for Alzheimer's disease: A systematic review.
+MED,37966285,wide|pubmed,frozen,NCT03444870|NCT03443973,Two Phase 3 Trials of Gantenerumab in Early Alzheimer's Disease.
+MED,38086820,wide,no_new_randomized_estimate,,Fatal iatrogenic cerebral β-amyloid-related arteritis in a woman treated with lecanemab for Alzheimer's disease.
+MED,38095619,wide,no_new_randomized_estimate,,Lecanemab: A Humanized Monoclonal Antibody for the Treatment of Early Alzheimer Disease.
+MED,38253509,wide,no_new_randomized_estimate,,Clinically Important Benefits and Harms of Monoclonal Antibodies Targeting Amyloid for the Treatment of Alzheimer Disease: A Systematic Review and Meta-Analysis.
+MED,38365811,wide,no_new_randomized_estimate,,"The search for clarity regarding ""clinically meaningful outcomes"" in Alzheimer disease clinical trials: CLARITY-AD and Beyond."
+MED,38380503,wide,secondary,,Potential impact of unblinding on observed treatment effects in Alzheimer's disease trials.
+MED,38389855,wide,no_new_randomized_estimate,,"Bayesian meta-analysis of phase 3 results of aducanumab, lecanemab, donanemab, and high-dose gantenerumab in prodromal and mild Alzheimer's disease."
+MED,38411409,wide,no_new_randomized_estimate,,Monoclonal antibodies for treating early Alzheimer disease-a commentary on recent 'positive' trials.
+MED,38567735,wide|pubmed,extension,NCT01677572,Results from the long-term extension of PRIME: A randomized Phase 1b trial of aducanumab.
+MED,38581616,wide,secondary,NCT04437511,Donanemab in Japanese Patients with Early Alzheimer's Disease: Subpopulation Analysis of the TRAILBLAZER-ALZ 2 Randomized Trial.
+MED,38683602,wide|pubmed,prevention_or_genetic,NCT04623242,Downstream Biomarker Effects of Gantenerumab or Solanezumab in Dominantly Inherited Alzheimer Disease: The DIAN-TU-001 Randomized Clinical Trial.
+MED,38692883,wide,no_new_randomized_estimate,,"[Mechanism of action and clinical trial results of Lecanemab (Leqembi<sup>®</sup> 200 ‍mg, 500 ‍mg for Intravenous Infusion), a novel treatment for Alzheimer's disease]."
+MED,38706270,wide|pubmed,secondary,,"At-Home Administration of Gantenerumab by Care Partners to People with Early Alzheimer's Disease: Feasibility, Safety and Pharmacodynamic Impact."
+MED,38730496,wide|pubmed,secondary,NCT03887455,Updated safety results from phase 3 lecanemab study in early Alzheimer's disease.
+MED,38779110,wide,no_new_randomized_estimate,,Lecanemab: A Second in Class Therapy for the Management of Early Alzheimer's Disease.
+MED,38993656,wide,no_new_randomized_estimate,,The Black Book of Psychotropic Dosing and Monitoring.
+MED,39044488,wide|pubmed,secondary,,Amyloid and Tau Prediction of Cognitive and Functional Decline in Unimpaired Older Individuals: Longitudinal Data from the A4 and LEARN Studies.
+MED,39044489,wide|pubmed,secondary,,Characterizing Clinical Progression in Cognitively Unimpaired Older Individuals with Brain Amyloid: Results from the A4 Study.
+MED,39044492,wide|pubmed,secondary,,Longitudinal Trajectories of the Cognitive Function Index in the A4 Study.
+MED,39044493,wide|pubmed,secondary,,Change in Digital Cognitive Test Performance between Solanezumab and Placebo Groups in Preclinical Alzheimer's Disease: Secondary Analyses from the A4 Study.
+MED,39044495,wide|pubmed,secondary,,Greater White Matter Hyperintensity Volume Is Associated with the Number of Microhemorrhages in Preclinical Alzheimer's Disease.
+MED,39044530,wide,secondary,NCT02484547|NCT02477800,Letter to the Editor: Update to: Two Randomized Phase 3 Studies of Aducanumab in Early Alzheimer's Disease.
+MED,39144121,wide,other_target,,APOLLOE4 Phase 3 study of oral ALZ-801/valiltramiprosate in &lt;i&gt;APOE&lt;/i&gt; ε4/ε4 homozygotes with early Alzheimer's disease: Trial design and baseline characteristics.
+MED,39177596,wide|pubmed,extension,NCT01224106|NCT02051608,"Long-Term Safety of Gantenerumab in Participants with Alzheimer's Disease: A Phase III, Double-Blind, and Open-Label Extension Study (Marguerite RoAD)."
+MED,39207112,wide,secondary,,Population pharmacokinetics and exposure-response analyses of safety (ARIA-E and isolated ARIA-H) of lecanemab in subjects with early Alzheimer's disease.
+MED,39331581,wide,no_new_randomized_estimate,,"Do beta-amyloid-targeted interventions improve cognition, physical functioning, and overt behaviour of Alzheimer's Disease (AD) patients: Protocol for meta-analysis of Phase 3 clinical trials both completed and terminated."
+MED,39350371,wide|pubmed,secondary,NCT02484547|NCT02477800,"Japanese Subgroup Analyses from EMERGE and ENGAGE, Phase 3 Clinical Trials of Aducanumab in Patients with Early Alzheimer's Disease."
+MED,39556389,wide|pubmed,secondary,,Amyloid-Related Imaging Abnormalities (ARIA) in Clinical Trials of Gantenerumab in Early Alzheimer Disease.
+MED,39686620,wide|pubmed,extension,NCT01224106,"Long-term safety of gantenerumab in participants with Alzheimer's disease: A phase III, open-label extension study (SCarlet RoAD)."
+MED,39717349,wide,no_new_randomized_estimate,,Therapeutic agents for Alzheimer's disease: a critical appraisal.
+MED,39761671,wide,secondary,,Lecanemab-Associated Amyloid-β Protofibril in Cerebrospinal Fluid Correlates with Biomarkers of Neurodegeneration in Alzheimer's Disease.
+MED,39800458,wide|pubmed,early_phase,NCT04931459,"INTERCEPT-AD, a phase 1 study of intravenous sabirnetug in participants with mild cognitive impairment or mild dementia due to Alzheimer's disease."
+MED,39810384,wide,no_new_randomized_estimate,,The Missing Link in Antiamyloid Therapy.
+MED,39887549,wide,secondary,NCT03887455,The higher benefit of lecanemab in males compared to females in CLARITY AD is probably due to a real sex effect.
+MED,39908579,wide,no_new_randomized_estimate,,Successes and failures: the latest advances in the clinical development of amyloid-β-targeting monoclonal antibodies for treating Alzheimer's disease.
+MED,39955261,wide|pubmed,early_phase,NCT04931459,"Biofluid biomarker changes following treatment with sabirnetug (ACU193) in INTERCEPT-AD, a phase 1 trial in early Alzheimer's disease."
+MED,39998021,wide,no_new_randomized_estimate,,Targeting Amyloid Pathology in Early Alzheimer's: The Promise of Donanemab-Azbt.
+MED,40042496,wide,secondary,,Predicted natural progression as an Alzheimer's prognostic covariate improves the precision of lecanemab efficacy assessments and clinical trial efficiency.
+MED,40063015,wide|pubmed,secondary,NCT03367403|NCT04437511,Amyloid-Related Imaging Abnormalities With Donanemab in Early Symptomatic Alzheimer Disease: Secondary Analysis of the TRAILBLAZER-ALZ and ALZ 2 Randomized Clinical Trials.
+MED,40120616,wide|pubmed,prevention_or_genetic,NCT01760005,"Safety and efficacy of long-term gantenerumab treatment in dominantly inherited Alzheimer's disease: an open-label extension of the phase 2/3 multicentre, randomised, double-blind, placebo-controlled platform DIAN-TU trial."
+MED,40163534,wide,no_new_randomized_estimate,,Efficacy and safety of passive immunotherapies targeting amyloid beta in Alzheimer's disease: A systematic review and meta-analysis.
+MED,40172303,wide|pubmed,active_comparator,NCT05738486,Modified titration of donanemab reduces ARIA risk and maintains amyloid reduction.
+MED,40189473,wide|pubmed,secondary,NCT03887455,Clarity AD: Asian regional analysis of a phase III trial of lecanemab in early Alzheimer's disease.
+MED,40232258,wide,no_new_randomized_estimate,,Exploring the efficacy and safety of lecanemab in the management of early Alzheimer's disease: A systematic review of clinical evidence.
+MED,40302041,wide|pubmed,secondary,NCT03443973|NCT03444870,Japanese participant data from three gantenerumab trials in early Alzheimer's disease.
+MED,40314575,wide,no_new_randomized_estimate,,Uncertainties in anti-amyloid monoclonal antibody therapy for Alzheimer's disease: the challenges ahead.
+MED,40377397,wide|pubmed,early_phase,,"Safety, Tolerability, and Pharmacokinetics of Donanemab in Healthy Chinese Participants: A Phase 1, Randomized, Double-Blind, Placebo-Controlled Study."
+MED,40390253,wide|pubmed,active_comparator,NCT05108922,"TRAILBLAZER-ALZ 4: A phase 3 trial comparing donanemab with aducanumab on amyloid plaque clearance in early, symptomatic Alzheimer's disease."
+MED,40440591,wide|pubmed,prevention_or_genetic,,Changes in Daily Functioning in Association With Tau and Amyloid Among Unimpaired Older Adults With and Without Elevated Amyloid.
+MED,40459787,wide|pubmed,secondary,NCT01760005,Immunohistochemical evaluation of a trial of gantenerumab or solanezumab in dominantly inherited Alzheimer disease.
+MED,40510745,wide,no_new_randomized_estimate,,Comparison between treatment-placebo difference and saved time measures to assess treatment effect in Alzheimer's disease.
+MED,40545559,wide|pubmed,secondary,NCT02484547,"Evaluation of cognitive, functional, and behavioral effects observed in EMERGE, a phase 3 trial of aducanumab in people with early Alzheimer's disease."
+MED,40611675,wide,no_new_randomized_estimate,,Closed-form confidence intervals for saved time using summary statistics in Alzheimer's disease studies.
+MED,40621323,wide,no_new_randomized_estimate,,A Systematic Review of the Efficacy and Safety of Anti-amyloid Monoclonal Antibodies in Alzheimer's Disease.
+MED,40660741,wide|pubmed,secondary,NCT01760005,Regional effects of gantenerumab on neuroimaging biomarkers in the DIAN-TU-001 trial.
+MED,40667684,wide|pubmed,secondary,,Donanemab exposure-response in early symptomatic Alzheimer's disease.
+MED,40764372,wide,other_target,,Sodium benzoate treatment decreased amyloid beta peptides and improved cognitive function among patients with Alzheimer's disease: secondary analysis of a randomized clinical trial.
+MED,40951935,wide,no_new_randomized_estimate,,The Efficacy and Safety of Amyloid Beta-Directed Monoclonal Antibodies for Alzheimer's Disease: A Systematic Review and Meta-Analysis of Phase III Randomized Controlled Trials.
+MED,40997840,wide,no_new_randomized_estimate,,Alzheimer's disease outlook: controversies and future directions.
+MED,41787076,wide|pubmed,other_target,,The TREM2 agonistic antibody AL002 in early Alzheimer's disease: a phase 2 randomized trial.
+MED,42157213,wide|pubmed,other_target,,"Safety, tolerability and immunogenicity of vaccine ALZ-101 in patients with early Alzheimer's disease: randomised, controlled trial."
+MED,42565245,wide|pubmed,mechanistic,NCT05291234,A randomized phase 1b/2 trial of ABBV-916 in adults with early Alzheimer's disease.
+PMC,PMC10345621,wide,active_comparator,NCT05108922,"TRAILBLAZER-ALZ 4: Topline Study Results Directly Comparing Donanemab to Aducanumab on Amyloid Lowering in Early, Symptomatic Alzheimer's Disease"
+PMC,PMC10434114,wide,no_new_randomized_estimate,,"Anti-amyloid-β Monoclonal Antibodies as Promising Disease-Modifying Therapies in Alzheimer’s Disease: A Focus on Aducanumab, Lecanemab, Crenezumab, Gantenerumab and Solanezumab"
+PMC,PMC11714023,wide,protocol,,"Phase 3 Clinical Protocol: Placebo‐Controlled, Double‐Blind, Parallel‐Group to Study Safety and Efficacy of NA‐831 in Combination with Lecanemab in Subjects with Early Alzheimer’s Disease"
+PMC,PMC12740462,wide,mechanistic,NCT05291234,"A randomized, double‐blind, placebo‐controlled, multiple ascending dose study to evaluate the efficacy, pharmacokinetics, and safety of ABBV‐916 in adults with early Alzheimer’s disease"
+PMC,PMC12740817,wide,protocol,,"PRECISE‐AD, A Phase 1b, Double‐Blind, Placebo‐Controlled, Multiple Ascending Dose Study of the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Efficacy of PMN310 in Patients with Early Alzheimer's Disease"
+PMC,PMC6229632,wide,extension,NCT01677572,"24-MONTH ANALYSIS FROM PRIME, A PHASE 1B STUDY IN PATIENTS WITH PRODROMAL/MILD ALZHEIMER’S DISEASE"
+PPR,PPR810638,wide,no_new_randomized_estimate,,Scenarios for the long-term efficacy of amyloid-targeting therapies in the context of the natural history of Alzheimer’s disease
+PPR,PPR831437,wide,no_new_randomized_estimate,,"Donanemab outperformed Aducanumab and Lecanemab on cognitive, but not on biomarker and safety outcomes: systematic review, frequentist and Bayesian network meta-analyses"
+PPR,PPR880151,wide,no_new_randomized_estimate,,The higher benefit of lecanemab in males compared to females in CLARITY AD is probably due to a real sex effect
+PPR,PPR935912,wide,prevention_or_genetic,NCT01760005,"Safety and efficacy of long-term gantenerumab treatment in dominantly inherited Alzheimer’s disease: an open label extension of the phase 2/3 multicentre, randomised, double-blind, placebo-controlled platform DIAN-TU Trial"
+MED,15563479,extra|pubmed,no_new_randomized_estimate,,"Simultaneous measurement of beta-amyloid(1-42), total tau, and phosphorylated tau (Thr181) in cerebrospinal fluid by the xMAP technology."
+MED,20360050,extra|pubmed,other_target,,Beneficial effect of human anti-amyloid-beta active immunization on neurite morphology and tau pathology.
+MED,20375655,extra|pubmed,early_phase,,Safety and changes in plasma and cerebrospinal fluid amyloid beta after a single administration of an amyloid beta monoclonal antibody in subjects with Alzheimer disease.
+MED,22090477,extra|pubmed,other_target,,"Robust central reduction of amyloid-β in humans with an orally available, non-peptidic β-secretase inhibitor."
+MED,22134132,extra|pubmed,early_phase,,"Comparison of pharmacokinetics, pharmacodynamics, safety, and tolerability of the amyloid β monoclonal antibody solanezumab in Japanese and white patients with mild to moderate alzheimer disease."
+MED,22886018,extra|pubmed,no_new_randomized_estimate,,Validation of a multiplex assay for simultaneous quantification of amyloid-β peptide species in human plasma with utility for measurements in studies of Alzheimer's disease therapeutics.
+MED,23436056,extra|pubmed,no_new_randomized_estimate,,An MRI rating scale for amyloid-related imaging abnormalities with edema or effusion.
+MED,24131736,extra|pubmed,early_phase,,"Safety and pharmacokinetics of PF-04360365 following a single-dose intravenous infusion in Japanese subjects with mild-to-moderate Alzheimer's disease: a multicenter, randomized, double-blind, placebo-controlled, dose-escalation study."
+MED,26885819,extra|pubmed,no_new_randomized_estimate,,Amyloid PET Screening for Enrichment of Early-Stage Alzheimer Disease Clinical Trials: Experience in a Phase 1b Clinical Trial.
+MED,29405233,extra|pubmed,no_new_randomized_estimate,,The Value of Pre-Screening in the Alzheimer's Prevention Initiative (API) Autosomal Dominant Alzheimer's Disease Trial.
+MED,32579671,extra|pubmed,other_target,,Anti-human TREM2 induces microglia proliferation and reduces pathology in an Alzheimer's disease model.
+MED,32777010,extra|pubmed,no_new_randomized_estimate,,Short-term Psychological Outcomes of Disclosing Amyloid Imaging Results to Research Participants Who Do Not Have Cognitive Impairment.
+MED,32808453,extra|pubmed,secondary,,Unblinded by the light: amyloid-related imaging abnormalities in Alzheimer's clinical trials.
+MED,34697913,extra|pubmed,secondary,,"Population pharmacokinetics and standard uptake value ratio of aducanumab, an amyloid plaque-removing agent, in patients with Alzheimer's disease."
+MED,35404286,extra|pubmed,no_new_randomized_estimate,NCT02477800|NCT02484547,A Bayesian Reanalysis of the Phase III Aducanumab (ADU) Trial.
+MED,35404972,extra|pubmed,no_new_randomized_estimate,,No association between APOE genotype and lipid lowering with cognitive function in a randomized controlled trial of evolocumab.
+MED,38230718,extra|pubmed,mixed_severity,,Phase 1/2a Intravenous and Subcutaneous Oligomer-Specific Antibody KHK6640 in Mild to Moderate Alzheimer's Disease.
+MED,39350370,extra|pubmed,observational,,Alzheimer's Disease Linkage to Real-World Evidence (AD-LINE) Study: Linking Claims Data to Phase 3 GRADUATE Study of Gantenerumab.
+MED,39390616,extra|pubmed,early_phase,NCT04745104|NCT04973189,"Safety, tolerability, pharmacokinetics and pharmacodynamics of a single intravenous dose of SHR-1707 in healthy adult subjects: two randomized, double-blind, single-ascending-dose, phase 1 studies."
+MED,39444037,extra|pubmed,other_target,,"Preclinical and first-in-human evaluation of AL002, a novel TREM2 agonistic antibody for Alzheimer's disease."
+MED,39966022,extra|pubmed,observational,,Eligibility for donanemab trial in a population-based study of cognitive aging.
+MED,40413110,extra|pubmed,secondary,NCT02477800|NCT02484547,Lower baseline amyloid beta burden is associated with greater percent of amyloid beta positron emission tomography reduction and better clinical outcomes in the aducanumab Phase 3 trials ENGAGE and EMERGE in early Alzheimer's disease.
+MED,40619285,extra|pubmed,active_comparator,NCT05738486,The effect of modified donanemab titration on amyloid-related imaging abnormalities with edema/effusions and amyloid reduction: 18-month results from TRAILBLAZER-ALZ 6.
+MED,40713730,extra|pubmed,other_target,,"Development of AL101 (GSK4527226), a progranulin-elevating monoclonal antibody, as a potential treatment for Alzheimer's disease."
+MED,42841310,extra|pubmed,extension,NCT02477800|NCT02484547,Longitudinal clinical outcomes after amyloid clearance in aducanumab phase 3 studies.

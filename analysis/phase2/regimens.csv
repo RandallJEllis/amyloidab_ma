@@ -1,0 +1,10 @@
+id,visit,metric,units,regimen,active,standard,active_minus_standard,source
+NCT05738486,24 weeks,ARIA-E,percent,1400 mg Donanemab - Dose Skipping,18.57,23.67,-5.1,https://clinicaltrials.gov/study/NCT05738486?tab=results#outcome-1
+NCT05738486,24 weeks,ARIA-E,percent,1400 mg Donanemab - Titration,13.68,23.67,-9.99,https://clinicaltrials.gov/study/NCT05738486?tab=results#outcome-1
+NCT05738486,24 weeks,ARIA-E,percent,1400 mg Donanemab - Cmax,18.31,23.67,-5.36,https://clinicaltrials.gov/study/NCT05738486?tab=results#outcome-1
+NCT05738486,24 weeks,ARIA-H,percent,1400 mg Donanemab - Dose Skipping,22.86,25.12,-2.26,https://clinicaltrials.gov/study/NCT05738486?tab=results#outcome-4
+NCT05738486,24 weeks,ARIA-H,percent,1400 mg Donanemab - Titration,20.28,25.12,-4.84,https://clinicaltrials.gov/study/NCT05738486?tab=results#outcome-4
+NCT05738486,24 weeks,ARIA-H,percent,1400 mg Donanemab - Cmax,20.66,25.12,-4.46,https://clinicaltrials.gov/study/NCT05738486?tab=results#outcome-4
+NCT05738486,76 weeks,ARIA-E,percent,Modified titration,15.6,24.2,-8.6,https://doi.org/10.1016/j.tjpad.2025.100266
+NCT05738486,76 weeks,Symptomatic ARIA-E,percent,Modified titration,2.8,4.8,-2.0,https://doi.org/10.1016/j.tjpad.2025.100266
+NCT05738486,76 weeks,Amyloid PET change,CL,Modified titration,-70.9,-72.1,1.2,https://pmc.ncbi.nlm.nih.gov/articles/PMC12413699/#fig0001

@@ -1,0 +1,115 @@
+record,original_reason,related_trial,family_route,matched_reports
+Abi-Saab 2018,Wrong study design - Phase OLE of included study (Marguerite RoAD),,retain_original_exclusion,
+Amariglio 2024,Wrong patient population - Cognitively unimpaired,,retain_original_exclusion,MED39044492
+Andjelkovic 2018,Wrong study design - Phase OLE of included study (SCarlet RoAD),,retain_original_exclusion,
+Andreasen 2015,Follow-up <12 months,,short_or_dose_finding,MED25789616
+Andrews 2025,Wrong study design - Simulation data of included study (CLARITY AD),,retain_original_exclusion,MED39887549
+Arai 2016,Follow-up <12 months,,short_or_dose_finding,MED26044070
+Ardayfio 2023,Wrong study design - Post-hoc analysis of included study (TRAILBLAZER ALZ 2) and phase II study,,retain_original_exclusion,
+Bateman 2023,Wrong patient population - Asymptomatic participants of ongoing study (DIAN-TU-001),,retain_original_exclusion,
+Bateman 2025,Wrong study design - Phase OLE of ongoing study (DIAN-TU-001),,retain_original_exclusion,PPRPPR935912
+Bateman 2025a,Wrong publication type - Correction of  out-of-scope data,,retain_original_exclusion,
+Bittner 2025,"Wrong outcomes - analysis of biomarkers outcomes of included studies (GRADUATE I, GRADUATE II)",,retain_original_exclusion,
+Blennow 2012,Wrong publication type - Post-hoc analysis of phase II study,,retain_original_exclusion,MED22473769
+Blennow 2016,Wrong outcomes - analysis of biomarkers of included study (Scarlet RoAD),,retain_original_exclusion,
+Boada 2025,Wrong study design - Phase OLE of included study (Scarlet RoAD),,retain_original_exclusion,MED39686620
+Burton 2025,"Wrong publication type - Exploratory data analysis of included studies (EMERGE, ENGAGE)",,retain_original_exclusion,MED40413110
+Cantillon 2024,Follow-up <12 months,,mixed_severity,MED38230718
+Carlson 2015,Wrong study design - OLE version of included study (EXPEDITION),,retain_original_exclusion,
+Castrillo-Viguera 2021,"Wrong publication type - Phase OLE of included studies (EMERGE, ENGAGE)",,retain_original_exclusion,
+Chiao 2019,Wrong outcomes - analysis of biomarkers of phase I study,,retain_original_exclusion,MED29777003
+ChiCTR2500102030 2025,Wrong patient population - participants with moderate-severe AD,,retain_original_exclusion,
+Cline 2025,Wrong outcomes - analysis of biomarkers of phase I study,,retain_original_exclusion,MED39955261
+Cohen 2023,Wrong outcomes - analysis of quality of life data of included study (CLARITY AD),,retain_original_exclusion,MED37874099
+Cummings 2023,Wrong outcomes - analysis of caregiver distress data from included study (EMERGE),,retain_original_exclusion,
+Cummings 2025,Wrong publication type - Post-hoc analysis of included study (EMERGE),,retain_original_exclusion,MED40545559
+de la Torre 2014,"Wrong publication type - commentary on included studies (Bapineuzumab-301, Bapineuzumab-302)",,retain_original_exclusion,
+DIAN-TU (Remternetug) 2022,Wrong population - cognitevely unimpaired,,retain_original_exclusion,
+DIAN-TU-001 (E2814),Wrong intervention - intervention (E2814) is not an Amyloid-beta-targeting monoclonal antibody; lecanemab administered in combination with placebo,,retain_original_exclusion,
+Doody 2014,Wrong publication type - Erratutum of out-of-scope data of included study (EXPEDITION - EXPEDITION 2),,retain_original_exclusion,
+EUCTR2009-015079-29-FR 2009,Wrong study design - OLE,,retain_original_exclusion,
+EUCTR2009-015080-13-IT 2010,Wrong comparator - all participants received intervention (study 3001 Carriers),,retain_original_exclusion,
+EUCTR2019-001476-11-NL 2020,Wrong intervention - intervention (AL002) is not an Amyloid-beta-targeting monoclonal antibody,,retain_original_exclusion,
+EUCTR2021-001184-25-ES 2021,Wrong patient population - Cognitively unimpaired,,retain_original_exclusion,
+EXPEDITION EXT 2010,Wrong study design - OLE of included study (EXPEDITION - EXPEDITION 2),,retain_original_exclusion,
+EXPEDITION PRO 2016,Follow-up <12 months,NCT02760602,no_analyzed_primary,
+Farlow 2012,Follow-up <12 months,,short_or_dose_finding,MED22672770
+Fleisher 2024,Wrong intervention - intervention (Zagotenemab) is not an Amyloid-beta-targeting monoclonal antibody,,retain_original_exclusion,
+Grill 2024,Wrong study design - descriptive analysis of participant diversity in four studies (including CLARITY AD),,retain_original_exclusion,MED37830926
+Guthrie 2020,Follow-up <12 months,,short_or_dose_finding,MED32568196
+ISRCTN54460428 2022,Wrong patient population - cognitively unimpaired,,retain_original_exclusion,
+JapicCTI-121849 2012,Follow-up <12 months,,short_or_dose_finding,
+JapicCTI-163169 2016,Follow-up <12 months,,short_or_dose_finding,
+Jimenez-Maggiora 2024,Wrong study design - methodological description of data-sharing strategies and platforms of excluded studies,,retain_original_exclusion,
+JPRN-jRCT2080223114 2016,Follow-up <12 months,,short_or_dose_finding,
+Klein 2018,Wrong outcomes - analysis of biomarkers of included study (Marguerite RoAD),,retain_original_exclusion,
+Klein 2020,"Wrong study design - phase OLE of included studies (SCarlet RoAD, Marguerite RoAD)",,retain_original_exclusion,
+Klein 2021,"Wrong study design - phase OLE of included studies (SCarlet RoAD, Marguerite RoAD)",,retain_original_exclusion,MED33336218
+Kulic 2023,Wrong outcomes - interim analysis with non-extractable data on amyloid PET results,,retain_original_exclusion,
+Lai 2013,Follow-up <12 months,,short_or_dose_finding,
+Laskowitz 2010,Wrong publication type - letter to the editor of phase II trial,,retain_original_exclusion,
+Lawrence 2018,Wrong publication type - commentary on included study (EXPEDITION 3),,retain_original_exclusion,
+Liu 2015a,"Wrong outcomes - analysis of PET imaging results of included studies (Bapineuzumab-301, Bapineuzumab-302)",,retain_original_exclusion,MED26208959
+Liu 2018,"Wrong outcomes - analysis of imaging biomarker pattern of included studies (Bapineuzumab-301, Bapineuzumab-302)",,retain_original_exclusion,MED29429971
+Llibre-Guerra 2023,Wrong study design - Phase OLE of on-going study (DIAN-TU-001),,retain_original_exclusion,
+Logovinsky 2013,Follow-up <12 months,,short_or_dose_finding,
+Lowe 2021,Follow-up <12 months,,short_or_dose_finding,MED33614890
+Lu 2019,Follow-up <12 months,,short_or_dose_finding,MED29920980
+McCullough 2025,Wrong outcomes - analysis of biomarkers of ongoing study (DIAN-TU-001),,retain_original_exclusion,MED40660741
+Monteiro 2021,Wrong intervention - intervention (Semorinemab) is not an Amyloid-beta-targeting monoclonal antibody,,retain_original_exclusion,
+NCT00606476 2008,Wrong study design - OLE,,retain_original_exclusion,
+NCT00663026 2008,Follow-up <12 months,NCT00663026,early_phase,
+NCT00937352 2009,"Wrong comparator - all participants received intervention (included studies Bapineuzumab 301, Bapineuzumab 302)",NCT00937352,extension,
+NCT01230853 2010,Follow-up <12 months,NCT01230853,early_phase,
+NCT01397539 2011,Follow-up <12 months,NCT01397539,early_phase,
+NCT01656525 2012,Follow-up <12 months,NCT01656525,early_phase,
+NCT01658722 2012,Wrong patient population - participants with AD,,retain_original_exclusion,
+NCT01837641 2013,Follow-up <12 months,NCT01837641,early_phase,
+NCT01998841 2013,Wrong patient population - cognitively unimpaired,NCT01998841,prevention_or_genetic,
+NCT02008357 2013,Wrong patient population - Cognitively unimpaired,NCT02008357,prevention_or_genetic,
+NCT02094729 2014,Follow-up <12 months,NCT02094729,early_phase,
+NCT02353598 2015,Follow-up <12 months,NCT02353598,early_phase,
+NCT02434718 2015,Follow-up <12 months,NCT02434718,early_phase,
+NCT02880956 2016,Wrong intervention - intervention (ABBV-8E12) is not an Amyloid-beta-targeting monoclonal antibody,,retain_original_exclusion,
+NCT03289143 2017,Wrong intervention - intervention (MTAU9937A) is not an Amyloid-beta-targeting monoclonal antibody,,retain_original_exclusion,
+NCT03352557 2017,Wrong intervention - intervention (BIIB092) is not an Amyloid-beta-targeting monoclonal antibody,,retain_original_exclusion,
+NCT04241068 2020,Wrong study design - OLE,,retain_original_exclusion,
+NCT04374253 2020,Wrong study design - OLE,,retain_original_exclusion,
+NCT04468659 2020,Wrong patient populations - cognitively unimpaired,NCT04468659,prevention_or_genetic,
+NCT04931459 2021,Follow-up <12 months,NCT04931459,early_phase,
+NCT05026866 2021,Wrong population - cognitively unimpaired,NCT05026866,prevention_or_genetic,
+NCT05108922 2021,Follow-up <12 months,NCT05108922,active_comparator,
+NCT05256134 2022,Wrong patient populations - cognitively unimpaired,NCT05256134,prevention_or_genetic,
+NCT06384573 2024,Wrong study design - OLE,,retain_original_exclusion,
+NCT06424236 2024,Wrong study design - OLE,,retain_original_exclusion,
+NCT06647498 2024,Wrong patient populations - cognitively unimpaired,NCT06647498,prevention_or_genetic,
+NL-OMON48538 2017,Wrong intervention - intervention (ABBV-8E12) is not an Amyloid-beta-targeting monoclonal antibody,,retain_original_exclusion,
+Papp 2024,Wrong patient populations - cognitively unimpaired,,retain_original_exclusion,MED39044493
+Pontecorvo 2022,Wrong outcomes - analysis of biomarkers of phase II trial,NCT03367403,placebo_core,MED36251300
+Raskind 2009,Wrong outomes - pharmacokinetics analysis of phase II trial,,retain_original_exclusion,
+Ratti 2018,Wrong intervention - intervention (BIIB092) is not an Amyloid-beta-targeting monoclonal antibody,,retain_original_exclusion,
+Rentz 2024,Wrong patient population - participants without a diagnosis of Mild Cognitive Impairment (MCI) or dementia,,retain_original_exclusion,MED39044489
+Rubel 2024,"Wrong publication type - Letter on included studies (EMERGE, ENGAGE) discussing issues out-of-scope",,retain_original_exclusion,MED39044530
+Salloway 2021,Wrong patient population - asymptomatic participants of ongoing study (DIAN-TU-001),,retain_original_exclusion,MED34155411
+Salloway 2023,Follow-up <12 months,NCT05108922,active_comparator,
+Salloway 2023a,Follow-up <12 months,NCT05108922,active_comparator,
+Satlin 2016,Wrong publication type - design of a Bayesian phase II trial,NCT01767311,placebo_core,MED29067290
+Shcherbinin 2022,Wrong outcomes - analysis of amiloyd reduction after phase II trial,NCT03367403,placebo_core,MED36094645
+Siemers 2023,Wrong publication type - phase I trial design and clinical development plan,,retain_original_exclusion,MED36641606
+Siemers 2025,Follow-up <12 months,NCT04931459,early_phase,MED39800458
+Sperling 2023,Wrong patient population - cognitively unimpaired participants,,retain_original_exclusion,MED37458272
+Stage 2021,Wrong study design - description of patient characteristics in phase II study,,retain_original_exclusion,
+Swanson 2022,Wrong publication type - correction of out-of-scope data in phase II study,NCT01767311,placebo_core,MED35598024
+Tariot 2018,Wrong patient population - cognitevely unimpaired (asymptomatic PSEN1 E280A mutation carriers),,retain_original_exclusion,MED29955659
+Teipel 2025,"Wrong publication type - post-hoc Bayesian analysis of included studies (CLARITY AD,  TRAILBLAZER-ALZ 2)",,retain_original_exclusion,
+Van Dick 2023,Wrong intervention - intervention (CT1812) is not an Amyloid-beta-targeting monoclonal antibody,,retain_original_exclusion,
+Van Dyck 2024,Wrong study design - OLE of included study (CLARITY AD),,retain_original_exclusion,
+Wagemann 2024,Wrong outcomes - analysis of biomarkers in ongoing trial (DIAN-TU-001),,retain_original_exclusion,MED38683602
+Wagemann 2025,Wrong publication type - letter discussing issues out-of-scope about ongoing trial (DIAN-TU-001),,retain_original_exclusion,
+Wang 2024,"Wrong publication type - commentary on included studies (GRADUATE I, GRADUATE II)",,retain_original_exclusion,
+Xiao 2024,"Wrong publication type - commentary on included studies (EMERGE, ENGAGE)",,retain_original_exclusion,
+Yaari 2023,Wrong patient population - cognitively unimpaired,,retain_original_exclusion,
+Yang 2018,Wrong outcomes - analysis of biomarkers in phase II studies,,retain_original_exclusion,
+Yang 2019,Wrong outcomes - analysis of biomarkers in phase II studies,,retain_original_exclusion,MED31168802
+Yoshida 2020,Wrong outcomes - pharmacokinetics analysis in phase II studies,,retain_original_exclusion,MED31969177
+Zhou 2023,Wrong publication type - commentary of included study (CLARITY AD),,retain_original_exclusion,

@@ -1,0 +1,13 @@
+id,study,decision,source,note
+NCT06335173,ALTITUDE-AD,topline_only,https://acumenpharm.gcs-web.com/news-releases/news-release-details/acumen-pharmaceuticals-announces-topline-results-phase-2,30 October 2026 sponsor release. Neither dose met iADRS at 18 months and no significant CDR-SB difference reported. No point estimate inferred
+NCT02760602,EXPEDITION PRO,no_analyzed_primary,https://clinicaltrials.gov/study/NCT02760602?tab=results,Primary efficacy outcome and CDR-SB both report zero analyzed. Keep termination visible
+NCT03639987,EVOLVE,no_analyzed_primary,https://clinicaltrials.gov/study/NCT03639987?tab=results,No analyzed participants for adjudicated primary ARIA outcome. A safety study
+NCT01677572,PRIME,phase1_companion,https://doi.org/10.1038/nature19323,Short exploratory dose study. Separate SUVR and 54-week CDR-SB
+NCT05291234,ABBV-916,mechanistic,https://pubmed.ncbi.nlm.nih.gov/42565245/,24-week PET and safety. Stopped before dose expansion
+NCT05463731,TRAILRUNNER-ALZ 1,follow_up,https://trials.lilly.com/en-US/trial/351135,Completed. No tabular results in this registry snapshot
+NCT01343966,ABBY,mixed_severity,https://pubmed.ncbi.nlm.nih.gov/29695589/,Do not promote milder subset results to independent full trial
+NCT01397578,BLAZE,mixed_severity,https://pmc.ncbi.nlm.nih.gov/articles/PMC6146627/,Mixed severity. Week 69 PET and week 73 clinical visits
+NCT03367403,TRAILBLAZER-ALZ,placebo_core,https://pubmed.ncbi.nlm.nih.gov/33720637/,Week 76. Use monotherapy versus placebo and omit combination arm
+NCT01767311,Study 201,placebo_core,https://clinicaltrials.gov/study/NCT01767311?tab=results,Core randomized phase only. APOE restriction for highest dose
+NCT05108922,TRAILBLAZER-ALZ 4,active_comparator,https://pubmed.ncbi.nlm.nih.gov/40390253/,Open-label randomized comparison with aducanumab. PET only in paired evidence
+NCT05738486,TRAILBLAZER-ALZ 6,active_comparator,https://pubmed.ncbi.nlm.nih.gov/40172303/,Enrollment 1175 includes addenda. Four-arm core started 843 and treated 842. Use outcome denominators

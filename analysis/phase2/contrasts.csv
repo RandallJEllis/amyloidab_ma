@@ -1,0 +1,10 @@
+id,outcome,metric,visit,active,comparator,active_n,comparator_n,active_minus_comparator,se,lower,upper,p,method
+NCT03367403,1,iADRS,"Baseline, 76 Weeks",Donanemab Monotherapy (Donanemab-M),Placebo,93,91,3.2,1.560,0.12,6.27,0.042,Mixed Models Analysis
+NCT03367403,2,ADAS-Cog13,"Baseline, 76 Weeks",Donanemab Monotherapy (Donanemab-M),Placebo,93,93,-1.86,0.898,-3.63,-0.09,0.040,Mixed Models Analysis
+NCT03367403,3,CDR-SB,"Baseline, 76 Weeks",Donanemab Monotherapy (Donanemab-M),Placebo,93,90,-0.36,0.239,-0.83,0.12,0.139,Mixed Models Analysis
+NCT03367403,4,MMSE,"Baseline, 76 Weeks",Donanemab Monotherapy (Donanemab-M),Placebo,91,90,0.64,0.525,-0.40,1.67,0.227,Mixed Models Analysis
+NCT03367403,5,ADCS-iADL,"Baseline, 76 Weeks",Donanemab Monotherapy (Donanemab-M),Placebo,93,91,1.21,1.009,-0.77,3.20,0.230,Mixed Models Analysis
+NCT03367403,6,PET CL,"Baseline, 76 Weeks",Donanemab Monotherapy (Donanemab-M),Placebo,90,91,-85.06,3.867,-92.68,-77.43,<0.001,Mixed Models Analysis
+NCT05108922,3,PET CL,"Baseline, 6 Months",Donanemab,Aducanumab,66,64,-45.691,4.6132,-54.84,-36.54,<0.001,ANCOVA
+NCT05108922,6,PET CL,"Baseline, 12 Months",Donanemab,Aducanumab,67,65,-23.97,4.231,-32.35,-15.60,<0.001,Mixed Models Analysis
+NCT05108922,13,PET CL,"Baseline, 18 Months",Donanemab,Aducanumab,67,65,-12.04,4.120,-20.19,-3.88,0.004,Mixed Models Analysis
