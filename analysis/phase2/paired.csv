@@ -1,0 +1,12 @@
+id,visit,active,extra_removal_cl,less_cdr_sb_worsening,comparator
+NCT03367403,76 weeks,Donanemab,85.06,0.36,placebo
+NCT01767311,12 months,Lecanemab 2.5 mg/kg Biweekly,12.579,-0.127,shared placebo
+NCT01767311,12 months,Lecanemab 5 mg/kg Monthly,14.723,-0.366,shared placebo
+NCT01767311,12 months,Lecanemab 5 mg/kg Biweekly,35.642,-0.034,shared placebo
+NCT01767311,12 months,Lecanemab 10 mg/kg Monthly,39.550,0.206,shared placebo
+NCT01767311,12 months,Lecanemab 10 mg/kg Biweekly,60.673,0.343,shared placebo
+NCT01767311,18 months,Lecanemab 2.5 mg/kg Biweekly,23.408,0.272,shared placebo
+NCT01767311,18 months,Lecanemab 5 mg/kg Monthly,32.172,-0.214,shared placebo
+NCT01767311,18 months,Lecanemab 5 mg/kg Biweekly,47.221,0.036,shared placebo
+NCT01767311,18 months,Lecanemab 10 mg/kg Monthly,54.416,0.251,shared placebo
+NCT01767311,18 months,Lecanemab 10 mg/kg Biweekly,73.499,0.397,shared placebo

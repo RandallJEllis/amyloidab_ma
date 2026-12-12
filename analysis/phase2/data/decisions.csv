@@ -1,0 +1,14 @@
+source_record,id,disposition,reason
+DIAN-TU-001 (protocol),NCT01760005,separate,Inherited disease and mixed symptom stages. Separate treatment epochs before extraction
+EUCTR2018-004739-58-ES 2019,NCT03887455,duplicate,CLARITY AD registry lists EudraCT 2018-004739-58. Already in v0.7.0
+NCT06996730 2025,NCT06996730,separate,PSEN1 E280A carrier and combination design
+TRAILBLAZER-ALZ 5,NCT05508789,watch,No registry results posting date in snapshot
+TRAILBLAZER-ALZ 6,NCT05738486,regimen,Active dosing arms. Keep separate from placebo efficacy
+TRAILRUNNER-ALZ 3,NCT06653153,watch,No registry results posting date in snapshot
+JapicCTI-163210 2016,jRCT2080223155,separate,Japanese phase 1 crenezumab safety and pharmacology study
+Joseph-Mathurin 2024,NCT01760005,duplicate,DIAN-TU-001 ARIA report. Link to the existing trial family
+TRAILBLAZER-ALZ,NCT03367403,candidate,Phase 2 placebo comparison at 76 weeks. Distinct from TRAILBLAZER-ALZ 2
+Study 201,NCT01767311,candidate,Randomized core only. Shared placebo and eligibility change. Already in dose companion
+PRIME,NCT01677572,separate,Short phase 1b cohort already in dose companion
+NCT05108922 2021,NCT05108922,head_to_head,TRAILBLAZER-ALZ 4. Open-label active comparison. Preserve Cochrane exclusion for original pool
+TRAILRUNNER-ALZ 1,NCT05463731,watch,Completed with no registry results posting date. Search reports separately
